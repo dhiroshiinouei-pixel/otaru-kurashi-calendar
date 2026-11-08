@@ -1,0 +1,13 @@
+{
+  "checkedAt": "2026-11-08",
+  "addedCount": 14,
+  "sources": [
+    {"url":"https://www.city.otaru.lg.jp/docs/2020121300290/","result":"9 upcoming Japanese classes; official 2026 dates, times, address and two-day application deadline confirmed."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2025020600021/","result":"11/11 cosmetics lecture; fee not specified in HTML, so not asserted."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2023042100024/","result":"4 smartphone dates. Table incorrectly calls 11/13 Thursday; same official page's individual announcement explicitly says Friday 11/13. Calendar date 2026-11-13 retained. Registration for 11/13 and 11/19 already closed under published two-week deadline. Fee/address not inferred."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2026012800016/","result":"Latest published population remains September 2026: existing value 100684 retained. Verification date refreshed."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2025102700045/","result":"2026 garbage collection official source remains valid; no schedule changes found."},
+    {"url":"https://spady.net/akindo/","result":"December theme shown as a general annual guide only; no specific next date/time. No inferred event added."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2020112500241/","result":"No confirmed upcoming December council sitting dates published; ongoing official link retained."}
+  ]
+}

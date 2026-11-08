@@ -76,6 +76,8 @@ const events = [
   }),
   event({
     ...yusenBase, id: 'otaru-yusen-christmas-wreath-20261121', title: 'クリスマスリース作りワークショップ', start: '2026-11-21', time: '14:00〜15:00', startTime: '14:00', endTime: '15:00',
+    reservationStatus: 'closed', sourceCheckedAt: '2026-11-08', updatedAt: '2026-11-08',
+    reservation: loc('申込期限終了（10月31日12:00）', 'Registration deadline passed (October 31, noon JST)', '報名期限已過（10月31日12:00）', '报名期限已过（10月31日12:00）', '신청 기한 종료(10월 31일 정오)'),
     summary: '旧日本郵船小樽支店2階食堂でクリスマスリースを作る講座。定員10人（同伴者を除く）、材料込み4,400円と別途入館料。申込締切は10月31日12:00です。',
     url: 'https://kyu-nippon-yusen-otaru.jp/archives/event/%E3%80%9011%E6%9C%8821%E6%97%A5%EF%BC%88%E5%9C%9F%EF%BC%89%E9%96%8B%E5%82%AC%E3%80%91%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B9%E4%BD%9C%E3%82%8A%E3%83%AF%E3%83%BC', reservationRequired: true,
     names: ['Christmas Wreath Workshop', '聖誕花圈工作坊', '圣诞花环工作坊', '크리스마스 리스 만들기'],

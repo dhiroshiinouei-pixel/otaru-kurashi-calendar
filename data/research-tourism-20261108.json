@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-11-08",
+  "timezone": "Asia/Tokyo",
+  "dataModule": "data/events-tourism-20261108.mjs",
+  "newEventCount": 13,
+  "scope": "Tourism association, aquarium, Wing Bay Otaru, private art museum, historic buildings and cultural venues. Municipal museum/library research is handled separately.",
+  "handling": [
+    "All end dates are inclusive. Only explicitly dated current or future notices are added; no annual recurrence is assumed.",
+    "Japanese, English, Traditional Chinese, Simplified Chinese and Korean summaries are provided. Fees, booking conditions and eligibility are translated without adding unsupported facts.",
+    "Known Sunday/Monday/Tuesday closures at Bazaar Vita Museum are encoded as excludedDates (33 days in the exhibition period).",
+    "Aquarium activity fees are confirmed, but the event announcements do not explicitly define admission inclusion. Records therefore direct readers to official admission conditions rather than claim inclusion or add a guessed surcharge.",
+    "The Candle Night announcement labels all programme times provisional. No exact ISO startTime/endTime is invented for the whole multi-programme event.",
+    "No event/flyer imagery or full source prose is reproduced."
+  ],
+  "sources": [
+    { "url": "https://otaru-aq.jp/choineta/news/news-36958", "verified": "2026 notice; November8,21,22,23 each12:20–12:50. Feeding and keeper talk at winter seal pool; same-day registration09:30 at feed shop, first15, grade5+ and independent walking, activity1000yen; changes possible for animal condition/weather. Four new dated records." },
+    { "url": "https://otaru-aq.jp/choineta/news/news-36934", "verified": "2026 notice; November21 and22,13:30–14:30 at dolphin stadium; South American sea lion health training/trainer activity; grade4+,10people per session,1000yen on site, Google form advance booking. Two new records. Capacity-dependent closure is not interpreted as already sold out." },
+    { "url": "https://forms.gle/ENFsvfeSFLbrwYHf8", "verified": "Registration URL is explicitly printed in the official aquarium announcement. No form submitted." },
+    { "url": "https://otaru-sweetsfesta.jp/", "verified": "2026 November20–23,10:00–17:00 each day; Wing Bay Otaru Building5/1F Nature Chamber; named official exhibitors with varying attendance dates." },
+    { "url": "https://otaru-sweetsfesta.jp/news/otaru%E3%82%B9%E3%82%A4%E3%83%BC%E3%83%84%E3%83%95%E3%82%A7%E3%82%B9%E3%82%BF2026-%E9%96%8B%E5%82%AC%E6%B1%BA%E5%AE%9A%EF%BC%81/", "verified": "Organizer announces50 shops from Otaru/Shiribeshi; checked against venue announcement https://wingbay-otaru.co.jp/hopeone-3/." },
+    { "url": "https://otaru.gr.jp/event/wine-glass-tower2026", "verified": "November7,2026–January31,2027;10:00–22:00; LeTAO Canal Plaza Warehouse1 free space, Iro nai2-1-20; free,3m/about2000 glasses; organizer Otaru Tourism Association." },
+    { "url": "https://otaru.gr.jp/event/yanagawa-now-and-then", "verified": "2026 announcement: November10–16,11:00–18:00, free; Ura-Otaru Montparnasse centenary exhibition with Yanagawa history and 須田守政 portraits. Seasonal official page confirms2026 and venue address Inaho4-3-9." },
+    { "url": "https://wingbay-otaru.co.jp/wingbay-ishikawa-4/", "verified": "November29,2026,10:30–16:30, within Wing Bay Otaru; hands-on project about local/social issues. Individual activity fees/conditions not invented; official flyer link available on page." },
+    { "url": "https://bazaarvitashop.jimdofree.com/%E5%B1%95%E7%A4%BA%E3%81%AE%E4%BA%88%E5%AE%9A/", "verified": "Design-history exhibition October10–December26,2026;12:00–16:30,last entry16:00; closed Sunday/Monday/Tuesday, possible additional temporary closures. Exhibition contents include packaging, advertising and Otamoi materials." },
+    { "url": "https://bazaarvitashop.jimdofree.com/", "verified": "Second copperplate workshop December5,2026,13:30–16:30; instructor中森碧,3000yen incl.tax,capacity6,phone booking0134-22-3772,bring apron. This is the official current event announcement; no separate event permalink is exposed." },
+    { "url": "https://otaru-canal.jp/100th/candle-night/", "verified": "December18–27,2026; Otaru Port Square; provisional lighting16:00–20:00 daily, market weekdays14:00/weekends11:00–20:00,workshop weekdays14:00/weekends11:00–18:00. Organizer Otaru Tourism Association, planned/operated by Otaru Next100. Weather may affect programme." }
+  ],
+  "existingReviewed": [
+    { "id": "otaru-yusen-christmas-wreath-20261121", "action": "Parent should mark reservationStatus closed because official deadline October31 at12:00 has passed. Keep event scheduled November21,14:00–15:00. Suggested localized reservation: 申込期限終了（10月31日12:00）/Registration deadline passed (October31,noon JST)/報名期限已過（10月31日12:00）/报名期限已过（10月31日12:00）/신청 기한 종료(10월31일 정오).", "url": "https://kyu-nippon-yusen-otaru.jp/archives/event/%E3%80%9011%E6%9C%8821%E6%97%A5%EF%BC%88%E5%9C%9F%EF%BC%89%E9%96%8B%E5%82%AC%E3%80%91%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9%E3%83%AA%E3%83%BC%E3%82%B9%E4%BD%9C%E3%82%8A%E3%83%AF%E3%83%BC" },
+    { "id": "otaru-yusen-foil-workshop-20261122", "action": "Already registered; not duplicated; official event index retains November22." },
+    { "id": "otaru-yusen-curator-tour-20261122", "action": "Already registered; not duplicated; official event index retains November22." },
+    { "id": "otaru-yusen-special-live-20261129", "action": "Already registered; not duplicated; official event index retains November29." },
+    { "id": "otaru-yusen-shimenawa-20261219", "action": "Already registered; not duplicated; official event index retains December19." },
+    { "id": "otaru-blue-canal-20261101", "action": "Already registered; official current monthly notice retains November1–January31; not duplicated." },
+    { "id": "otaru-kawaguchi-kyogo-20261108", "action": "Retain November8; official individual event page still explicitly says November8 with17:30doors/18:00start, while seasonal/month list incorrectly hasNovember18. Previous research also checked authorized eplusNovember8. No newNovember18 event is added.", "url": "https://otaru.gr.jp/event/kawaguchi-kyogo" }
+  ],
+  "notAdded": [
+    { "item": "Bazaar Vita exhibition gallery tour", "reason": "Official homepage statesNovember7, while exhibition page saysNovember17(Sat) although2026November17 isTuesday. Do not infer a new tour date; main exhibition and clearly datedDecember5 workshop are unaffected." },
+    { "item": "まんなか雑貨店 November28–29", "reason": "Monthly tourism index gives date/time, but an individual current organizer notice and detailed participation terms were not confirmed in this pass. Do not reuse May2026 notice for a different venue/date." },
+    { "item": "Aquarium winter operating season December12–February23", "reason": "Routine seasonal operating period; not added as a daily event. Official announcement identifies closure November24–December11; keep distinct from event calendar." },
+    { "item": "Wing Bay November10 health cafe", "reason": "Homepage headline links to a reused path whose fetched detail is an older2025 popup-shop notice. Cannot verify current programme details from that link; no guessed event created." },
+    { "item": "Tenguyama Ropeway November4–27 maintenance closure", "reason": "Operational closure, not a new event; no event invented during maintenance." },
+    { "item": "Tourism business seminars November17 and23", "reason": "Shared official URLs with business research owner for deduplication and separate implementation." }
+  ],
+  "checks": [
+    "ESM import succeeded with13 records and all four non-Japanese translation dictionaries.",
+    "Existing event titles inspected before addition; ESM/JSON import comparison against361 prior records found zero ID collisions and no missing title/start/end/place/url fields.",
+    "No build, git or production publishing commands run by this research subtask."
+  ]
+}

@@ -36,10 +36,10 @@
     "ko": {"title": "관광지 조성 촉진 보조금（観光地づくり加速化補助金）", "summary": "홋카이도 숙박·관광 관련 사업자의 설비 지원. 2026년 10월 30일 마감이며 예산 소진 시 조기 종료됩니다.", "label": "10월 30일 마감"}
   },
   "小規模事業者持続化補助金": {
-    "en": {"title": "Small-business sustainability subsidy (小規模事業者持続化補助金)", "summary": "Applications for general round 20 and startup round 4 run November 5–December 15, 2026. The general scheme's Form 4 request deadline is December 4. Check official eligibility and deadlines.", "label": "Applications open November 5"},
-    "zh-Hant": {"title": "小規模業者持續經營補助金（小規模事業者持続化補助金）", "summary": "一般型第20次及創業型第4次於2026年11月5日至12月15日受理。一般型的事業支援計畫書（樣式4）申請截止為12月4日；請確認官方資格與期限。", "label": "11月5日起受理"},
-    "zh-Hans": {"title": "小规模企业持续经营补助金（小規模事業者持続化補助金）", "summary": "一般型第20轮及创业型第4轮于2026年11月5日至12月15日受理。一般型的事业支持计划书（样式4）申请截止日为12月4日；请确认官方条件和期限。", "label": "11月5日起受理"},
-    "ko": {"title": "소규모 사업자 지속화 보조금（小規模事業者持続化補助金）", "summary": "일반형 제20차·창업형 제4차 접수는 2026년 11월 5일~12월 15일. 일반형 사업지원계획서(양식 4) 발급 신청은 12월 4일 마감. 공식 자격·기한을 확인하세요.", "label": "11월 5일 접수 시작"}
+    "en": {"title": "Small-business sustainability subsidy (小規模事業者持続化補助金)", "summary": "Applications for general round 20 and startup round 4 run November 5–December 15, 2026. The general scheme's Form 4 request deadline is December 4. Check official eligibility and deadlines.", "label": "Applications open; deadline December 15"},
+    "zh-Hant": {"title": "小規模業者持續經營補助金（小規模事業者持続化補助金）", "summary": "一般型第20次及創業型第4次於2026年11月5日至12月15日受理。一般型的事業支援計畫書（樣式4）申請截止為12月4日；請確認官方資格與期限。", "label": "受理中・12月15日截止"},
+    "zh-Hans": {"title": "小规模企业持续经营补助金（小規模事業者持続化補助金）", "summary": "一般型第20轮及创业型第4轮于2026年11月5日至12月15日受理。一般型的事业支持计划书（样式4）申请截止日为12月4日；请确认官方条件和期限。", "label": "受理中・12月15日截止"},
+    "ko": {"title": "소규모 사업자 지속화 보조금（小規模事業者持続化補助金）", "summary": "일반형 제20차·창업형 제4차 접수는 2026년 11월 5일~12월 15일. 일반형 사업지원계획서(양식 4) 발급 신청은 12월 4일 마감. 공식 자격·기한을 확인하세요.", "label": "접수 중 · 12월 15일 마감"}
   },
   "小樽市議会 本会議の日程・質問通告・提出議案": {
     "en": {"title": "Otaru City Council: schedules, questions and bills", "summary": "The council holds four regular sessions a year. Check the official page for meeting dates, summaries of submitted questions and proposed bills.", "label": "February, June, September, December"},
@@ -100,5 +100,27 @@
     "zh-Hant": {"title": "小樽夜間點燈散步導覽", "summary": "7至8月每週二、四、六晚間舉辦的點燈散步導覽。免費參加，無須預約。", "label": "7至8月：週二、四、六"},
     "zh-Hans": {"title": "小樽夜间灯光散步导览", "summary": "7至8月每周二、四、六晚间举办的灯光散步导览。免费参加，无需预约。", "label": "7至8月：周二、四、六"},
     "ko": {"title": "오타루 야간 조명 산책 가이드 투어", "summary": "7~8월 매주 화·목·토요일 저녁에 열리는 야간 조명 산책 가이드 투어입니다. 참가비는 무료이며 예약은 필요하지 않습니다.", "label": "7~8월 화·목·토"}
+  },
+  "小樽ジョブナビEXPO2027 出展企業募集": {
+    "en": {
+      "title": "Otaru Job Navi EXPO 2027: Exhibitor Applications",
+      "label": "Apply by November 20",
+      "summary": "Employers can apply to exhibit at the January 22–23, 2027 job fair. No exhibitor fee, up to 40 businesses. Eligibility includes Otaru premises and workplaces plus vacancy requirements. Selection applies if oversubscribed."
+    },
+    "zh-Hant": {
+      "title": "小樽Job Navi EXPO2027企業出展招募",
+      "label": "11月20日截止",
+      "summary": "招募2027年1月22、23日聯合企業說明會的出展企業，免費、最多40家。須符合小樽市內事業所與工作地點、職缺等條件；超額時進行甄選。"
+    },
+    "zh-Hans": {
+      "title": "小樽Job Navi EXPO2027企业参展招募",
+      "label": "11月20日截止",
+      "summary": "招募2027年1月22、23日联合企业说明会的参展企业，免费、最多40家。须符合小樽市内营业地点与工作地点、职位等条件；超额时进行筛选。"
+    },
+    "ko": {
+      "title": "오타루 Job Navi EXPO 2027 참가 기업 모집",
+      "label": "11월 20일 마감",
+      "summary": "2027년 1월 22~23일 합동 기업 설명회 참가 기업 모집. 출전료 무료, 최대 40개사. 오타루 소재 사업장·근무지와 구인 조건 등 요건이 있으며 신청 초과 시 선정합니다."
+    }
   }
 }

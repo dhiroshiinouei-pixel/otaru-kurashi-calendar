@@ -1,0 +1,110 @@
+{
+  "checkedAt": "2026-11-08",
+  "timezone": "Asia/Tokyo",
+  "eventsFile": "data/events-business-20261108.mjs",
+  "newEventCount": 11,
+  "reviewedExisting": [
+    {
+      "ids": ["otaru-employer-appeal-20261112"],
+      "result": "Unchanged: November 12, 14:00–16:00, Otaru Working Women's Center Main Hall / Zoom, free, 20 places, advance booking. The source still states closure only when capacity is reached; do not claim full or closed. sourceCheckedAt can become 2026-11-08; keep updatedAt and reservationStatus required.",
+      "patch": {"sourceCheckedAt": "2026-11-08"},
+      "url": "https://otaru-jobnavi.jp/%E4%BA%BA%E6%9D%90%E3%81%8C%E9%9B%86%E3%81%BE%E3%82%8Bx%E5%AE%9A%E7%9D%80%E3%81%99%E3%82%8B%EF%BC%81%E9%AD%85%E5%8A%9B%E3%81%82%E3%82%8B%E4%BC%9A%E7%A4%BE%E3%81%AB%E3%81%AA%E3%82%8B%E3%81%9F/"
+    },
+    {
+      "ids": ["otaru-management-consultation-20261112", "otaru-management-consultation-20261119", "otaru-management-consultation-20261126"],
+      "result": "Unchanged: appointment starts 10:00/11:00/13:30/14:30/15:30, around 45 minutes each, Economic Center 3F small meeting room, free, five businesses per day, fully booked by advance reservation only (not a statement that capacity is currently full). November 5 is past and retained in archive.",
+      "patch": {"sourceCheckedAt": "2026-11-08"},
+      "url": "https://otarucci.jp/%E7%B5%8C%E5%96%B6%E5%8A%9B%E5%BC%B7%E5%8C%96%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E5%80%8B%E5%88%A5%E7%9B%B8%E8%AB%87%E4%BC%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-3/"
+    }
+  ],
+  "newEventEvidence": [
+    {
+      "ids": ["hellowork-otaru-employer-session-20261116", "hellowork-otaru-employer-session-20261117", "hellowork-otaru-employer-session-20261118", "hellowork-otaru-employer-session-20261119", "hellowork-otaru-employer-session-20261120"],
+      "url": "https://jsite.mhlw.go.jp/hokkaido-hellowork/content/contents/002856770.pdf",
+      "corroboratingUrl": "https://jsite.mhlw.go.jp/hokkaido-hellowork/list/otaru/kyushokusha/setsumeikai.html",
+      "localEvidence": "/private/tmp/otaru-hw-november-20261108.pdf",
+      "notes": "Downloaded and rendered the complete one-page official November schedule, then visually checked all five dates, employer names and 09:30–11:30 times. November 16 Daido Foods/Japan Life Design; 17 Wako Gakuen/Hokkaido Total Security; 18 Niyac/もっと健康; 19 Kinsei Otaru Hire/Daiichi Rubber/Daiichi Kako; 20 Asari Familia/Yamato Suisan. No booking, casual clothing, children welcome. No fee fabricated. Search-service cached HTML was September; direct official HTTP body was November, dated October 20. Stable month-specific PDF is the event URL. Employers remain Japanese proper names in translations. No raw vacancy claims copied because vacancies may change or be withdrawn."
+    },
+    {
+      "ids": ["otaru-loopbound-seminar-20261117"],
+      "url": "https://www.otaru-omotenashi-project.com/post/seminar20261117",
+      "corroboratingUrls": ["https://otaru.gr.jp/citizen/seminar20261117", "https://otarucci.jp/%E3%80%90%E5%A4%96%E9%83%A8%E6%83%85%E5%A0%B1%E3%80%91%E3%80%8C%E3%81%8A%E3%82%82%E3%81%A6%E3%81%AA%E3%81%97%E8%AA%8D%E8%A8%BC%E3%82%BB%E3%83%9F%E3%83%8A%E3%83%BC%E5%B0%8F%E6%A8%BD%E3%81%8B%E3%82%89/"],
+      "notes": "Organizer confirms November 17, doors 13:30, 14:00–16:30, Economic Center 4F hall, free, interested members of public welcome, advance signup by official instructions or telephone. Do not invent a capacity or cutoff. Post-seminar networking has no stated end time and is described only, not added to exact event end."
+    },
+    {
+      "ids": ["otaru-business-succession-consultation-20261120"],
+      "url": "https://otarucci.jp/%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99%E3%83%BB%E4%BA%8B%E6%A5%AD%E5%BC%95%E7%B6%99%E3%81%8E%E6%94%AF%E6%8F%B4%E3%81%AB%E4%BF%82%E3%82%8B%E5%80%8B%E5%88%A5%E7%9B%B8%E8%AB%87%E4%BC%9A%EF%BC%88-14/",
+      "notes": "November 20, three appointment slots 10:00–11:00 / 13:30–14:30 / 15:30–16:30, free, November 13 deadline. No continuous 10:00–16:30 start/end manufactured. Venue is Chamber of Commerce; exact meeting room not specified, address taken from official page contact footer."
+    },
+    {
+      "ids": ["otaru-design-management-seminar-20261123"],
+      "url": "https://otaru.gr.jp/citizen/seminar20261123",
+      "notes": "Official co-organizer confirms November 23, 14:00–16:15, Marine Hall at 2-13-5 Ironai, free, 100 people first-come, deadline November 20 noon JST. Microsoft Forms link is the exact link published by organizer; no submission performed. Two spellings of one speaker's first name occur in the official article (梅元建治 / 梅元健治), so that name is omitted from the summary rather than guessed."
+    },
+    {
+      "ids": ["otaru-workplace-harassment-seminar-20261125"],
+      "url": "https://otarucci.jp/%E3%80%8C%E5%BF%83%E7%90%86%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7%E3%81%8C%E3%82%AB%E3%82%AE%EF%BC%81%E3%80%80%E9%A2%A8%E9%80%9A%E3%81%97%E3%81%AE%E8%89%AF%E3%81%84%E8%81%B7%E5%A0%B4%E3%82%92%E3%81%A4/",
+      "notes": "November 25, 14:00–16:00, Economic Center 7F B Hall, free, first 20 applicants. Registration forms.gle/9VVHVgt7roTQurUG7 copied from official page, not submitted. No deadline or present seat availability invented."
+    },
+    {
+      "ids": ["otaru-business-support-market-20261208"],
+      "localEvidence": "/private/tmp/otaru-business-market-20261108.pdf",
+      "url": "https://otarucci.jp/%E3%80%8C%E5%BF%9C%E6%8F%B4%E8%B2%A9%E5%A3%B2%E4%BC%9A%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+      "corroboratingUrls": ["https://otarucci.jp/wp-content/uploads/2026/10/da947103c019178551486bf229700310.pdf", "https://www.nagasakiya.co.jp/store/shop_detail.php?shop_id=221"],
+      "notes": "December 8, 10:00–16:00, Nagasakiya Otaru 2F. Complete one-page flyer downloaded, rendered and visually inspected. Official store page verifies 2-20-1 Inaho. Free price explicitly means exhibitor fee, not free goods. Official flyer has tighter exhibitor conditions (small business within five years, business registration in Otaru, consent to terms, restrictions on competing with 2F tenants) than the short web notice; summary points exhibitors to complete terms. No visitor booking requirement invented."
+    },
+    {
+      "ids": ["otaru-jobnavi-expo-20270122"],
+      "url": "https://otaru-jobnavi.jp/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%EF%BC%91%E6%9C%88%EF%BC%92%EF%BC%92%E9%87%91%E3%83%BB%EF%BC%92%EF%BC%93%E5%9C%9F-%E5%90%88%E5%90%8C%E4%BC%81%E6%A5%AD%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%87%BA/",
+      "notes": "Previously withheld while password-protected. Official October 27 public notice now verifies January 22 and 23, 2027, each 13:00–16:00, Wing Bay Building 3 2F at 11-3 Chikko, free/no booking/no resume/casual dress/flexible entry for jobseekers. Exhibitors apply by November 20, 2026; do not apply exhibitor deadline to jobseeker attendance. One inclusive two-day event."
+    }
+  ],
+  "ongoingUpdates": [
+    {
+      "title": "小規模事業者持続化補助金",
+      "patch": {"label": "受付中・12/15締切", "sourceCheckedAt": "2026-11-08", "expiresAt": "2026-12-15"},
+      "result": "The general round 20 and startup round 4 both opened applications November 5; deadlines remain December 15. General scheme is 17:00, Form 4 issuance request deadline December 4. Existing summary remains accurate; only label needs tense update.",
+      "evidenceUrls": ["https://r6.jizokukahojokin.info/index.php", "https://r6.jizokukahojokin.info/sogyo/index.php"],
+      "translations": {
+        "ja": {"title": "小規模事業者持続化補助金", "label": "受付中・12/15締切", "summary": "一般型通常枠第20回・創業型第4回は2026年11月5日受付開始、12月15日締切。一般型の事業支援計画書（様式4）発行受付は12月4日までです。要件と提出期限を公式要領でご確認ください。"},
+        "en": {"title": "Small Business Sustainability Subsidy", "label": "Applications open; deadline December 15", "summary": "Applications for general round 20 and startup round 4 run November 5–December 15, 2026. The general scheme's Form 4 request deadline is December 4. Check official eligibility and deadlines."},
+        "zh-Hant": {"title": "小規模事業者持續化補助金", "label": "受理中・12月15日截止", "summary": "一般型第20次及創業型第4次於2026年11月5日至12月15日受理。一般型的事業支援計畫書（樣式4）申請截止為12月4日；請確認官方資格與期限。"},
+        "zh-Hans": {"title": "小规模经营者持续经营补助金", "label": "受理中・12月15日截止", "summary": "一般型第20轮及创业型第4轮于2026年11月5日至12月15日受理。一般型的事业支持计划书（样式4）申请截止日为12月4日；请确认官方条件和期限。"},
+        "ko": {"title": "소규모 사업자 지속화 보조금", "label": "접수 중 · 12월 15일 마감", "summary": "일반형 제20차·창업형 제4차 접수는 2026년 11월 5일~12월 15일. 일반형 사업지원계획서(양식 4) 발급 신청은 12월 4일 마감. 공식 자격·기한을 확인하세요."}
+      }
+    }
+  ],
+  "newOngoing": [
+    {
+      "title": "小樽ジョブナビEXPO2027 出展企業募集",
+      "category": "business",
+      "label": "11/20申込締切",
+      "sourceCheckedAt": "2026-11-08",
+      "expiresAt": "2026-11-20",
+      "summary": "2027年1月22・23日の合同企業説明会への出展企業を募集。出展無料、最大40社。小樽市内の事業所・就業場所や求人条件などの応募要件があり、応募多数の場合は選定されます。",
+      "source": "小樽地域雇用創造協議会",
+      "url": "https://otaru-jobnavi.jp/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%EF%BC%91%E6%9C%88%EF%BC%92%EF%BC%92%E9%87%91%E3%83%BB%EF%BC%92%EF%BC%93%E5%9C%9F-%E5%90%88%E5%90%8C%E4%BC%81%E6%A5%AD%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%87%BA/",
+      "translations": {
+        "ja": {"title": "小樽ジョブナビEXPO2027 出展企業募集", "label": "11/20申込締切", "summary": "2027年1月22・23日の合同企業説明会への出展企業を募集。出展無料、最大40社。小樽市内の事業所・就業場所や求人条件などの応募要件があり、応募多数の場合は選定されます。"},
+        "en": {"title": "Otaru Job Navi EXPO 2027: Exhibitor Applications", "label": "Apply by November 20", "summary": "Employers can apply to exhibit at the January 22–23, 2027 job fair. No exhibitor fee, up to 40 businesses. Eligibility includes Otaru premises and workplaces plus vacancy requirements. Selection applies if oversubscribed."},
+        "zh-Hant": {"title": "小樽Job Navi EXPO2027企業出展招募", "label": "11月20日截止", "summary": "招募2027年1月22、23日聯合企業說明會的出展企業，免費、最多40家。須符合小樽市內事業所與工作地點、職缺等條件；超額時進行甄選。"},
+        "zh-Hans": {"title": "小樽Job Navi EXPO2027企业参展招募", "label": "11月20日截止", "summary": "招募2027年1月22、23日联合企业说明会的参展企业，免费、最多40家。须符合小樽市内营业地点与工作地点、职位等条件；超额时进行筛选。"},
+        "ko": {"title": "오타루 Job Navi EXPO 2027 참가 기업 모집", "label": "11월 20일 마감", "summary": "2027년 1월 22~23일 합동 기업 설명회 참가 기업 모집. 출전료 무료, 최대 40개사. 오타루 소재 사업장·근무지와 구인 조건 등 요건이 있으며 신청 초과 시 선정합니다."}
+      }
+    }
+  ],
+  "notAdded": [
+    {"title": "令和9年度税制改正に係る説明会", "reason": "The actual event was November 6 in Sapporo/online and is already over on November 8. Publication date is not treated as an event date."},
+    {"title": "外国人材採用と共生セミナー・北海道カスタマーハラスメント実践編", "reason": "Dates verified for November 16, November 26 and December 14, but Sapporo/online venues rather than local Otaru events. Retained the previous audit's local-only scope."},
+    {"title": "小樽商科大学ビジネススクールフォーラム・ビジネスと人権セミナー", "urls": ["https://nyushi.otaru-uc.ac.jp/news/85409/", "https://www.otaru-uc.ac.jp/cgs_news/560885/"], "reason": "Official dates verified, but venue is Sapporo satellite / Sapporo ACU (some online options), not Otaru city. Not added to local calendar."},
+    {"title": "デジタル化・AI導入補助金（レジ）", "reason": "Official notice says January–March 2027 application dates are still under adjustment; did not invent opening or closing dates."},
+    {"title": "北海道人材確保支援事業", "reason": "Chamber July notice reports a December 15 extension, while current program site's metadata still says old August eligibility cutoff. Not added as a fresh active opportunity without reconciling the current application status and complete eligibility rules."},
+    {"title": "AKINDO Lab by Spady", "reason": "No additional organizer-confirmed date provided for November/December. Existing October entry remains archived; no future date inferred."},
+    {"title": "ハローワーク小樽12月会社説明会", "reason": "Official site currently recruits participating employers; no finalized December jobseeker timetable found. Did not extrapolate dates from November."}
+  ],
+  "validation": {
+    "duplicateAudit": "Searched all current event source files for event names, dates and ID stems before additions. Four upcoming existing records were rechecked but not duplicated.",
+    "translations": "All 11 additions include English, Traditional Chinese, Simplified Chinese and Korean names, summaries, descriptions and venues. Known facts, contact details and official links retained; employer and lecturer names kept unchanged.",
+    "scope": "Only the new events module and this research record were edited by this subtask. Build, git commit and publication are parent responsibilities."
+  }
+}

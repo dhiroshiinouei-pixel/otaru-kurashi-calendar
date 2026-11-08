@@ -7,6 +7,10 @@ import discoveredEvents from '../data/events-discovered-20260925.mjs';
 import childCivicUpdates from '../data/events-child-civic-20261013.mjs';
 import tourismUpdates from '../data/events-tourism-20261013.mjs';
 import businessUpdates from '../data/events-business-20261013.mjs';
+import novemberChildCivic from '../data/events-child-civic-20261108.mjs';
+import novemberTourism from '../data/events-tourism-20261108.mjs';
+import novemberBusiness from '../data/events-business-20261108.mjs';
+import novemberResident from '../data/events-resident-20261108.mjs';
 
 // Evaluate the generator without invoking build() or writing generated files.
 const toolsDir = path.dirname(fileURLToPath(import.meta.url));
@@ -18,7 +22,7 @@ class TestDate extends Date {
   constructor(...args) { super(...(args.length ? args : ['2026-10-05T12:00:00+09:00'])); }
   static now() { return Date.parse('2026-10-05T12:00:00+09:00'); }
 }
-const context = vm.createContext({ fs, path, discoveredEvents, childCivicUpdates, tourismUpdates, businessUpdates, __testToolsDir: toolsDir, Date: TestDate, Intl, URLSearchParams, URL, console });
+const context = vm.createContext({ fs, path, discoveredEvents, childCivicUpdates, tourismUpdates, businessUpdates, novemberChildCivic, novemberTourism, novemberBusiness, novemberResident, __testToolsDir: toolsDir, Date: TestDate, Intl, URLSearchParams, URL, console });
 vm.runInContext(source + `\nglobalThis.api = {events, rawEvents, copy, normalizeEvent, statusFor, statusLabelFor, eventsForDate, monthEvents, formatTimeRange, formatEventDateTime, googleCalendarUrl, eventJsonLd, toGoogleDate, addMinutesToGoogleDateTime, fmtDate, clientScript};`, context);
 const api = context.api;
 let checks = 0;

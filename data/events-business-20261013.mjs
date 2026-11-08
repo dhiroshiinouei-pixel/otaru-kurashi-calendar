@@ -87,12 +87,13 @@ export default [
     registrationUrl: appealRegistrationUrl,
     price: free, reservation: content.reservation, reservationRequired: true, reservationStatus: 'required',
     audience: localized(['小樽地域の企業・事業主・従業員、創業希望者、小樽市内で新規事業や事業所拡大を検討する企業', 'Otaru-area business owners and staff, prospective entrepreneurs, and businesses considering new operations or expansion in Otaru', '小樽地區企業經營者與員工、計畫創業者，以及考慮在小樽開展或擴展業務的企業', '小樽地区企业经营者与员工、计划创业者，以及考虑在小樽开展或扩展业务的企业', '오타루 지역 기업의 사업주·직원, 창업 희망자, 오타루 내 신규 사업·사업장 확대를 검토하는 기업']),
-    sourceCheckedAt: '2026-10-26', updatedAt: '2026-10-26',
+    sourceCheckedAt: start === '2026-11-12' ? '2026-11-08' : '2026-10-26', updatedAt: '2026-10-26',
     translations,
     });
   }),
   ...['2026-11-05', '2026-11-12', '2026-11-19', '2026-11-26'].map(start => event({
     id: `otaru-management-consultation-${start.replaceAll('-', '')}`, category: 'business', start,
+    sourceCheckedAt: start >= '2026-11-08' ? '2026-11-08' : '2026-10-13',
     title: '経営力強化のための個別相談会',
     time: '10:00 / 11:00 / 13:30 / 14:30 / 15:30',
     timeTranslations: localized(['相談開始枠 10:00 / 11:00 / 13:30 / 14:30 / 15:30（各約45分）', 'Appointment starts: 10:00 AM / 11:00 AM / 1:30 PM / 2:30 PM / 3:30 PM JST (about 45 minutes each)', '諮詢開始時段：10:00 / 11:00 / 13:30 / 14:30 / 15:30（各約45分鐘，日本時間）', '咨询开始时段：10:00 / 11:00 / 13:30 / 14:30 / 15:30（各约45分钟，日本时间）', '상담 시작 시간: 10:00 / 11:00 / 13:30 / 14:30 / 15:30 (각 약 45분, 일본 시간)']),

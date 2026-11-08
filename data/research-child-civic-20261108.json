@@ -1,0 +1,62 @@
+{
+  "checkedAt": "2026-11-08",
+  "timezone": "Asia/Tokyo",
+  "scope": "Current official Otaru parenting, library, museum, literature, municipal sports and council notices. Verified additions, not a claim of exhaustive coverage.",
+  "addedModule": "data/events-child-civic-20261108.mjs",
+  "newRecordCount": 28,
+  "datePolicy": "Inclusive dates; separate records for non-consecutive sessions. Published closure dates are excluded. New dates begin after November 8 because the day's museum sessions had already finished at the time of this audit.",
+  "primarySources": [
+    {"url":"https://www.city.otaru.lg.jp/event_list/event-news100.html","notes":"Current city event index. Read newer October 26–November 2 child and sports notices; not used as a substitute for event details."},
+    {"url":"https://www.city.otaru.lg.jp/navi/kosodate-eventnews.html","notes":"Parenting event index. Some cached listing entries lagged newer event notices, so detailed pages and the main event-news index were checked."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2023031900017/otarumuseum.html","notes":"Museum notice updated October 21. Vehicle cover activity November 7,8,14,15,21,22,23,28,29, 09:30–12:00, free, phone booking, cancelled for strong winds/rain. Added only seven future sessions. Fossil walk November 23 10:00–12:00, elementary age and older, 10 first-come places, insurance JPY200 plus venue entry general JPY500/elementary JPY200, apply November1–16. Existing November21 diary lounge was not duplicated."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2021081300023/","notes":"Current November17 aroma hand-care course 10:00–11:00. Seven preschool-child guardians and up to seven childcare places; November10 application deadline, lottery. Workshop at Okusawa Chuo Community Hall, childcare at Genki. Fee and hall street number not stated, so not invented."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2021081300030/","notes":"November25 wreath class 10:00–11:00 at Wakuwaku Hiroba log house, Asari Kindergarten. Preschool-child families, seven groups by lottery, JPY300/group, November16 application deadline."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2021081300016/","notes":"November27 oral-care workshop 10:00–11:00, Asobo at Zenibako Nursery, preschool-child families, ten groups, November10 deadline, lottery. No fee asserted."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2020111100053/","notes":"December1,8,15,22 10:30–12:00, four-session baby course at Tomioka Children's Center, babies6–9 months with guardians, ten groups, free, November25 application deadline, lottery. Second session includes nutritionist."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2020111100107/","notes":"December11 parent/child play 10:30–11:30 at Inakita Community Center gym on4F. Preschool families, free, first50 groups, November1–30 signup, parking only4F."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2026100900024/","notes":"December12 Shinkansen construction-site visit 10:00–12:30; meet09:50 at Working Women's Center Wing Bay1/4F. Otaru-resident or Otaru-school junior-high students, guardians allowed, about20, free, November27 deadline. Official registrationURL verified by link on this page. Schedule can change with weather/construction."},
+    {"url":"https://www.otaru-lib.jp/kids_news/56.html","notes":"Direct HTTP response on November8 confirms November6,13,20 and December4,11,18 11:00–11:30. Search/open cached old August/September content; fresh curl response overrode that cache. Only December11,18 unregistered. Existing series terms/venue/free/no booking retained from official Q4 programme."},
+    {"url":"https://www.otaru-lib.jp/kids_news/56_1.html","notes":"Direct HTTP response confirms December9 15:30–16:00 storytelling. November regular session not held because puppet show November3. Added December9 only; prior series terms/venue retained from official Q4 programme."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2022100700022/file_contents/R8-10-12-C.pdf","notes":"Previously verified official Q4 programme pp9–10 supplies library series descriptions, venue, free admission and no-registration conditions; new individual dates independently verified on current library HTML."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2026102800025/","notes":"Literature radio-drama exhibit November14–February28, adultJPY300, detailed exceptions to Monday closures. Free40-place lectures December6 and13,14:00–15:30; book at museum/phone. Proper personal names preserved in Japanese, not guessed into unofficial foreign names."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2021073100013/","notes":"Museum calendar supplies exact November–February closures matching exhibition notice, including open November23 and January11, closed November24/25, Dec29–Jan3, Jan12/13, Feb12/24."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2020102200380/file_contents/2025-guide.pdf","notes":"City facility guide corroborates Literary Museum hours09:30–17:00, last admission16:30. Event-specific closure list takes precedence."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2025111600015/","notes":"Updated November5,2026. Student tanka exhibit November15–29, free; closed November16/24/25, open23. Separate admission for other galleries."},
+    {"url":"https://otaru.gr.jp/fall?cond=441953","notes":"Tourism association event-specific view: Oshoro stone-circle panel exhibit November12–December6 09:30–17:00, museum entrance hall, Tuesday closures, free. Related lecture November29 13:30–15:30, doors13:00 at sightseeing boat terminal, free/no booking. Separate venue correctly retained."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2023031200049/otarumuseum.html","notes":"Museum Main Building opening09:30–17:00, Tuesday closure (next weekday if holiday). Used for panel exhibit closure checks."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2026040600169/","notes":"December2/9 basic balance-ball class11:00–11:40, gym2, free,10 people, one-session attendance possible, November2–22 applications, lottery. Official short-form URL followed read-only. Eligibility discrepancy expressly disclosed in all5 languages."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2022042500025/","notes":"November14 preschool sports event confirmed10:00–12:00,30,free. Application deadline November4 has passed; patch below marks closed, not sold out or cancelled."},
+    {"url":"https://www.city.otaru.lg.jp/docs/2020112500241/","notes":"City council plenary page updated October2 still lists2026 third session September8–October1 as newest. December dates not inferred."}
+  ],
+  "existingEventUpdates": [
+    {
+      "id":"otaru-kids-play-all-20261114",
+      "file":"data/events-child-civic-20261013.mjs",
+      "reason":"November4 application deadline has passed; event itself remains scheduled.",
+      "patch": {
+        "url":"https://www.city.otaru.lg.jp/docs/2022042500025/",
+        "sourceCheckedAt":"2026-11-08",
+        "updatedAt":"2026-11-08",
+        "reservationStatus":"closed",
+        "summary":"幼稚園・保育園の園児が気軽に体を動かす無料イベント。定員30人。申込は11月4日に終了しています。",
+        "reservation":{"ja":"11月4日申込締切・受付終了","en":"Registration closed November 4","zh-Hant":"11月4日報名截止","zh-Hans":"11月4日报名截止","ko":"11월 4일 신청 마감"},
+        "translations": {
+          "en":{"summary":"Free physical play for preschool children. Capacity 30. Registration closed November 4.","description":"Free physical play for preschool children. Capacity 30. Registration closed November 4.","reservation":"Registration closed November 4"},
+          "zh-Hant":{"summary":"幼兒免費運動活動，30人。報名已於11月4日截止。","description":"幼兒免費運動活動，30人。報名已於11月4日截止。","reservation":"11月4日報名截止"},
+          "zh-Hans":{"summary":"幼儿免费运动活动，30人。报名已于11月4日截止。","description":"幼儿免费运动活动，30人。报名已于11月4日截止。","reservation":"11月4日报名截止"},
+          "ko":{"summary":"미취학 아동을 위한 무료 신체 활동입니다. 정원 30명이며 11월 4일에 신청이 마감됐습니다.","description":"미취학 아동을 위한 무료 신체 활동입니다. 정원 30명이며 11월 4일에 신청이 마감됐습니다.","reservation":"11월 4일 신청 마감"}
+        }
+      }
+    }
+  ],
+  "existingVerifiedWithoutNewRecord":["library-tarupiyo-20261113","library-tarupiyo-20261120","library-tarupiyo-20261204","library-tarubato-autumn-food-20261121","otaru-inagaki-diary-lounge-20261121","otaru-student-research-exhibition-20261030","otaru-lepio-festival-20261115","otaru-kids-play-all-20261114"],
+  "notAddedOrDiscrepancies":[
+    {"event":"2026 December city council plenary","reason":"No exact dates published on the latest official plenary page; previous-year December dates not reused."},
+    {"event":"Basic balance-ball course","reason":"Eligibility table and main list include Otaru students, but a note says only residents/workers. Added accurate dates while explicitly instructing student-only applicants to confirm eligibility with the gym. No unsupported blanket eligibility assertion."},
+    {"event":"December Tarubato Club","reason":"Official live HTML confirms December5/19,14:00–15:00, but new programme-specific venue/content on linked poster not fully checked. Not added in this pass."},
+    {"event":"Aroma and oral-care workshops","reason":"No fee explicitly stated in detailed notices; not labeled free."},
+    {"event":"November7/8 vehicle covers and November8 dance","reason":"Finished by the time of audit; no new past-date records added. Existing dance record retained."},
+    {"event":"Fossil walk meeting point","reason":"Official page names Iro-uchi district but not an exact meeting point. Map points to the district and all languages tell users to confirm the meeting point when booking."}
+  ],
+  "validation":{"moduleImport":"passed","newRecords":28,"localDuplicateIds":0,"existingIdOrTitleStartDuplicates":0,"languages":["ja","en","zh-Hant","zh-Hans","ko"],"buildBrowserAndProduction":"Parent agent handles integration and deployment; not run by this subagent."}
+}

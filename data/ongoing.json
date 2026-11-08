@@ -54,9 +54,9 @@
   {
     "title": "小規模事業者持続化補助金",
     "category": "business",
-    "label": "11/5受付開始",
+    "label": "受付中・12/15締切",
     "expiresAt": "2026-12-15",
-    "sourceCheckedAt": "2026-10-13",
+    "sourceCheckedAt": "2026-11-08",
     "summary": "一般型通常枠第20回・創業型第4回は2026年11月5日受付開始、12月15日締切。一般型の事業支援計画書（様式4）発行受付は12月4日までです。要件と提出期限を公式要領でご確認ください。",
     "source": "小樽商工会議所",
     "url": "https://otarucci.jp/%E3%80%90%E5%A4%96%E9%83%A8%E6%83%85%E5%A0%B1%E3%80%91%E4%B8%AD%E5%B0%8F%E3%83%BB%E5%B0%8F%E8%A6%8F%E6%A8%A1%E4%BC%81%E6%A5%AD%E8%B3%83%E4%B8%8A%E3%81%92%E7%92%B0%E5%A2%83%E6%95%B4%E5%82%99%E7%AD%89-2/"
@@ -142,5 +142,15 @@
     "summary": "7月〜8月の毎週火・木・土曜夜に開催される、予約不要・参加無料のライトアップ散策ガイドツアーです。",
     "source": "一般社団法人 小樽観光協会",
     "url": "https://otaru.gr.jp/tourist/otarulight-up-guide2026"
+  },
+  {
+    "title": "小樽ジョブナビEXPO2027 出展企業募集",
+    "category": "business",
+    "label": "11/20申込締切",
+    "sourceCheckedAt": "2026-11-08",
+    "expiresAt": "2026-11-20",
+    "summary": "2027年1月22・23日の合同企業説明会への出展企業を募集。出展無料、最大40社。小樽市内の事業所・就業場所や求人条件などの応募要件があり、応募多数の場合は選定されます。",
+    "source": "小樽地域雇用創造協議会",
+    "url": "https://otaru-jobnavi.jp/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%EF%BC%91%E6%9C%88%EF%BC%92%EF%BC%92%E9%87%91%E3%83%BB%EF%BC%92%EF%BC%93%E5%9C%9F-%E5%90%88%E5%90%8C%E4%BC%81%E6%A5%AD%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%87%BA/"
   }
 ]
