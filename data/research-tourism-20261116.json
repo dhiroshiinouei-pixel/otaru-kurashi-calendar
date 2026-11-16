@@ -1,0 +1,107 @@
+{
+  "checkedAt": "2026-11-16",
+  "timezone": "Asia/Tokyo",
+  "dataModule": "data/events-tourism-20261116.mjs",
+  "newEventCount": 12,
+  "scope": "Tourism, cultural venues, private facilities, Otaru Aquarium, Wing Bay Otaru, historic buildings and public concerts. Municipal museums/library and child programmes are researched separately.",
+  "handling": [
+    "All end dates are inclusive. No annual recurrence or unknown finishing time is inferred.",
+    "Four foreign-language name, summary, venue and time translations accompany Japanese data. Known fees and booking restrictions are preserved.",
+    "New November Wakuwaku Market is distinct from the existing October edition. Ten explicitly closed dates are excluded; November3 is not excluded because the organizer flyer includes it.",
+    "Santa message activity follows published museum hours, with Tuesday closures excluded. No separate activity fee or free-admission claim is invented.",
+    "School festival source disagreement is visible in every language: organizer flyer says10:30–17:00 planned, article body says10:00. No exact startTime/endTime are set until clarified. Performer application deadline is distinct from visitor admission.",
+    "Existing events are not deleted: cancelled talks keep their archive URLs/status, and sold-out aquarium sessions remain identifiable as unavailable for new registration.",
+    "Source images were inspected only for verification; source prose and images are not republished."
+  ],
+  "sources": [
+    {
+      "url": "https://wingbay-otaru.co.jp/wingbay-kawamura-1-2/",
+      "eventIds": ["otaru-wakuwaku-market-20261102"],
+      "verified": "Official November11 article gives throughNovember30,10:00–17:00,Building1/2F opposite Village Vanguard, closed weekends/November13/23. Linked organizer flyer confirms startNovember2 and free participation; final day may close early.",
+      "flyer": "https://wingbay-otaru.co.jp/wp-content/uploads/2026/11/%E5%B0%8F%E6%A8%BD%E3%83%99%E3%83%AB%E3%82%B3%E4%BC%9A%E9%A4%A8A4%E4%BF%AE%E6%AD%A3_A-720x1024.jpg"
+    },
+    {
+      "url": "https://wingbay-otaru.co.jp/wingbay-tanaporn-1-2/",
+      "eventIds": ["otaru-simmons-sale-20261127"],
+      "verified": "November27–29,10:00–18:00; Wing Bay Building1/2F; beds/mattresses/pillows. Credit-card-only purchases, no cash. Admission/booking conditions not stated and not inferred."
+    },
+    {
+      "url": "https://kyu-nippon-yusen-otaru.jp/archives/event/%E3%80%9011%E6%9C%8818%E6%97%A5%EF%BC%88%E6%B0%B4%EF%BC%89%EF%BD%9E12%E6%9C%8825%E6%97%A5%EF%BC%88%E9%87%91%EF%BC%89-%E9%96%8B%E5%82%AC%E3%80%91%E3%82%B5%E3%83%B3%E3%82%BF%E3%82%AF%E3%83%AD%E3%83%BC",
+      "eventIds": ["otaru-yusen-santa-message-20261118"],
+      "verified": "2026November18–December25 shown on official event archive and individual notice. Visitors hang messages on the Christmas tree; messages delivered to Hiroo Santa Land. Museum opening09:30–17:00,closed Tuesdays."
+    },
+    {
+      "url": "https://kyu-nippon-yusen-otaru.jp/archives/event/%E3%80%9012%E6%9C%8820%E6%97%A5%EF%BC%88%E6%97%A5%EF%BC%89-%E9%96%8B%E5%82%AC%E3%80%91christmas-jazz-night",
+      "eventIds": ["otaru-yusen-christmas-jazz-20261220"],
+      "verified": "2026December20,doors18:00/start19:00,finish not announced; business hall;3800yen tax/one drink included,80people; official-form booking byDecember19 noon,one person per form,pay on arrival/check in10min before. No sold-out notice.",
+      "registrationUrl": "https://form.run/@hibiya-ccBOn94FZ6UfwhmDa3LI"
+    },
+    {
+      "url": "https://otaru.gr.jp/fall?cond=month#440962",
+      "eventIds": ["otaru-mannaka-handmade-market-20261128"],
+      "verified": "Tourism-association entry and organizer flyer agree on2026November28–29,11:00–16:00,free,Ura-Otaru Montparnasse Inaho4-3-9. The venue's actual calendar deep-link is retained as the official event link. Its JS-only event content was not extracted, so facts use the association-hosted original flyer.",
+      "flyer": "https://otaru.gr.jp/wp-content/uploads/2026/10/c072d32a46d0bebd36e8ebd80370b619-724x1024.png",
+      "eventUrl": "https://www.uraotarumontparnasse.com/events#calendar-25f785df-33c1-48a0-b98f-6d3b1edd27be-event-556d60af-05b9-4302-a1bd-453f741bce23"
+    },
+    {
+      "url": "https://otaru.gr.jp/event/school-culture-festival2026",
+      "eventIds": ["otaru-school-culture-festival-20261206"],
+      "verified": "2026December6,WingBay1F NatureChamber/3F Otaruza,free. Organizer flyer states10:30–17:00 planned,while body states10:00; discrepancy explicitly displayed. Organizer Otaru Minato Lions Club; performer applications closedNovember6.",
+      "flyer": "https://otaru.gr.jp/wp-content/uploads/2026/11/n20260910114611f8e0_a941eb21c273-1077x1536.jpg"
+    },
+    {
+      "url": "https://www.otarushiminkaikan.jp/center/event/",
+      "eventIds": ["otaru-the-quartet-showa-20261118", "otaru-ouc-chamber-orchestra-20261121", "otaru-tiny-concert-20261122", "otaru-year-thanks-concert-20261128", "otaru-ouc-plectrum-concert-20261213"],
+      "verified": "Venue official2026November/December programme verifies titles/dates/start times/prices. QuartetNov18 starts13:00,3000advance/3500day; chamberorchestraNov21 starts17:00,800yen,preschoolfree;TinyNov22 starts13:30free;thanksconcertNov28 starts13:30,2000general/2500day,highschoolandyoungerfree;plectrumDec13 starts14:00,600advance/700day,primaryandyounger/65+free. No guessed end times."
+    },
+    {
+      "url": "https://www.otarushiminkaikan.jp/center/news/detail/?id=3726",
+      "eventIds": ["otaru-the-quartet-showa-20261118"],
+      "verified": "Individual venue announcement for2026November18; all reserved seating. Authorized ticket page https://www.gettiis.jp/event/detail/101874/H35814 confirms13:00 and sellerマイソングエンタテイメント. Volatile remaining-ticket count not copied."
+    },
+    {
+      "url": "https://www.ryokyukai.com/",
+      "eventIds": ["otaru-ouc-chamber-orchestra-20261121"],
+      "verified": "University alumni association confirms2026November21,doors16:30/start17:00,MarineHall,800yen advance/day,preschoolfree. Otaru City's official account announcement https://otaru.mypl.net/shop/00000380093/news?d=3393553 additionally confirms end19:00."
+    },
+    {
+      "url": "https://www.authent.co.jp/special-offers/post-6086/",
+      "eventIds": ["otaru-patron-cocktail-tour-20261122"],
+      "verified": "Hotel official confirms2026November22,17:30–21:00,Captain'sBar,6000yen includingtax/service/4drinkvouchers/1foodticket,7bartenders/DJTAMA. Official linked TableCheck plan explicitly excludes under20s.",
+      "bookingSource": "https://www.tablecheck.com/lo/shops/authent-casablanca/reserve?menu_lists=698d49e1f1ce2e23158cdd09"
+    }
+  ],
+  "existingUpdated": [
+    {
+      "ids": ["otaru-aquarium-otaria-tour-20261121", "otaru-aquarium-otaria-tour-20261122"],
+      "file": "data/events-tourism-20261108.mjs",
+      "url": "https://otaru-aq.jp/choineta/news/news-36934",
+      "change": "Official notice addedNovember9 says registration closed after capacity reached. Set reservationStatus soldOut, update Japanese/four translated summaries and reservation notices, checked/updatedAtNovember16. Dates/fees unchanged."
+    },
+    {
+      "ids": ["otaru-art-base-nakasendo-talk-20261107", "otaru-art-base-nakasendo-talk-20261123"],
+      "file": "data/events-tourism-20261013.mjs",
+      "url": "https://www.nitorihd.co.jp/otaru-art-base/information/%E3%80%90%E3%81%8A%E8%A9%AB%E3%81%B3%E3%80%91%E4%BC%81%E7%94%BB%E5%B1%95%E9%96%A2%E9%80%A3%E3%80%8C%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E3%83%88%E3%83%BC%E3%82%AF%E3%80%8D%E4%B8%AD%E6%AD%A2/",
+      "change": "OrganizerNovember12 apology cancels both talks. Set eventStatus EventCancelled, replace summary in5languages, keep original planned dates/times for archive, link cancellation notice, checked/updatedAtNovember16. Main exhibition remains active toDecember6. Tourism listing has not caught up; organizer notice takes precedence."
+    }
+  ],
+  "existingReviewedUnchanged": [
+    {"ids": ["otaru-aquarium-autumn-seal-guide-20261121", "otaru-aquarium-autumn-seal-guide-20261122", "otaru-aquarium-autumn-seal-guide-20261123"], "url": "https://otaru-aq.jp/choineta/news/news-36958", "result": "No cancellation; same-day09:30registration/12:20–12:50guide and eligibility/fee unchanged."},
+    {"ids": ["otaru-yusen-foil-workshop-20261122", "otaru-yusen-curator-tour-20261122", "otaru-yusen-special-live-20261129", "otaru-yusen-shimenawa-20261219"], "url": "https://kyu-nippon-yusen-otaru.jp/archives/event", "result": "Each individual official page opened; dates/times/fees unchanged, no cancellation or full announcement. Shimenawa booking remains open throughDecember18noon."},
+    {"ids": ["otaru-sweets-festa-20261120"], "url": "https://otaru-sweetsfesta.jp/", "result": "November20–23,10:00–17:00 unchanged. November16 correction-image notice concerns one vendor product quantity (5 rather than30pieces), not calendar date/time; not a new event."},
+    {"ids": ["otaru-art-base-nakasendo-20261024"], "url": "https://www.nitorihd.co.jp/otaru-art-base/informations/", "result": "Exhibition active; only related gallery talks cancelled. Existing closed Wednesdays remain correct."}
+  ],
+  "notAddedOrPending": [
+    {"item": "天狗山山麓CAFÉ November16–22", "url": "https://tenguyama.ckk.chuo-bus.co.jp/", "reason": "Official temporary cafe announcement confirms10:30–16:30,lastorder16:00; routine food-service pop-up omitted from this12event update. Ropeway remains closed untilNovember27; do not imply mountain activities operating."},
+    {"item": "Aquarium archive video lectures", "url": "https://otaru-aq.jp/choineta/news/news-37122", "reason": "November9 announcement is on-demand viewing, not newly scheduled in-person events. Possible ongoing-resource addition by parent, not fabricated event dates."},
+    {"item": "Wing Bay おたるわくわくフェス / dinosaur event", "url": "https://wingbay-otaru.co.jp/", "reason": "November15 andNovember14–15 respectively ended before this update; not added as future events."},
+    {"item": "Public hall entries labelled only seminar/rehearsal/piano recital/関係者", "url": "https://www.otarushiminkaikan.jp/center/event/", "reason": "No assumptions of public admission or specific programme made."},
+    {"item": "December19–January31 青舎又猫 exhibition", "url": "https://otaru.gr.jp/winter", "reason": "Official seasonal listing gives dates but cafe hours/closed days/event participation details were not verified; not added as an every-day event."},
+    {"item": "Municipal museum SEN exhibition and relatedDecember5 programmes", "url": "https://otaru.gr.jp/winter", "reason": "Delegated to child/civic researcher for authoritative municipal details and deduplication."}
+  ],
+  "checks": [
+    "ESM import succeeded:12 new records; zero ID collisions against427 earlier records; required base fields and all4nonJapanese translation sets present.",
+    "Existing relevant titles searched to avoid date/title duplicates. Repeating November market is not a duplicate of the endedOctober edition.",
+    "Build and production publication reserved for parent; no git/build/deployment commands run by this subtask."
+  ]
+}

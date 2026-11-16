@@ -1,4 +1,4 @@
-// Upcoming local employment and business information checked on 2026-11-08 (JST).
+// Upcoming local employment and business information rechecked on 2026-11-16 (JST).
 // Dates are inclusive. Each separate appointment day is a separate event.
 const langs = ['en', 'zh-Hant', 'zh-Hans', 'ko'];
 const localized = values => Object.fromEntries(['ja', ...langs].map((lang, i) => [lang, values[i]]));
@@ -8,7 +8,7 @@ const tr = (names, summaries, venues) => Object.fromEntries(langs.map((lang, i) 
 const free = localized(['無料', 'Free', '免費', '免费', '무료']);
 const noBooking = localized(['予約不要', 'No reservation required', '無需預約', '无需预约', '예약 불필요']);
 const required = localized(['要事前申込', 'Advance booking required', '須事先報名', '须提前报名', '사전 신청 필수']);
-const event = item => ({ end: item.start, sourceCheckedAt: '2026-11-08', updatedAt: '2026-11-08', ...item });
+const event = item => ({ end: item.start, sourceCheckedAt: '2026-11-16', updatedAt: '2026-11-08', ...item });
 const hwUrl = 'https://jsite.mhlw.go.jp/hokkaido-hellowork/content/contents/002856770.pdf';
 const hwVenue = ['Hello Work Otaru, 2F meeting room (ハローワーク小樽)', 'Hello Work小樽2樓會議室（ハローワーク小樽）', 'Hello Work小樽2楼会议室（ハローワーク小樽）', '헬로워크 오타루 2층 회의실(ハローワーク小樽)'];
 const expoUrl = 'https://otaru-jobnavi.jp/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%EF%BC%91%E6%9C%88%EF%BC%92%EF%BC%92%E9%87%91%E3%83%BB%EF%BC%92%EF%BC%93%E5%9C%9F-%E5%90%88%E5%90%8C%E4%BC%81%E6%A5%AD%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%87%BA/';
@@ -50,18 +50,19 @@ export default [
   }),
   event({
     id: 'otaru-business-succession-consultation-20261120', category: 'business', start: '2026-11-20',
+    updatedAt: '2026-11-16',
     title: '事業承継・事業引継ぎ支援に係る個別相談会',
     time: '10:00〜11:00／13:30〜14:30／15:30〜16:30',
     timeTranslations: localized(['10:00〜11:00／13:30〜14:30／15:30〜16:30（各回予約制）', 'Appointment slots: 10–11 AM / 1:30–2:30 PM / 3:30–4:30 PM JST', '預約時段：10:00–11:00／13:30–14:30／15:30–16:30（日本時間）', '预约时段：10:00–11:00／13:30–14:30／15:30–16:30（日本时间）', '예약 시간: 10:00~11:00 / 13:30~14:30 / 15:30~16:30 (일본 시간)']),
     place: '小樽商工会議所（小樽経済センター）', address: '北海道小樽市稲穂2丁目22-1', mapQuery: '小樽商工会議所 小樽経済センター',
-    summary: '事業承継・事業引継ぎについて相談できる無料の個別相談会。予約枠は10:00〜11:00、13:30〜14:30、15:30〜16:30。各回約1時間、完全予約制です。申込締切は11月13日です。',
+    summary: '事業承継・事業引継ぎについて相談できる無料の個別相談会。予約枠は10:00〜11:00、13:30〜14:30、15:30〜16:30。各回約1時間、完全予約制。11月13日に申込受付を終了しました。',
     source: '小樽商工会議所', organizer: '小樽商工会議所',
     url: 'https://otarucci.jp/%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99%E3%83%BB%E4%BA%8B%E6%A5%AD%E5%BC%95%E7%B6%99%E3%81%8E%E6%94%AF%E6%8F%B4%E3%81%AB%E4%BF%82%E3%82%8B%E5%80%8B%E5%88%A5%E7%9B%B8%E8%AB%87%E4%BC%9A%EF%BC%88-14/',
-    price: free, reservationRequired: true, reservationStatus: 'required',
-    reservation: localized(['11月13日までに事前申込。完全予約制。', 'Book by November 13. Appointment required.', '11月13日前報名，完全預約制。', '11月13日前报名，须预约。', '11월 13일까지 사전 신청. 완전 예약제.']),
+    price: free, reservationRequired: true, reservationStatus: 'closed',
+    reservation: localized(['11月13日申込締切・受付終了。開催は11月20日です。', 'Registration closed November 13. The consultation is scheduled for November 20.', '報名已於11月13日截止。諮詢日期為11月20日。', '报名已于11月13日截止。咨询日期为11月20日。', '11월 13일 신청 마감. 상담은 11월 20일 예정입니다.']),
     translations: tr(
       ['Business Succession and Transfer Consultation', '事業承接與移轉個別諮詢', '企业传承与转让个别咨询', '사업 승계·양도 개별 상담'],
-      ['Free individual advice on business succession and transfer. Appointment slots: 10–11 AM, 1:30–2:30 PM and 3:30–4:30 PM JST, about one hour each. Advance booking required by November 13.', '提供事業承接與移轉的免費個別諮詢。預約時段為10:00–11:00、13:30–14:30、15:30–16:30（日本時間），每次約1小時。完全預約制，11月13日報名截止。', '提供企业传承与转让的免费个别咨询。预约时段为10:00–11:00、13:30–14:30、15:30–16:30（日本时间），每次约1小时。须预约，11月13日报名截止。', '사업 승계·양도에 관한 무료 개별 상담입니다. 예약 시간은 10:00~11:00, 13:30~14:30, 15:30~16:30(일본 시간)이며 회당 약 1시간입니다. 11월 13일까지 사전 예약이 필요합니다.'],
+      ['Free individual advice on business succession and transfer. Appointment slots: 10–11 AM, 1:30–2:30 PM and 3:30–4:30 PM JST, about one hour each. Registration closed November 13.', '提供事業承接與移轉的免費個別諮詢。預約時段為10:00–11:00、13:30–14:30、15:30–16:30（日本時間），每次約1小時。完全預約制，報名已於11月13日截止。', '提供企业传承与转让的免费个别咨询。预约时段为10:00–11:00、13:30–14:30、15:30–16:30（日本时间），每次约1小时。须预约，报名已于11月13日截止。', '사업 승계·양도에 관한 무료 개별 상담입니다. 예약 시간은 10:00~11:00, 13:30~14:30, 15:30~16:30(일본 시간)이며 회당 약 1시간입니다. 11월 13일 신청이 마감되었습니다.'],
       ['Otaru Chamber of Commerce, Otaru Economic Center', '小樽商工會議所（小樽經濟中心）', '小樽商工会议所（小樽经济中心）', '오타루 상공회의소(오타루 경제센터)']),
   }),
   event({

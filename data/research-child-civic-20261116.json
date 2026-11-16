@@ -1,0 +1,135 @@
+{
+  "checkedAt": "2026-11-16",
+  "timezone": "Asia/Tokyo",
+  "newCount": 18,
+  "updatedExistingCount": 5,
+  "scope": "小樽市子育て・教育・図書館・博物館・美術館・生涯スポーツ。既存427件を含む全イベントソースとの重複確認後、公式に開催日を確認できた未登録分だけ追加。",
+  "method": [
+    "公式ページ本文と公式PDF・掲載画像で日付、対象、会場、料金、予約条件を確認。検索結果の古いキャッシュだけを根拠にしない。",
+    "市公式生涯学習R8-10-12.pdfは令和8年10月1日現在、32ページ。使用した紙面はPDFレンダリングを目視確認。",
+    "終了日は包含。連続展示は既存の期間イベント方式を維持し、公式の休館日をexcludedDatesへ設定。",
+    "全新規項目に日本語・英語・繁体字中国語・簡体字中国語・韓国語を用意。固有名詞と日本語住所を保持。",
+    "未発表の料金・予約条件・締切時刻は補わない。未来の申込期間は受付開始前と明示。満席と申込締切経過を別の状態に設定。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.otaru-lib.jp/kids_news/56_2.html",
+      "supplement": "https://www.otaru-lib.jp/kids_news/docs/16ca1a0e956deea707bf72334bd4536422d8fb45.pdf",
+      "eventIds": ["library-tarubook-kamishibai-20261205", "library-tarubato-christmas-20261219"],
+      "facts": "12/5たるBOOK紙芝居と工作、1階児童室。12/19たるばとクリスマス、2階視聴覚室。いずれも14:00–15:00、どなたでも、未就学児は保護者同伴。12月チラシは料金と予約方法を明記しないため無料・申込不要を推定していない。",
+      "visualEvidence": "/private/tmp/otaru-library-december-20261116.png"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2020111300750/",
+      "eventIds": ["otaru-museum-keyring-lab-20261128", "otaru-museum-keyring-lab-20261129"],
+      "facts": "文字キーとUVレジンのチャレンジラボ。今後の開催11/28、29、13:30–14:00。本館2階実験室、先着16人、小3以下は保護者同伴、材料200円＋入館料。当日13時から館内ポッポーで受付。11/7、14、15は終了のため新規追加しない。"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2020111000124/",
+      "supplement": "https://www.city.otaru.lg.jp/docs/2020111000124/file_contents/11gatsu_omote.jpg",
+      "eventIds": ["otaru-wakuwaku-mini-planetarium-20261128"],
+      "facts": "11/28 10:00–11:30、レピオ第4・第5学習室、小学生までと保護者6組先着、300円。黒い画用紙とピンを使用。各講座事前申込、公式フォーム1143535。料金の人/組単位は未記載のため断定しない。",
+      "visualEvidence": "/private/tmp/otaru-wakuwaku-nov-front.jpg"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2023050200020/",
+      "supplement": "https://www.city.otaru.lg.jp/docs/2022100600032/file_contents/R8-10-12.pdf#page=32",
+      "eventIds": ["otaru-kids-cooking-preschool-20261223", "otaru-kids-cooking-elementary-20270108"],
+      "facts": "幼児編12/23、学童編2027/1/8、どちらも10:30–13:00、勤労女性センター調理室。市内在住4〜6歳/小学生と保護者、各12組、無料。申込12/1–11/12/1–18。11/16確認時点で受付開始前。託児希望は電話で相談。",
+      "visualEvidence": "/private/tmp/otaru-learning-q4-p32.png"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2026040600060/",
+      "eventIds": ["otaru-winter-trampoline-20270104", "otaru-winter-trampoline-20270105"],
+      "facts": "令和9年1/4、5 09:30–11:30、市総合体育館第4体育室。市内在住・在学小学生初心者、各20人、無料、1回参加可、保護者同意。令和8年11/30–12/20申込。超過時は参加希望日が多い方を優先して抽選。夏休み欄に前年誤記があるが冬休みの本文・表・年度PDFは一致。"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2022100600032/file_contents/R8-10-12.pdf#page=11",
+      "supplement": "https://www.city.otaru.lg.jp/docs/2026011600013/",
+      "eventIds": ["otaru-child-gymnastics-20270107", "otaru-child-gymnastics-20270108"],
+      "facts": "2027/1/7、8 09:30–11:30、総合体育館。年長〜小2、20人、無料。11/30–12/20申込、超過時抽選。年間表は幼児と広く記すため、より具体的な10/1現在PDFの年長児を採用。部屋番号は未発表で推定しない。",
+      "visualEvidence": "/private/tmp/otaru-q4-page-11.png"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2020111300811/",
+      "eventIds": ["otaru-ski-history-exhibition-20261128"],
+      "facts": "運河館スキー展、2026/11/28〜2027/3/28 09:30–17:00。運河館第一展示室、入館料のみ、申込不要、どなたでも。12/29〜1/3休館。運河館には本館の火曜休館を誤適用していない。"
+    },
+    {
+      "url": "https://otaru.gr.jp/wp-content/uploads/2026/10/33f7a466533cf0495147a11f797342bd.pdf",
+      "supplement": "https://www.city.otaru.lg.jp/docs/2022100600032/file_contents/R8-10-12.pdf#page=26",
+      "eventIds": ["otaru-sen-arai-yoshinori-exhibition-20261205", "otaru-sen-concert-20261205", "otaru-sen-artist-talk-20261205"],
+      "facts": "市立美術館の主催チラシ（観光協会配信）3ページを目視。SEN展12/5〜2027/3/21、09:30–17:00、3階一原有徳記念ホール。一般700円、高校生・市内高齢者350円、中学生以下無料。12/5篠笛14:00–14:40、山口千那。トーク15:00–16:00、荒井善則。関連企画各50人、電話事前予約、観覧券必要。英語名Yoshinori Araiは主催チラシで確認。",
+      "closures": "月曜日（1/11は開館）、12/29–1/3、1/12、1/13、2/12、2/24をチラシ通りに除外。最終入館16:30は美術館利用案内で確認。",
+      "visualEvidence": ["/private/tmp/otaru-sen-poster-20261116.png", "/private/tmp/otaru-sen-poster-p2.png", "/private/tmp/otaru-sen-poster-p3.png", "/private/tmp/otaru-learning-q4-p26.png"]
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2022100600032/file_contents/R8-10-12.pdf#page=4",
+      "eventIds": ["otaru-lepio-festival-exhibition-20261116"],
+      "facts": "11/16〜29、09:30–21:00、フェス出品作品の延長展示。無料・申込不要。レピオ利用案内に基づき日曜17時まで、祝日11/23は休館。11/15の本祭とは別の延長展示であり重複しない。",
+      "visualEvidence": "/private/tmp/otaru-q4-page-4.png"
+    },
+    {
+      "url": "https://www.otaru-lib.jp/news/post_95.html",
+      "supplement": "https://www.city.otaru.lg.jp/docs/2022100600032/file_contents/R8-10-12.pdf#page=15",
+      "eventIds": ["library-traffic-safety-20261113"],
+      "facts": "11/13〜22、1階カウンター前交通安全図書展示。無料・申込不要。火〜金09:30–19、土日祝09:30–17。月曜11/16は休館として除外。",
+      "visualEvidence": "/private/tmp/otaru-q4-page-15.png"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2022100600032/file_contents/R8-10-12.pdf#page=16",
+      "eventIds": ["library-matchbox-memories-20261128"],
+      "facts": "11/28〜12/17、図書館1階エントランス。個人所蔵マッチと関連本。無料・申込不要。火〜金09:30–19、土日祝09:30–17、期間内月曜11/30、12/7、14は除外。12月最終金曜は会期外。",
+      "visualEvidence": "/private/tmp/otaru-q4-page-16.png"
+    }
+  ],
+  "existingUpdated": [
+    {
+      "ids": ["otaru-art-healing-concert-20261121"],
+      "file": "data/events-child-civic-20261013.mjs",
+      "source": "https://www.city.otaru.lg.jp/docs/2026082600035/",
+      "change": "11/13公式更新で定員到達・受付終了を確認。reservationStatus=soldOut、5言語の概要・予約条件を満席表示に変更。sourceCheckedAt/updatedAt=2026-11-16。"
+    },
+    {
+      "ids": ["otaru-elementary-soccer-20261121", "otaru-elementary-soccer-20261128"],
+      "file": "data/events-child-civic-20261013.mjs",
+      "source": "https://www.city.otaru.lg.jp/docs/2026100600054/",
+      "change": "11/8申込締切経過。reservationStatus=closed、5言語の概要・予約条件を更新。一般PDFから個別詳細ページへURL変更。市内在住・在学の条件、第4体育室を概要で補完。日時は変更なし。"
+    },
+    {
+      "ids": ["otaru-parent-aroma-care-20261117"],
+      "file": "data/events-child-civic-20261108.mjs",
+      "source": "https://www.city.otaru.lg.jp/docs/2021081300023/",
+      "change": "11/10申込締切経過。reservationStatus=closed、5言語の概要・予約条件を更新。満席とは断定しない。"
+    },
+    {
+      "ids": ["otaru-child-oral-care-20261127"],
+      "file": "data/events-child-civic-20261108.mjs",
+      "source": "https://www.city.otaru.lg.jp/docs/2021081300016/",
+      "change": "11/10申込締切経過。reservationStatus=closed、5言語の概要・予約条件を更新。満席とは断定しない。"
+    }
+  ],
+  "duplicatesRetained": [
+    {"id": "otaru-kids-play-all-20261219", "reason": "既存12/19遊びだョ！を保持。同名同日の新規候補は削除。申込11/18–12/9、30人、無料、10–12は既存と一致。"},
+    {"ids": ["library-tarupiyo-20261204", "library-mini-book-fes-20261120", "library-mini-book-fes-20261204"], "reason": "既存20261013モジュールの繰返し生成に登録済み。新規追加しない。"},
+    {"reason": "11月車両シートかけ、11/21稲垣日誌ラウンジ、11/29環状列石講演、11/21たるばと、12月ひよこくらぶ・親子遊び・新幹線見学・基本バランスボール、文学館の石山透/山中恒展と講演は既存登録済み。"}
+  ],
+  "notAdded": [
+    {"url": "https://www.city.otaru.lg.jp/docs/2026111000010/", "reason": "ヤングケアラー11/10更新は11/9実施報告であり、未来イベントではない。"},
+    {"url": "https://www.city.otaru.lg.jp/docs/2020111000124/", "title": "11/21ママカフェ 教育長と語ろう", "reason": "日付は確認したが別紙の事前申込締切11/14を経過。未登録企画のため今回新規募集イベントとして追加しない。"},
+    {"url": "https://www.city.otaru.lg.jp/docs/2026040600114/", "title": "フラダンス教室", "reason": "11/15開始のシリーズ。11/22、29、12/6にも開催するが申込11/8締切済み。未登録の受付終了講座を新たに追加しない。"},
+    {"url": "https://www.otaru-lib.jp/news/post_94.html", "title": "小樽市歴史的風致維持向上計画展示", "reason": "10/31〜11/17。確認日は図書館休館日で、会期が残り1開館日のため今回の新規掲載対象から除外。"},
+    {"url": "https://www.city.otaru.lg.jp/docs/2020111300125/file_contents/20261012.pdf", "reason": "美術館市民ギャラリー予定表の11月・1月行事は変更の可能性の注記があり、主催者別詳細/時間を確認できず追加を見送る。"},
+    {"url": "https://www.city.otaru.lg.jp/docs/2022100600032/file_contents/R8-10-12.pdf", "reason": "12/12博物館『あの頃の小樽』展、12/5美術館『海を越えたまなざし』展、1/9アートレクチャーは年度PDFに日程があるが、今回の追加は主に直近の受付対象と個別公式詳細で確定した企画に絞った。次回調査候補。"}
+  ],
+  "verification": {
+    "newModuleImports": true,
+    "existingModifiedModulesImport": true,
+    "newEventsWithAllFourTranslations": 18,
+    "sourceRecordsCompared": 451,
+    "duplicateIdOrNormalizedTitleAndDate": 0,
+    "invalidInclusiveDateRanges": 0,
+    "excludedDatesOutsideEventRange": 0,
+    "buildAndBrowserChecks": "親エージェントの統合確認に委任。子エージェントはビルド・公開を実行していない。"
+  }
+}

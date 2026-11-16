@@ -9,6 +9,10 @@ import novemberChildCivic from '../data/events-child-civic-20261108.mjs';
 import novemberTourism from '../data/events-tourism-20261108.mjs';
 import novemberBusiness from '../data/events-business-20261108.mjs';
 import novemberResident from '../data/events-resident-20261108.mjs';
+import latestChildCivic from '../data/events-child-civic-20261116.mjs';
+import latestTourism from '../data/events-tourism-20261116.mjs';
+import latestBusiness from '../data/events-business-20261116.mjs';
+import latestResident from '../data/events-resident-20261116.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -37,6 +41,10 @@ const rawEvents = [
   ...novemberTourism,
   ...novemberBusiness,
   ...novemberResident,
+  ...latestChildCivic,
+  ...latestTourism,
+  ...latestBusiness,
+  ...latestResident,
   ...readJson('data/events-official-municipal-20260723.json'),
   ...readJson('data/events-official-tourism-20260723.json'),
 ];

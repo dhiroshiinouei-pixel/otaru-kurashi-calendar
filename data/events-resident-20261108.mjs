@@ -13,7 +13,7 @@ const japaneseSessions = [
 const smartphones = [
   { start:'2026-11-13', closed:true, place:'コープさっぽろ小樽南店', venues:['Co-op Sapporo Otaru Minami (コープさっぽろ小樽南店)', 'Co-op Sapporo小樽南店', 'Co-op Sapporo小樽南店', '코프 삿포로 오타루 미나미점'], topics:['QRコード、インターネット、アプリの追加', 'QR codes, internet browsing and adding apps', 'QR碼、網路瀏覽與安裝應用程式', '二维码、网络浏览与安装应用', 'QR 코드·인터넷·앱 추가'] },
   { start:'2026-11-19', closed:true, place:'第1ビルえきまえギャラリー', venues:['Dai-ichi Building Ekimae Gallery (第1ビルえきまえギャラリー)', '第1大樓站前藝廊（第1ビルえきまえギャラリー）', '第1大楼站前画廊（第1ビルえきまえギャラリー）', '제1빌딩 에키마에 갤러리'], topics:['防犯知識、カメラ、地図アプリ', 'fraud prevention, the camera and map apps', '防詐知識、相機與地圖應用程式', '防诈骗知识、相机与地图应用', '범죄 예방·카메라·지도 앱'] },
-  { start:'2026-11-25', closed:false, place:'いなきたコミュニティセンター', venues:['Inakita Community Center (いなきたコミュニティセンター)', '稻北社區中心（いなきたコミュニティセンター）', '稻北社区中心（いなきたコミュニティセンター）', '이나키타 커뮤니티센터'], topics:['QRコード、インターネット、カメラ', 'QR codes, internet browsing and the camera', 'QR碼、網路瀏覽與相機', '二维码、网络浏览与相机', 'QR 코드·인터넷·카메라'] },
+  { start:'2026-11-25', closed:true, place:'いなきたコミュニティセンター', venues:['Inakita Community Center (いなきたコミュニティセンター)', '稻北社區中心（いなきたコミュニティセンター）', '稻北社区中心（いなきたコミュニティセンター）', '이나키타 커뮤니티센터'], topics:['QRコード、インターネット、カメラ', 'QR codes, internet browsing and the camera', 'QR碼、網路瀏覽與相機', '二维码、网络浏览与相机', 'QR 코드·인터넷·카메라'] },
   { start:'2026-12-11', closed:false, place:'銭函市民センター', venues:['Zenibako Civic Center (銭函市民センター)', '錢函市民中心（銭函市民センター）', '钱函市民中心（銭函市民センター）', '제니바코 시민센터'], topics:['防犯知識、カメラ、QRコード', 'fraud prevention, the camera and QR codes', '防詐知識、相機與QR碼', '防诈骗知识、相机与二维码', '범죄 예방·카메라·QR 코드'] },
 ];
 export default [
@@ -52,6 +52,7 @@ export default [
   }),
   ...smartphones.map(item => event({
     id:`otaru-senior-smartphone-${item.start.replaceAll('-', '')}`, start:item.start,
+    sourceCheckedAt:'2026-11-16', updatedAt:item.start === '2026-11-25' ? '2026-11-16' : '2026-11-08',
     title:'小樽市シニアスマホ教室・相談室',
     time:'講座10:00 / 11:00 / 13:00（各1時間）、相談室14:00から',
     timeTranslations:localized(['講座10:00 / 11:00 / 13:00（各1時間）、相談室14:00から', 'Classes at 10:00 AM, 11:00 AM and 1:00 PM (one hour each); advice desk from 2:00 PM JST', '課程10:00、11:00、13:00（各1小時）；14:00起個別諮詢（日本時間）', '课程10:00、11:00、13:00（各1小时）；14:00起个别咨询（日本时间）', '강좌 10:00·11:00·13:00(각 1시간), 개별 상담 14:00부터(일본 시간)']),

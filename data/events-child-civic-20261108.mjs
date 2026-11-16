@@ -141,4 +141,27 @@ for(const day of ['02','09']) add({id:`otaru-basic-balance-ball-202612${day}`,ti
   '밸런스볼 기초 운동입니다. 무료, 10명, 1회만 참가 가능. 11월 22일까지 신청, 초과 시 추첨. 재학만 해당하는 경우 체육관에 자격을 확인하세요.'
 ]);
 
+// Rechecked 2026-11-16: the published application deadlines have passed.
+// Closed registration is distinct from a full event or a cancellation.
+for (const [id, summaries, reservation] of [
+  ['otaru-parent-aroma-care-20261117', l(
+    '未就学児の保護者向けのアロマオイルを使った手のセルフケア体験。保護者7人・託児7人まで。申込は11月10日で終了しました。',
+    'Aromatic-oil hand care for parents of preschool children. Seven adults, with childcare for up to seven children. Registration closed November 10.',
+    '為未就學兒童家長舉辦的芳香精油手部護理體驗。家長7人、托育最多7人。報名已於11月10日截止。',
+    '为学龄前儿童家长举办的芳香精油手部护理体验。家长7人、托育最多7人。报名已于11月10日截止。',
+    '미취학 아동 보호자를 위한 아로마 오일 손 관리 체험. 보호자 7명, 돌봄 최대 7명. 신청은 11월 10일 마감되었습니다.'),
+    l('申込終了（11月10日締切）。','Registration closed (November 10 deadline).','報名已截止（11月10日）。','报名已截止（11月10日）。','신청 마감(11월 10일).')],
+  ['otaru-child-oral-care-20261127', l(
+    '歯科衛生士から乳幼児の口の健康と歯みがきのコツを学ぶ講座。未就学児と保護者10組。申込は11月10日で終了しました。',
+    'Learn about young children’s oral health and toothbrushing from a dental hygienist. For preschool children and guardians, 10 groups. Registration closed November 10.',
+    '由牙科衛生士介紹嬰幼兒口腔健康與刷牙方法。未就學兒童與家長10組。報名已於11月10日截止。',
+    '由牙科卫生士介绍婴幼儿口腔健康与刷牙方法。学龄前儿童与家长10组。报名已于11月10日截止。',
+    '치과위생사에게 영유아 구강 건강과 양치법을 배우는 강좌. 미취학 아동과 보호자 10팀. 신청은 11월 10일 마감되었습니다.'),
+    l('申込終了（11月10日締切）。','Registration closed (November 10 deadline).','報名已截止（11月10日）。','报名已截止（11月10日）。','신청 마감(11월 10일).')],
+]) {
+  const event=events.find(item=>item.id===id);
+  Object.assign(event,{summary:summaries.ja,reservation,reservationStatus:'closed',sourceCheckedAt:'2026-11-16',updatedAt:'2026-11-16'});
+  for(const lang of langs) Object.assign(event.translations[lang],{summary:summaries[lang],description:summaries[lang],reservation:reservation[lang]});
+}
+
 export default events;

@@ -102,4 +102,29 @@ add({id:'otaru-lepio-festival-20261115',title:'第10回レピオフェスティ�
 add({id:'otaru-clean-streets-20261017',title:'ポイ捨て防止！街をきれいにし隊',category:'civic',start:'2026-10-17',startTime:'11:00',endTime:'11:45',summary:'小樽市中心部の清掃活動。サンモール一番街のバッグのアカイシ前に集合。どなたでも参加でき、無料・申込不要です。',source:'小樽市 ごみ減量推進課',organizer:'小樽市 ごみ減量推進課',url:`${pdf}#page=22`,price:free,reservation:noBooking,reservationRequired:false},venue('サンモール一番街 バッグのアカイシ前（集合）','Sun Mall Ichibangai, in front of Bag no Akaishi (meeting point)','Sun Mall一番街Bag no Akaishi前集合','Sun Mall一番街Bag no Akaishi前集合','선몰 이치반가이 ‘バッグのアカイシ’ 앞 집합','北海道小樽市'),['Keep Otaru Clean: Community Cleanup','小樽街道清潔志工活動','小樽街道清洁志愿活动','오타루 거리 청소 봉사'],['Join a cleanup of central Otaru. Meet outside Bag no Akaishi in Sun Mall Ichibangai. Free and open to everyone; no registration.','參與小樽市中心清潔活動，在Sun Mall一番街Bag no Akaishi前集合。免費，所有人可參加，免報名。','参与小樽市中心清洁活动，在Sun Mall一番街Bag no Akaishi前集合。免费，任何人可参加，免报名。','오타루 중심가 청소 활동입니다. 선몰 이치반가이 バッグのアカイシ 앞 집합. 누구나 무료 참여, 신청 불필요.']);
 add({id:'otaru-good-teeth-day-20261108',title:'いい歯の日イベント',category:'civic',start:'2026-11-08',startTime:'10:00',endTime:'13:00',summary:'歯科健診・相談、フッ化物歯面塗布、口腔機能検査指導などを行う健康づくりイベント。無料、予約不要です。',source:'小樽市保健所 健康増進課',organizer:'小樽市保健所 健康増進課',url:`${pdf}#page=23`,price:free,reservation:noBooking,reservationRequired:false},venue('ウイングベイ小樽2番街2階 済生会スポーツスクエア','Saiseikai Sports Square, Wing Bay Otaru Building 2, 2F','Wing Bay Otaru 2號館2樓濟生會運動廣場','Wing Bay Otaru 2号馆2楼济生会运动广场','윙베이 오타루 2번관 2층 사이세이카이 스포츠 스퀘어','北海道小樽市築港11'),['Good Teeth Day: Oral Health Event','好牙日：口腔健康活動','好牙日：口腔健康活动','좋은 치아의 날: 구강건강 행사'],['Dental checks and advice, fluoride application and oral-function checks. Free; no reservation required.','提供牙科檢查與諮詢、塗氟及口腔功能檢查指導。免費，免預約。','提供牙科检查与咨询、涂氟及口腔功能检查指导。免费，免预约。','치과 검진·상담, 불소 도포, 구강기능 검사 안내 등을 제공합니다. 무료, 예약 불필요.']);
 
+// Official booking/status updates checked 2026-11-16.
+const soccerClosedSummary=localized(
+  '市内在住・在学の小学1〜3年生対象の無料サッカー教室。定員20人、会場は第4体育室。申込は11月8日で終了しました。',
+  'Free soccer for grades 1–3 living or studying in Otaru. Capacity 20, in Gym 4. Registration closed November 8.',
+  '面向居住或就學於小樽的小學1至3年級兒童，免費，20人，第4體育室。報名已於11月8日截止。',
+  '面向居住或就学于小樽的小学1至3年级儿童，免费，20人，第4体育室。报名已于11月8日截止。',
+  '오타루 거주·재학 초등 1~3학년 무료 축구 교실. 정원 20명, 제4체육실. 신청은 11월 8일 마감되었습니다.');
+const soccerClosed=localized('申込終了（11月8日締切）。','Registration closed (November 8 deadline).','報名已截止（11月8日）。','报名已截止（11月8日）。','신청 마감(11월 8일).');
+const soccerAudience=localized('小樽市内在住・在学の小学1〜3年生','Elementary grades 1–3 living or studying in Otaru','居住或就學於小樽的小學1至3年級','居住或就学于小樽的小学1至3年级','오타루 거주·재학 초등 1~3학년');
+for(const day of ['21','28']) {
+  const event=events.find(item=>item.id===`otaru-elementary-soccer-202611${day}`);
+  Object.assign(event,{summary:soccerClosedSummary.ja,reservation:soccerClosed,reservationStatus:'closed',audience:soccerAudience,url:'https://www.city.otaru.lg.jp/docs/2026100600054/',sourceCheckedAt:'2026-11-16',updatedAt:'2026-11-16'});
+  for(const lang of langs) Object.assign(event.translations[lang],{summary:soccerClosedSummary[lang],description:soccerClosedSummary[lang],reservation:soccerClosed[lang],audience:soccerAudience[lang]});
+}
+const concert=events.find(item=>item.id==='otaru-art-healing-concert-20261121');
+const concertSummary=localized(
+  'ソプラノ歌手・浅原富希子氏らによるコンサート。定員に達したため受付終了。参加費無料ですが展覧会観覧券が必要です。',
+  'A concert featuring soprano 浅原富希子 and guests. Fully booked; registration is closed. Concert free with exhibition admission.',
+  '淺原富希子等演出的女高音音樂會。名額已滿，報名截止。演出免費，需展覽門票。',
+  '浅原富希子等演出的女高音音乐会。名额已满，报名截止。演出免费，需展览门票。',
+  '소프라노 浅原富希子 등의 콘서트. 정원 마감으로 접수가 종료되었습니다. 공연 무료, 전시 관람권 필요.');
+const concertReservation=localized('満席・受付終了（11月13日公式更新で確認）。','Fully booked; registration closed, confirmed in the November 13 official update.','額滿，停止報名（官方11月13日更新確認）。','额满，停止报名（官方11月13日更新确认）。','만석·접수 종료(11월 13일 공식 업데이트 확인).');
+Object.assign(concert,{summary:concertSummary.ja,reservation:concertReservation,reservationStatus:'soldOut',sourceCheckedAt:'2026-11-16',updatedAt:'2026-11-16'});
+for(const lang of langs) Object.assign(concert.translations[lang],{summary:concertSummary[lang],description:concertSummary[lang],reservation:concertReservation[lang]});
+
 export default events;

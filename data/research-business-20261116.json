@@ -1,0 +1,183 @@
+{
+  "checkedAt": "2026-11-16",
+  "timezone": "Asia/Tokyo",
+  "eventsFile": "data/events-business-20261116.mjs",
+  "newEventCount": 2,
+  "newEventEvidence": [
+    {
+      "id": "otaru-rinri-morning-seminar-20261121",
+      "url": "https://hokkaido-rinri.jp/event/morningseminar/11%e6%9c%8814%e6%97%a5%e5%9c%9f%e5%b0%8f%e6%a8%bd%e5%b8%82%e5%80%ab%e7%90%86%e6%b3%95%e4%ba%ba%e4%bc%9a%e7%b5%8c%e5%96%b6%e8%80%85%e3%83%a2%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0%e3%82%bb%e3%83%9f/",
+      "corroboratingUrl": "https://hokkaido-rinri.jp/tankai/otaru/",
+      "method": "Direct live HTTP HTML, not stale search-cache text",
+      "notes": "Current individual page explicitly lists November 21, 2026 at 06:30, physician 三浦哲哉, session 1185 and Art Hills Nozomi at Sakura 3-20-2. Current unit listing also shows 11/21 and the same speaker. Unit page explicitly gives every Saturday 06:30–07:30 and free participation for non-members with contact to a member or office. The URL contains 11月14日 but the visible body is November 21; do not infer a date from the slug. Avoided reproducing the source's apparent ホルンモン typo by summarizing the principal talk title, without making medical claims. Speaker name retained in Japanese across translations."
+    },
+    {
+      "id": "otaru-rinri-morning-seminar-20261128",
+      "url": "https://hokkaido-rinri.jp/event/morningseminar/11%e6%9c%8821%e6%97%a5%e5%9c%9f%e5%b0%8f%e6%a8%bd%e5%b8%82%e5%80%ab%e7%90%86%e6%b3%95%e4%ba%ba%e4%bc%9a%e7%b5%8c%e5%96%b6%e8%80%85%e3%83%a2%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0%e3%82%bb%e3%83%9f/",
+      "corroboratingUrl": "https://hokkaido-rinri.jp/tankai/otaru/",
+      "method": "Direct live HTTP HTML, not stale search-cache text",
+      "notes": "Current individual page explicitly lists November 28, 2026 at 06:30, 塩澤孝, session 1186 and Art Hills Nozomi at Sakura 3-20-2. Current unit listing independently shows 11/28. End time 07:30, free non-member participation and contact requirement come from the organizer's unit page. The URL's 11月21日 is not the current event date. No breakfast cost or booking cutoff invented."
+    }
+  ],
+  "reviewedExisting": [
+    {
+      "ids": ["otaru-business-succession-consultation-20261120"],
+      "url": "https://otarucci.jp/%E4%BA%8B%E6%A5%AD%E6%89%BF%E7%B6%99%E3%83%BB%E4%BA%8B%E6%A5%AD%E5%BC%95%E7%B6%99%E3%81%8E%E6%94%AF%E6%8F%B4%E3%81%AB%E4%BF%82%E3%82%8B%E5%80%8B%E5%88%A5%E7%9B%B8%E8%AB%87%E4%BC%9A%EF%BC%88-14/",
+      "corroboratingUrl": "https://www.city.otaru.lg.jp/docs/2026111100024/",
+      "result": "November 13 application deadline has passed. Mark registration closed, not sold out or event cancelled. Keep three separate appointment slots from organizer; the newer city digest broadly says 10:00–17:00, but links to the organizer's precise schedule and same deadline.",
+      "patch": {
+        "reservationStatus": "closed", "sourceCheckedAt": "2026-11-16", "updatedAt": "2026-11-16",
+        "reservation": {
+          "ja": "11月13日申込締切・受付終了。開催は11月20日です。",
+          "en": "Registration closed November 13. The consultation is scheduled for November 20.",
+          "zh-Hant": "報名已於11月13日截止。諮詢日期為11月20日。",
+          "zh-Hans": "报名已于11月13日截止。咨询日期为11月20日。",
+          "ko": "11월 13일 신청 마감. 상담은 11월 20일 예정입니다."
+        }
+      }
+    },
+    {
+      "ids": ["hellowork-otaru-employer-session-20261116", "hellowork-otaru-employer-session-20261117", "hellowork-otaru-employer-session-20261118", "hellowork-otaru-employer-session-20261119", "hellowork-otaru-employer-session-20261120"],
+      "url": "https://jsite.mhlw.go.jp/hokkaido-hellowork/list/otaru/kyushokusha/setsumeikai.html",
+      "result": "Live official HTML still links to November schedule 002856770.pdf, labelled updated October 20, with the same five dates/employers. Search-service cached HTML showed September and was not used. No December schedule is published in this jobseeker page. No new PDF content was inferred; the prior rendered November source remains the same linked publication.",
+      "patch": {"sourceCheckedAt": "2026-11-16"}
+    },
+    {
+      "ids": ["otaru-management-consultation-20261119", "otaru-management-consultation-20261126"],
+      "url": "https://otarucci.jp/%E7%B5%8C%E5%96%B6%E5%8A%9B%E5%BC%B7%E5%8C%96%E3%81%AE%E3%81%9F%E3%82%81%E3%81%AE%E5%80%8B%E5%88%A5%E7%9B%B8%E8%AB%87%E4%BC%9A%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6-3/",
+      "result": "Unchanged: appointments 10:00, 11:00, 13:30, 14:30, 15:30 (about 45 minutes each), Economic Center 3F, free, five businesses per day by reservation. No current full/closed notice.",
+      "patch": {"sourceCheckedAt": "2026-11-16"}
+    },
+    {
+      "ids": ["otaru-loopbound-seminar-20261117"],
+      "url": "https://www.otaru-omotenashi-project.com/post/seminar20261117",
+      "result": "Unchanged: November 17, doors 13:30, 14:00–16:30, Economic Center 4F, free, advance contact. No cancellation or full notice.",
+      "patch": {"sourceCheckedAt": "2026-11-16"}
+    },
+    {
+      "ids": ["otaru-design-management-seminar-20261123"],
+      "url": "https://otaru.gr.jp/citizen/seminar20261123",
+      "result": "Unchanged: November 23, 14:00–16:15, Marine Hall, free, first 100 applicants, November 20 noon deadline. No full notice; preserve required reservation status.",
+      "patch": {"sourceCheckedAt": "2026-11-16"}
+    },
+    {
+      "ids": ["otaru-workplace-harassment-seminar-20261125"],
+      "url": "https://otarucci.jp/%E3%80%8C%E5%BF%83%E7%90%86%E7%9A%84%E5%AE%89%E5%85%A8%E6%80%A7%E3%81%8C%E3%82%AB%E3%82%AE%EF%BC%81%E3%80%80%E9%A2%A8%E9%80%9A%E3%81%97%E3%81%AE%E8%89%AF%E3%81%84%E8%81%B7%E5%A0%B4%E3%82%92%E3%81%A4/",
+      "result": "Unchanged: November 25, 14:00–16:00, Economic Center 7F B hall, free, first 20 applicants. No full or closed notice.",
+      "patch": {"sourceCheckedAt": "2026-11-16"}
+    },
+    {
+      "ids": ["otaru-business-support-market-20261208"],
+      "url": "https://otarucci.jp/%E3%80%8C%E5%BF%9C%E6%8F%B4%E8%B2%A9%E5%A3%B2%E4%BC%9A%E3%80%8D%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/",
+      "result": "Official page still advertises December 8 sale at Nagasakiya Otaru 2F, 10:00–16:00. Retain visitor/exhibitor distinction; free exhibitor fee is not a claim that goods are free.",
+      "patch": {"sourceCheckedAt": "2026-11-16"}
+    },
+    {
+      "ids": ["otaru-jobnavi-expo-20270122"],
+      "url": "https://otaru-jobnavi.jp/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%EF%BC%91%E6%9C%88%EF%BC%92%EF%BC%92%E9%87%91%E3%83%BB%EF%BC%92%EF%BC%93%E5%9C%9F-%E5%90%88%E5%90%8C%E4%BC%81%E6%A5%AD%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%87%BA/",
+      "result": "Unchanged: January 22–23, 2027, each 13:00–16:00, Wing Bay Building 3, 2F. Jobseekers need no booking; November 20 deadline applies only to exhibiting businesses.",
+      "patch": {"sourceCheckedAt": "2026-11-16"}
+    }
+  ],
+  "ongoingUpdates": [
+    {
+      "title": "小樽ジョブナビEXPO2027 出展企業募集",
+      "patch": {"sourceCheckedAt": "2026-11-16"},
+      "result": "November 20 exhibitor deadline unchanged and still upcoming; do not apply this deadline to visitors.",
+      "evidenceUrl": "https://otaru-jobnavi.jp/%E4%BB%A4%E5%92%8C%EF%BC%99%E5%B9%B4%EF%BC%91%E6%9C%88%EF%BC%92%EF%BC%92%E9%87%91%E3%83%BB%EF%BC%92%EF%BC%93%E5%9C%9F-%E5%90%88%E5%90%8C%E4%BC%81%E6%A5%AD%E8%AA%AC%E6%98%8E%E4%BC%9A-%E5%87%BA/"
+    },
+    {
+      "title": "小規模事業者持続化補助金",
+      "patch": {"sourceCheckedAt": "2026-11-16"},
+      "result": "General round 20 / startup round 4 are open; December 15 deadline unchanged, general 17:00 and Form 4 request by December 4. No content change needed.",
+      "evidenceUrls": ["https://r6.jizokukahojokin.info/index.php", "https://r6.jizokukahojokin.info/sogyo/index.php"]
+    }
+  ],
+  "newOngoing": [
+    {
+      "title": "新事業進出・ものづくり商業サービス補助金 第2回公募",
+      "category": "business", "label": "11/30受付開始・12/25締切", "sourceCheckedAt": "2026-11-16", "expiresAt": "2026-12-25",
+      "summary": "新製品・サービス開発や新市場への進出などを支援する補助金。第2回は2026年11月30日15:00から12月25日15:00まで電子申請を受け付けます。賃上げ等の要件があるため、申請枠ごとの公募要領をご確認ください。",
+      "source": "中小企業基盤整備機構・小樽商工会議所",
+      "url": "https://shinjigyou-monodukuri.smrj.go.jp/",
+      "evidenceUrls": ["https://shinjigyou-monodukuri.smrj.go.jp/", "https://otarucci.jp/%E3%80%90%E5%A4%96%E9%83%A8%E6%83%85%E5%A0%B1%E3%80%91%E6%96%B0%E4%BA%8B%E6%A5%AD%E9%80%B2%E5%87%BA%E3%83%BB%E3%82%82%E3%81%AE%E3%81%A5%E3%81%8F%E3%82%8A%E5%95%86%E6%A5%AD%E3%82%B5%E3%83%BC%E3%83%93/"],
+      "translations": {
+        "ja": {"title": "新事業進出・ものづくり商業サービス補助金 第2回公募", "label": "11/30受付開始・12/25締切", "summary": "新製品・サービス開発や新市場への進出などを支援する補助金。第2回は2026年11月30日15:00から12月25日15:00まで電子申請を受け付けます。賃上げ等の要件があるため、申請枠ごとの公募要領をご確認ください。"},
+        "en": {"title": "New Business and Manufacturing/Service Development Subsidy: Round 2", "label": "Applications November 30–December 25", "summary": "Support for new products, services and entry into new markets. Round 2 online applications run from 3 PM JST November 30 to 3 PM December 25, 2026. Wage and other conditions apply; check the official rules for your application category."},
+        "zh-Hant": {"title": "新事業進出・製造商業服務補助金：第2次徵件", "label": "11月30日受理・12月25日截止", "summary": "支援新產品、服務開發及進入新市場等計畫。第2次電子申請於2026年11月30日15:00至12月25日15:00受理（日本時間）。有加薪等條件，請確認各類別的官方申請要領。"},
+        "zh-Hans": {"title": "新业务拓展及制造商业服务补助金：第2轮", "label": "11月30日受理・12月25日截止", "summary": "支持新产品、服务开发及进入新市场等项目。第2轮电子申请于2026年11月30日15:00至12月25日15:00受理（日本时间）。有加薪等条件，请确认各类别的官方申请规则。"},
+        "ko": {"title": "신사업 진출·제조 및 상업서비스 보조금 제2차 공모", "label": "11월 30일 접수 시작 · 12월 25일 마감", "summary": "신제품·서비스 개발과 신규 시장 진출 등을 지원합니다. 제2차 온라인 신청은 2026년 11월 30일 15:00~12월 25일 15:00(일본 시간). 임금 인상 등의 요건이 있으므로 신청 유형별 공식 공모 요강을 확인하세요."}
+      }
+    },
+    {
+      "title": "事業者向け 不正アクセス特別相談窓口",
+      "category": "business", "label": "平日の電話相談", "sourceCheckedAt": "2026-11-16",
+      "summary": "不正アクセス被害を受けた、またはその可能性がある企業・組織に、IPAが初動対応を助言します。電話03-6759-5760、平日9:30〜17:30（12:00〜13:00を除く）。平時の予防相談は別窓口です。",
+      "source": "情報処理推進機構（IPA）・小樽商工会議所",
+      "url": "https://www.ipa.go.jp/security/support/incident-support.html",
+      "evidenceUrls": ["https://www.ipa.go.jp/security/support/incident-support.html", "https://otarucci.jp/%E3%80%90%E5%A4%96%E9%83%A8%E6%83%85%E5%A0%B1%E3%80%91%E3%82%B5%E3%82%A4%E3%83%90%E3%83%BC%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3%E5%AF%BE%E7%AD%96%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B/"],
+      "translations": {
+        "ja": {"title": "事業者向け 不正アクセス特別相談窓口", "label": "平日の電話相談", "summary": "不正アクセス被害を受けた、またはその可能性がある企業・組織に、IPAが初動対応を助言します。電話03-6759-5760、平日9:30〜17:30（12:00〜13:00を除く）。平時の予防相談は別窓口です。"},
+        "en": {"title": "IPA Unauthorized-Access Incident Advice for Businesses", "label": "Weekday telephone advice", "summary": "IPA advises businesses and organizations affected by suspected or confirmed unauthorized access on initial response. Call 03-6759-5760 on weekdays, 9:30 AM–5:30 PM JST, excluding noon–1 PM. Preventive advice uses a separate contact."},
+        "zh-Hant": {"title": "企業非法存取事件特別諮詢窗口", "label": "平日電話諮詢", "summary": "IPA為已遭或疑似遭非法存取的企業與組織提供初期應對建議。電話03-6759-5760，平日9:30–17:30（日本時間，12:00–13:00除外）。日常預防諮詢另設窗口。"},
+        "zh-Hans": {"title": "企业非法访问事件特别咨询窗口", "label": "工作日电话咨询", "summary": "IPA为已遭或疑似遭非法访问的企业和组织提供初期应对建议。电话03-6759-5760，工作日9:30–17:30（日本时间，12:00–13:00除外）。日常预防咨询另设窗口。"},
+        "ko": {"title": "사업자 대상 불법 접근 피해 특별 상담", "label": "평일 전화 상담", "summary": "IPA가 불법 접근 피해를 입었거나 의심되는 기업·조직에 초기 대응을 안내합니다. 전화 03-6759-5760, 평일 9:30~17:30(일본 시간, 12:00~13:00 제외). 평상시 예방 상담은 별도 창구입니다."}
+      }
+    },
+    {
+      "title": "小樽市 中小企業等省エネ推進補助金",
+      "category": "business", "label": "11/30申請締切", "sourceCheckedAt": "2026-11-16", "expiresAt": "2026-11-30",
+      "summary": "省エネ診断に基づき、消費エネルギーを10%以上削減する市内事業所の設備更新を支援。補助率1/2以内、上限100万円。申請は11月30日までで、交付決定後に発注し12月28日までに手続きを完了する必要があります。",
+      "source": "小樽市 産業振興課", "url": "https://www.city.otaru.lg.jp/docs/2025030300065/",
+      "evidenceUrls": ["https://www.city.otaru.lg.jp/docs/2025030300065/"],
+      "translations": {
+        "ja": {"title": "小樽市 中小企業等省エネ推進補助金", "label": "11/30申請締切", "summary": "省エネ診断に基づき、消費エネルギーを10%以上削減する市内事業所の設備更新を支援。補助率1/2以内、上限100万円。申請は11月30日までで、交付決定後に発注し12月28日までに手続きを完了する必要があります。"},
+        "en": {"title": "Otaru Energy-Saving Equipment Subsidy for Small Businesses", "label": "Apply by November 30", "summary": "Supports replacement equipment at Otaru businesses where an energy audit identifies savings of at least 10%. Up to half of eligible costs, capped at ¥1 million. Apply by November 30, 2026; order only after approval and complete required procedures by December 28."},
+        "zh-Hant": {"title": "小樽市中小企業節能設備補助金", "label": "11月30日申請截止", "summary": "依節能診斷，支援市內事業所更換可減少至少10%能源消耗的設備。補助不超過合格費用的一半，上限100萬日圓。2026年11月30日截止申請；須核准後下單，並於12月28日前完成相關手續。"},
+        "zh-Hans": {"title": "小樽市中小企业节能设备补助金", "label": "11月30日申请截止", "summary": "依据节能诊断，支持市内企业更换可减少至少10%能源消耗的设备。补助不超过合格费用的一半，上限100万日元。2026年11月30日申请截止；须获批后下单，并于12月28日前完成相关手续。"},
+        "ko": {"title": "오타루시 중소기업 에너지 절약 설비 보조금", "label": "11월 30일 신청 마감", "summary": "에너지 진단을 토대로 소비 에너지를 10% 이상 줄이는 시내 사업장 설비 교체를 지원합니다. 대상 비용의 최대 1/2, 상한 100만 엔. 2026년 11월 30일까지 신청하고 교부 결정 후 발주하여 12월 28일까지 절차를 완료해야 합니다."}
+      }
+    }
+  ],
+  "additionalOngoing": [
+    {
+      "title": "認知症の方にもやさしいお店・事業所 登録募集",
+      "category": "business", "label": "店舗・事業所の登録", "sourceCheckedAt": "2026-11-16",
+      "summary": "認知症の方と家族を温かく見守る市内店舗・事業所の登録制度。介護保険事業所は対象外です。登録条件・申請方法は小樽市公式ページをご確認ください。",
+      "source": "小樽市 福祉総合相談室", "url": "https://www.city.otaru.lg.jp/docs/2026042700034/",
+      "evidence": "Official HTML updated November 12. Ongoing registration for local shops/businesses; excludes long-term-care-insurance providers. No deadline published.",
+      "translations": {
+        "ja": {"title": "認知症の方にもやさしいお店・事業所 登録募集", "label": "店舗・事業所の登録", "summary": "認知症の方と家族を温かく見守る市内店舗・事業所の登録制度。介護保険事業所は対象外です。登録条件・申請方法は小樽市公式ページをご確認ください。"},
+        "en": {"title": "Register as a Dementia-Friendly Otaru Business", "label": "Business registration", "summary": "Registration for local businesses supporting people with dementia and their families. Long-term-care-insurance providers are excluded. Check Otaru City’s eligibility and application guidance."},
+        "zh-Hant": {"title": "小樽失智症友善店家與事業所登記", "label": "店家與事業所登記", "summary": "招募關懷失智症患者及家人的市內店家與事業所。介護保險服務業者不適用。登記條件與申請方法請見小樽市官網。"},
+        "zh-Hans": {"title": "小樽认知症友好商家与机构登记", "label": "商家与机构登记", "summary": "招募关爱认知症患者及家人的市内商家与机构。介护保险服务机构不适用。登记条件与申请方法请见小樽市官网。"},
+        "ko": {"title": "오타루 치매 친화 상점·사업소 등록", "label": "상점·사업소 등록", "summary": "치매 환자와 가족을 배려하는 시내 상점·사업소 등록제입니다. 장기요양보험 서비스 사업소는 제외됩니다. 등록 요건과 신청 방법은 시 공식 안내를 확인하세요."}
+      }
+    },
+    {
+      "title": "小樽市 パブリックコメント募集予定",
+      "category": "civic", "label": "12月募集予定", "sourceCheckedAt": "2026-11-16", "expiresAt": "2027-01-22",
+      "summary": "11月16日確認時点で募集中の案件はありません。第3次小樽観光基本計画は2026年12月22日〜2027年1月20日、新総合体育館基本構想改訂案は12月24日〜1月22日に意見募集予定です。",
+      "source": "小樽市 企画政策室", "url": "https://www.city.otaru.lg.jp/docs/2026092500028/",
+      "evidence": "Official page updated November 10 lists no open consultations. Both December-to-January windows are explicitly planned, not yet open. Kept as ongoing civic notice rather than a dated gathering.",
+      "translations": {
+        "ja": {"title": "小樽市 パブリックコメント募集予定", "label": "12月募集予定", "summary": "11月16日確認時点で募集中の案件はありません。第3次小樽観光基本計画は2026年12月22日〜2027年1月20日、新総合体育館基本構想改訂案は12月24日〜1月22日に意見募集予定です。"},
+        "en": {"title": "Otaru Public Consultations: Planned Dates", "label": "Planned for December", "summary": "None open as checked November 16. Planned: third tourism plan, December 22, 2026–January 20, 2027; revised new gymnasium concept, December 24–January 22."},
+        "zh-Hant": {"title": "小樽市公開意見徵詢預告", "label": "預計12月開始", "summary": "11月16日確認時無受理中的案件。第3次觀光基本計畫預計2026年12月22日至2027年1月20日徵詢意見；新綜合體育館基本構想修訂案為12月24日至1月22日。"},
+        "zh-Hans": {"title": "小樽市公开征求意见预告", "label": "预计12月开始", "summary": "11月16日确认时无受理中的项目。第3次旅游基本计划预计2026年12月22日至2027年1月20日征求意见；新综合体育馆基本构想修订案为12月24日至1月22日。"},
+        "ko": {"title": "오타루시 시민 의견 모집 예정", "label": "12월 모집 예정", "summary": "11월 16일 확인 시 모집 중인 안건은 없습니다. 제3차 관광 기본계획은 2026년 12월 22일~2027년 1월 20일, 신종합체육관 기본구상 개정안은 12월 24일~1월 22일 의견 모집 예정입니다."}
+      }
+    }
+  ],
+  "notAdded": [
+    {"name": "AKINDO Lab by Spady 次回開催", "url": "https://spady.net/akindo/", "reason": "Live production HTML says the next date and theme will be announced through LINE. Annual themes are not a dated event; no exact next date is published. No date inferred."},
+    {"name": "小樽市倫理法人会 第1187回", "url": "https://hokkaido-rinri.jp/event/morningseminar/11%e6%9c%8821%e6%97%a5%e5%9c%9f%e5%b0%8f%e6%a8%bd%e5%b8%82%e5%80%ab%e7%90%86%e6%b3%95%e4%ba%ba%e4%bc%9a%e7%b5%8c%e5%96%b6%e8%80%85%e3%83%a2%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0%e3%82%bb%e3%83%9f/", "reason": "December 5 is mentioned as the next meeting, but speaker and theme are blank and no individual announcement is linked. Withheld pending complete announcement."},
+    {"name": "創業ナッジセミナー・小樽商人塾 後期", "url": "https://www.city.otaru.lg.jp/docs/2020100800049/", "reason": "Official city page says next sessions are planned from January 2027, with no exact dates. No dates inferred from the previous course."},
+    {"name": "ハローワーク小樽 12月会社説明会", "url": "https://jsite.mhlw.go.jp/hokkaido-hellowork/list/otaru/kyushokusha/setsumeikai.html", "reason": "Current live jobseeker page publishes only the November schedule, already registered. No December candidate dates invented."},
+    {"name": "小樽商科大学 インフラ技術者向けリカレント基礎講座", "url": "https://www.otaru-uc.ac.jp/event/574152/", "reason": "Online-only Teams lecture series, not a physical Otaru event; not added to the local calendar. Public university page confirms this format."},
+    {"name": "マーケティングトレンド！実践講座2026", "url": "https://j-net21.smrj.go.jp/snavi2/articles/195275", "reason": "November 26, December 10 and 17 are at Otaru University of Commerce's Sapporo satellite in Sapporo, not Otaru. Excluded from local event feed."},
+    {"name": "しりべし・小樽同友会 セキュリティ対策評価制度セミナー", "url": "https://doyuotaru.jp/", "reason": "Latest advertised business seminar was November 9, already past. No future date inferred from periodic activity."},
+    {"name": "小樽商工会議所 行事一覧の過年度日程", "url": "https://otarucci.jp/event-guide/", "reason": "Page contains multiple historical years, including dates whose weekdays identify them as past years. Used dated individual 2026 announcements instead of copying all listed November/December dates."}
+  ],
+  "scopeNotes": "Parent subsequently authorized integration into data/events-business-20261013.mjs, data/events-business-20261108.mjs, data/ongoing.json and data/ongoing-translations.json. Two new events, thirteen existing-event source checks (one registration closure), two existing ongoing source checks and five new ongoing notices. All notices have Japanese and four foreign translations. No generated HTML, build configuration or production setting edited by this subtask. No PDFs newly relied upon; evidence above is official HTML. No form submitted."
+}

@@ -9,6 +9,10 @@ import novemberChildCivic from '../data/events-child-civic-20261108.mjs';
 import novemberTourism from '../data/events-tourism-20261108.mjs';
 import novemberBusiness from '../data/events-business-20261108.mjs';
 import novemberResident from '../data/events-resident-20261108.mjs';
+import latestChildCivic from '../data/events-child-civic-20261116.mjs';
+import latestTourism from '../data/events-tourism-20261116.mjs';
+import latestBusiness from '../data/events-business-20261116.mjs';
+import latestResident from '../data/events-resident-20261116.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const readJson = (rel) => JSON.parse(fs.readFileSync(path.join(root, rel), 'utf8'));
@@ -18,7 +22,7 @@ const dataFiles = [
   'data/events-official-municipal-20260723.json',
   'data/events-official-tourism-20260723.json',
 ];
-const events = [...dataFiles.flatMap(readJson), ...discoveredEvents, ...childCivicUpdates, ...tourismUpdates, ...businessUpdates, ...novemberChildCivic, ...novemberTourism, ...novemberBusiness, ...novemberResident];
+const events = [...dataFiles.flatMap(readJson), ...discoveredEvents, ...childCivicUpdates, ...tourismUpdates, ...businessUpdates, ...novemberChildCivic, ...novemberTourism, ...novemberBusiness, ...novemberResident, ...latestChildCivic, ...latestTourism, ...latestBusiness, ...latestResident];
 const languages = ['', 'en', 'zh-hant', 'zh-hans', 'ko'];
 const errors = [];
 const assert = (condition, message) => { if (!condition) errors.push(message); };

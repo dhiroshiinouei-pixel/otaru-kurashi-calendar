@@ -64,9 +64,11 @@ const events = [
   }),
   ...['2026-11-07', '2026-11-23'].map(start => event({
     ...artBase, id: `otaru-art-base-nakasendo-talk-${start.replaceAll('-', '')}`, title: '「江戸から京へ 中山道の旅」ギャラリートーク', start, time: '14:00〜（約30分）', startTime: '14:00',
-    summary: '浮世絵美術館2階企画展示室入口に集合する作品解説。先着10人、予約不要。参加無料ですが美術館の入館券が必要です。', price: admissionOnly, reservation: noBooking, reservationRequired: false,
+    eventStatus: 'EventCancelled', sourceCheckedAt: '2026-11-16', updatedAt: '2026-11-16',
+    summary: '【中止】主催者の11月12日発表により、11月7日・23日のギャラリートークは全2回とも中止です。企画展「江戸から京へ 中山道の旅」自体は12月6日まで開催しています。', price: admissionOnly, reservation: noBooking, reservationRequired: false,
+    url: 'https://www.nitorihd.co.jp/otaru-art-base/information/%E3%80%90%E3%81%8A%E8%A9%AB%E3%81%B3%E3%80%91%E4%BC%81%E7%94%BB%E5%B1%95%E9%96%A2%E9%80%A3%E3%80%8C%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E3%83%88%E3%83%BC%E3%82%AF%E3%80%8D%E4%B8%AD%E6%AD%A2/',
     names: ['Nakasendo Exhibition Gallery Talk', '中山道浮世繪展作品導覽', '中山道浮世绘展作品导览', '나카센도 전시 갤러리 토크'],
-    summaries: ['Meet at the 2F special exhibition entrance for a 30-minute talk. First 10 visitors; no reservation. Museum admission is required.', '在2樓企畫展入口集合，導覽約30分鐘。限前10人，無需預約，須持美術館入館券。', '在2楼企划展入口集合，导览约30分钟。限前10人，无需预约，须持美术馆门票。', '2층 기획전 입구에서 모여 약 30분간 작품 해설을 듣습니다. 선착순 10명, 예약 불필요, 미술관 입장권 필요.'], times: ['14:00 JST (about 30 minutes)', '14:00起，約30分鐘', '14:00起，约30分钟', '14:00 시작, 약 30분'],
+    summaries: ['CANCELLED: The organizer announced on November 12 that both gallery talks, November 7 and 23, are cancelled. The Nakasendo exhibition itself continues through December 6.', '【取消】主辦方11月12日宣布，11月7日與23日兩場導覽均取消。中山道企畫展本身仍舉辦至12月6日。', '【取消】主办方11月12日宣布，11月7日与23日两场导览均取消。中山道企划展本身仍举办至12月6日。', '【취소】주최 측이 11월 12일 발표한 내용에 따라 11월 7·23일 갤러리 토크 모두 취소되었습니다. 나카센도 전시 자체는 12월 6일까지 계속됩니다.'], times: ['Originally 14:00 JST (about 30 minutes); cancelled', '原訂14:00起、約30分鐘；已取消', '原定14:00起、约30分钟；已取消', '당초 14:00 시작·약 30분 예정이었으나 취소'],
   })),
   event({
     id: 'otaru-hikari-marche-20261108', title: '第3回Hikariまるしぇ', start: '2026-11-08', time: '11:00〜16:00', startTime: '11:00', endTime: '16:00', place: '曹洞宗 徳源寺', address: '北海道小樽市塩谷2丁目25-1', mapQuery: '徳源寺 小樽市塩谷2丁目25-1',

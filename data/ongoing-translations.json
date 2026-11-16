@@ -122,5 +122,115 @@
       "label": "11월 20일 마감",
       "summary": "2027년 1월 22~23일 합동 기업 설명회 참가 기업 모집. 출전료 무료, 최대 40개사. 오타루 소재 사업장·근무지와 구인 조건 등 요건이 있으며 신청 초과 시 선정합니다."
     }
+  },
+  "新事業進出・ものづくり商業サービス補助金 第2回公募": {
+    "en": {
+      "title": "New Business and Manufacturing/Service Development Subsidy: Round 2",
+      "label": "Applications November 30–December 25",
+      "summary": "Support for new products, services and entry into new markets. Round 2 online applications run from 3 PM JST November 30 to 3 PM December 25, 2026. Wage and other conditions apply; check the official rules for your application category."
+    },
+    "zh-Hant": {
+      "title": "新事業進出・製造商業服務補助金：第2次徵件",
+      "label": "11月30日受理・12月25日截止",
+      "summary": "支援新產品、服務開發及進入新市場等計畫。第2次電子申請於2026年11月30日15:00至12月25日15:00受理（日本時間）。有加薪等條件，請確認各類別的官方申請要領。"
+    },
+    "zh-Hans": {
+      "title": "新业务拓展及制造商业服务补助金：第2轮",
+      "label": "11月30日受理・12月25日截止",
+      "summary": "支持新产品、服务开发及进入新市场等项目。第2轮电子申请于2026年11月30日15:00至12月25日15:00受理（日本时间）。有加薪等条件，请确认各类别的官方申请规则。"
+    },
+    "ko": {
+      "title": "신사업 진출·제조 및 상업서비스 보조금 제2차 공모",
+      "label": "11월 30일 접수 시작 · 12월 25일 마감",
+      "summary": "신제품·서비스 개발과 신규 시장 진출 등을 지원합니다. 제2차 온라인 신청은 2026년 11월 30일 15:00~12월 25일 15:00(일본 시간). 임금 인상 등의 요건이 있으므로 신청 유형별 공식 공모 요강을 확인하세요."
+    }
+  },
+  "事業者向け 不正アクセス特別相談窓口": {
+    "en": {
+      "title": "IPA Unauthorized-Access Incident Advice for Businesses",
+      "label": "Weekday telephone advice",
+      "summary": "IPA advises businesses and organizations affected by suspected or confirmed unauthorized access on initial response. Call 03-6759-5760 on weekdays, 9:30 AM–5:30 PM JST, excluding noon–1 PM. Preventive advice uses a separate contact."
+    },
+    "zh-Hant": {
+      "title": "企業非法存取事件特別諮詢窗口",
+      "label": "平日電話諮詢",
+      "summary": "IPA為已遭或疑似遭非法存取的企業與組織提供初期應對建議。電話03-6759-5760，平日9:30–17:30（日本時間，12:00–13:00除外）。日常預防諮詢另設窗口。"
+    },
+    "zh-Hans": {
+      "title": "企业非法访问事件特别咨询窗口",
+      "label": "工作日电话咨询",
+      "summary": "IPA为已遭或疑似遭非法访问的企业和组织提供初期应对建议。电话03-6759-5760，工作日9:30–17:30（日本时间，12:00–13:00除外）。日常预防咨询另设窗口。"
+    },
+    "ko": {
+      "title": "사업자 대상 불법 접근 피해 특별 상담",
+      "label": "평일 전화 상담",
+      "summary": "IPA가 불법 접근 피해를 입었거나 의심되는 기업·조직에 초기 대응을 안내합니다. 전화 03-6759-5760, 평일 9:30~17:30(일본 시간, 12:00~13:00 제외). 평상시 예방 상담은 별도 창구입니다."
+    }
+  },
+  "小樽市 中小企業等省エネ推進補助金": {
+    "en": {
+      "title": "Otaru Energy-Saving Equipment Subsidy for Small Businesses",
+      "label": "Apply by November 30",
+      "summary": "Supports replacement equipment at Otaru businesses where an energy audit identifies savings of at least 10%. Up to half of eligible costs, capped at ¥1 million. Apply by November 30, 2026; order only after approval and complete required procedures by December 28."
+    },
+    "zh-Hant": {
+      "title": "小樽市中小企業節能設備補助金",
+      "label": "11月30日申請截止",
+      "summary": "依節能診斷，支援市內事業所更換可減少至少10%能源消耗的設備。補助不超過合格費用的一半，上限100萬日圓。2026年11月30日截止申請；須核准後下單，並於12月28日前完成相關手續。"
+    },
+    "zh-Hans": {
+      "title": "小樽市中小企业节能设备补助金",
+      "label": "11月30日申请截止",
+      "summary": "依据节能诊断，支持市内企业更换可减少至少10%能源消耗的设备。补助不超过合格费用的一半，上限100万日元。2026年11月30日申请截止；须获批后下单，并于12月28日前完成相关手续。"
+    },
+    "ko": {
+      "title": "오타루시 중소기업 에너지 절약 설비 보조금",
+      "label": "11월 30일 신청 마감",
+      "summary": "에너지 진단을 토대로 소비 에너지를 10% 이상 줄이는 시내 사업장 설비 교체를 지원합니다. 대상 비용의 최대 1/2, 상한 100만 엔. 2026년 11월 30일까지 신청하고 교부 결정 후 발주하여 12월 28일까지 절차를 완료해야 합니다."
+    }
+  },
+  "認知症の方にもやさしいお店・事業所 登録募集": {
+    "en": {
+      "title": "Register as a Dementia-Friendly Otaru Business",
+      "label": "Business registration",
+      "summary": "Registration for local businesses supporting people with dementia and their families. Long-term-care-insurance providers are excluded. Check Otaru City’s eligibility and application guidance."
+    },
+    "zh-Hant": {
+      "title": "小樽失智症友善店家與事業所登記",
+      "label": "店家與事業所登記",
+      "summary": "招募關懷失智症患者及家人的市內店家與事業所。介護保險服務業者不適用。登記條件與申請方法請見小樽市官網。"
+    },
+    "zh-Hans": {
+      "title": "小樽认知症友好商家与机构登记",
+      "label": "商家与机构登记",
+      "summary": "招募关爱认知症患者及家人的市内商家与机构。介护保险服务机构不适用。登记条件与申请方法请见小樽市官网。"
+    },
+    "ko": {
+      "title": "오타루 치매 친화 상점·사업소 등록",
+      "label": "상점·사업소 등록",
+      "summary": "치매 환자와 가족을 배려하는 시내 상점·사업소 등록제입니다. 장기요양보험 서비스 사업소는 제외됩니다. 등록 요건과 신청 방법은 시 공식 안내를 확인하세요."
+    }
+  },
+  "小樽市 パブリックコメント募集予定": {
+    "en": {
+      "title": "Otaru Public Consultations: Planned Dates",
+      "label": "Planned for December",
+      "summary": "None open as checked November 16. Planned: third tourism plan, December 22, 2026–January 20, 2027; revised new gymnasium concept, December 24–January 22."
+    },
+    "zh-Hant": {
+      "title": "小樽市公開意見徵詢預告",
+      "label": "預計12月開始",
+      "summary": "11月16日確認時無受理中的案件。第3次觀光基本計畫預計2026年12月22日至2027年1月20日徵詢意見；新綜合體育館基本構想修訂案為12月24日至1月22日。"
+    },
+    "zh-Hans": {
+      "title": "小樽市公开征求意见预告",
+      "label": "预计12月开始",
+      "summary": "11月16日确认时无受理中的项目。第3次旅游基本计划预计2026年12月22日至2027年1月20日征求意见；新综合体育馆基本构想修订案为12月24日至1月22日。"
+    },
+    "ko": {
+      "title": "오타루시 시민 의견 모집 예정",
+      "label": "12월 모집 예정",
+      "summary": "11월 16일 확인 시 모집 중인 안건은 없습니다. 제3차 관광 기본계획은 2026년 12월 22일~2027년 1월 20일, 신종합체육관 기본구상 개정안은 12월 24일~1월 22일 의견 모집 예정입니다."
+    }
   }
 }
