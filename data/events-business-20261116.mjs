@@ -26,6 +26,7 @@ const data = [
   },
   {
     start: '2026-11-28', number: 1186, speaker: '塩澤孝',
+    sourceCheckedAt: '2026-11-28',
     url: 'https://hokkaido-rinri.jp/event/morningseminar/11%e6%9c%8821%e6%97%a5%e5%9c%9f%e5%b0%8f%e6%a8%bd%e5%b8%82%e5%80%ab%e7%90%86%e6%b3%95%e4%ba%ba%e4%bc%9a%e7%b5%8c%e5%96%b6%e8%80%85%e3%83%a2%e3%83%bc%e3%83%8b%e3%83%b3%e3%82%b0%e3%82%bb%e3%83%9f/',
     summary: '第1186回。福島県倫理法人会副会長の塩澤孝氏が「朝起きは自分磨きのゴールデンタイム」をテーマに講話します。会員以外も無料で参加できます。参加希望の方は会員または事務局へご連絡ください。',
     summaries: [
@@ -47,7 +48,7 @@ export default data.map(item => ({
   summary: item.summary, source: '北海道倫理法人会・小樽市倫理法人会', organizer: '小樽市倫理法人会',
   url: item.url, price: free, reservationRequired: true, reservationStatus: 'required', reservation,
   audience: localized(['会員・非会員', 'Members and non-members', '會員及非會員', '会员及非会员', '회원 및 비회원']),
-  sourceCheckedAt: '2026-11-16', updatedAt: '2026-11-16',
+  sourceCheckedAt: item.sourceCheckedAt || '2026-11-16', updatedAt: '2026-11-16',
   translations: Object.fromEntries(languages.slice(1).map((lang, i) => [lang, {
     name: [
       `Otaru Business Ethics Morning Seminar No. ${item.number} (${item.speaker})`,

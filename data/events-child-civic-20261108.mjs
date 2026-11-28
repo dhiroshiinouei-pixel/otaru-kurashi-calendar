@@ -164,4 +164,16 @@ for (const [id, summaries, reservation] of [
   for(const lang of langs) Object.assign(event.translations[lang],{summary:summaries[lang],description:summaries[lang],reservation:reservation[lang]});
 }
 
+// Rechecked 2026-11-28: deadlines passed; this does not imply full capacity.
+for(const event of events.filter(e=>e.id.startsWith('sukusuku-hiyoko-202612')||e.id.startsWith('otaru-basic-balance-ball-202612')||e.id==='otaru-shinkansen-construction-tour-20261212')) {
+ const day=event.id.startsWith('sukusuku-')?'25':event.id.startsWith('otaru-basic-')?'22':'27';
+ const closed=l(`申込終了（11月${day}日締切）。`,`Registration closed (November ${day} deadline).`,`報名已截止（11月${day}日）。`,`报名已截止（11月${day}日）。`,`신청 마감(11월 ${day}일).`);
+ event.reservationStatus='closed';
+ event.reservation=closed;
+ event.sourceCheckedAt='2026-11-28';
+ event.updatedAt='2026-11-28';
+ event.summary=`${event.summary} ${closed.ja}`;
+ for(const lang of langs){const t=event.translations[lang];t.summary=`${t.summary} ${closed[lang]}`;t.description=t.summary;t.reservation=closed[lang];}
+}
+
 export default events;

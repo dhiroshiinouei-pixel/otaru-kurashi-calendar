@@ -1,0 +1,32 @@
+{
+  "checkedAt": "2026-11-28",
+  "scope": "Upcoming Otaru municipal meetings, resident notices and existing registration status. Official pages fetched live; council PDF also rendered and visually checked.",
+  "newEvents": {
+    "count": 10,
+    "source": "https://www.city.otaru.lg.jp/docs/2020112500241/",
+    "document": "https://www.city.otaru.lg.jp/docs/2020112500241/file_contents/08-04nittei.pdf",
+    "access": "https://www.city.otaru.lg.jp/docs/2020112500258/",
+    "sittings": ["2026-12-02", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-21"],
+    "notes": "Opening plenary starts 10:00 December 2; other listed plenary and committees normally start 13:00. No end times published. Excluded recess-only dates. Council steering committee has unscheduled time and is not separately registered. Public gallery capacity limited; online broadcast scheduled."
+  },
+  "existingUpdates": [
+    {"id": "otaru-japanese-class-20261128", "url": "https://www.city.otaru.lg.jp/docs/2020121300290/", "result": "November28 class requires applications two days ahead; November26 deadline passed. Only this upcoming/today session changed to closed, not the future December classes."},
+    {"id": "otaru-healthy-cooking-20261211", "url": "https://www.city.otaru.lg.jp/docs/2021021700067/", "result": "November 27 deadline has passed; closed, not cancelled or sold out. All five language summaries and reservation fields updated."},
+    {"id": "otaru-senior-smartphone-20261211", "url": "https://www.city.otaru.lg.jp/docs/2023042100024/", "result": "Registration deadline is two weeks before each session, so December 11 deadline was November 27. Closed, not cancelled or sold out."}
+  ],
+  "ongoing": [
+    {"title": "市営住宅12月募集", "url": "https://www.city.otaru.lg.jp/docs/2020112100588/", "result": "December 1–7; counter 09:00–17:20. General households in person or postmarked by Dec7; special-purpose housing in person only. Kept separate from dated events."},
+    {"title": "冬の観光安全・マナー", "url": "https://www.city.otaru.lg.jp/docs/2026112400024/", "result": "New November 27 notice: multilingual reminders December1–February23. Visitor safety information, not a festival/event."},
+    {"title": "パブリックコメント募集予定", "url": "https://www.city.otaru.lg.jp/docs/2026092500028/", "result": "November25 update: none open. Vacant-house and seismic-retrofit plans December17–January18; tourism plan December22–January20. Removed old unconfirmed gym-plan forecast, not labelled cancelled."}
+  ],
+  "unchanged": [
+    {"url": "https://www.city.otaru.lg.jp/docs/2026012800016/", "result": "Latest linked population remains October31,2026:100498. Source-check date refreshed; no guessed November population."},
+    {"url": "https://www.city.otaru.lg.jp/docs/2020121300290/", "result": "Japanese class September–December schedule unchanged; no January dates published."},
+    {"url": "https://www.city.otaru.lg.jp/docs/2024052100042/", "result": "Gatekeeper courses December9/14 unchanged, deadlines December2/7. No closure announcement."},
+    {"url": "https://www.city.otaru.lg.jp/docs/2025102700045/", "result": "Existing 2026 garbage collection reference unchanged; no calendar pattern edits."}
+  ],
+  "notAdded": [
+    {"title": "令和8年度第1回小樽市総合教育会議", "url": "https://www.city.otaru.lg.jp/docs/2020110900890/", "reason": "November26 meeting already ended; not added as an upcoming event."},
+    {"title": "2027年1月以降の日本語教室", "reason": "Dates not published; did not extrapolate recurrence."}
+  ]
+}

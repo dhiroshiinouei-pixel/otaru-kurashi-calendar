@@ -14,10 +14,12 @@ const smartphones = [
   { start:'2026-11-13', closed:true, place:'コープさっぽろ小樽南店', venues:['Co-op Sapporo Otaru Minami (コープさっぽろ小樽南店)', 'Co-op Sapporo小樽南店', 'Co-op Sapporo小樽南店', '코프 삿포로 오타루 미나미점'], topics:['QRコード、インターネット、アプリの追加', 'QR codes, internet browsing and adding apps', 'QR碼、網路瀏覽與安裝應用程式', '二维码、网络浏览与安装应用', 'QR 코드·인터넷·앱 추가'] },
   { start:'2026-11-19', closed:true, place:'第1ビルえきまえギャラリー', venues:['Dai-ichi Building Ekimae Gallery (第1ビルえきまえギャラリー)', '第1大樓站前藝廊（第1ビルえきまえギャラリー）', '第1大楼站前画廊（第1ビルえきまえギャラリー）', '제1빌딩 에키마에 갤러리'], topics:['防犯知識、カメラ、地図アプリ', 'fraud prevention, the camera and map apps', '防詐知識、相機與地圖應用程式', '防诈骗知识、相机与地图应用', '범죄 예방·카메라·지도 앱'] },
   { start:'2026-11-25', closed:true, place:'いなきたコミュニティセンター', venues:['Inakita Community Center (いなきたコミュニティセンター)', '稻北社區中心（いなきたコミュニティセンター）', '稻北社区中心（いなきたコミュニティセンター）', '이나키타 커뮤니티센터'], topics:['QRコード、インターネット、カメラ', 'QR codes, internet browsing and the camera', 'QR碼、網路瀏覽與相機', '二维码、网络浏览与相机', 'QR 코드·인터넷·카메라'] },
-  { start:'2026-12-11', closed:false, place:'銭函市民センター', venues:['Zenibako Civic Center (銭函市民センター)', '錢函市民中心（銭函市民センター）', '钱函市民中心（銭函市民センター）', '제니바코 시민센터'], topics:['防犯知識、カメラ、QRコード', 'fraud prevention, the camera and QR codes', '防詐知識、相機與QR碼', '防诈骗知识、相机与二维码', '범죄 예방·카메라·QR 코드'] },
+  { start:'2026-12-11', closed:true, place:'銭函市民センター', venues:['Zenibako Civic Center (銭函市民センター)', '錢函市民中心（銭函市民センター）', '钱函市民中心（銭函市民センター）', '제니바코 시민센터'], topics:['防犯知識、カメラ、QRコード', 'fraud prevention, the camera and QR codes', '防詐知識、相機與QR碼', '防诈骗知识、相机与二维码', '범죄 예방·카메라·QR 코드'] },
 ];
 export default [
   ...japaneseSessions.map(({start, saturday}) => {
+    const registrationClosed = start === '2026-11-28';
+    const closedNotes = [' この回の申込は11月26日に終了しています。', ' Registration for this session closed on November 26.', ' 本場報名已於11月26日截止。', ' 本场报名已于11月26日截止。', ' 이 회차의 신청은 11월 26일 마감되었습니다.'];
     const subjects = saturday ? ['初級・おはなしクラス', 'beginner Japanese and conversation practice', '初級日語與會話練習', '初级日语与会话练习', '초급 일본어·회화 연습'] : ['初級〜中級', 'beginner to intermediate Japanese', '初級至中級日語', '初级至中级日语', '초급~중급 일본어'];
     const summaries = [
       `小樽市在住の外国人向けに${subjects[0]}の日本語を学ぶ教室。途中からの参加も可能。参加2日前までに申込が必要です。${saturday ? 'ノートとペンを持参。' : 'テキスト購入は初回に講師へ相談してください。'}`,
@@ -25,17 +27,18 @@ export default [
       `供小樽市外籍居民學習${subjects[2]}，可中途加入。須至少提前兩天報名。${saturday ? '請攜帶筆記本與筆。' : '首次上課時請先向老師詢問教材購買事宜。'}`,
       `供小樽市外籍居民学习${subjects[3]}，可中途加入。须至少提前两天报名。${saturday ? '请携带笔记本和笔。' : '首次上课时请先向老师询问教材购买事宜。'}`,
       `오타루 거주 외국인을 위한 ${subjects[4]} 수업입니다. 학기 중에도 참여할 수 있으며 참가 이틀 전까지 신청해야 합니다. ${saturday ? '공책과 펜을 가져오세요.' : '교재 구매는 첫 수업 때 강사와 상담하세요.'}`,
-    ];
+    ].map((text, i) => text + (registrationClosed ? closedNotes[i] : ''));
     return event({
       id:`otaru-japanese-class-${start.replaceAll('-', '')}`, start,
+      ...(registrationClosed ? {sourceCheckedAt:'2026-11-28', updatedAt:'2026-11-28'} : {}),
       title:`にほんご教室（${saturday ? '土曜日' : '水曜日'}クラス）`,
       time:saturday ? '14:00〜15:30' : '10:00〜11:30', startTime:saturday ? '14:00':'10:00', endTime:saturday ? '15:30':'11:30',
       place:'生涯学習プラザ（レピオ）', address:'北海道小樽市富岡1丁目5番1号', mapQuery:'生涯学習プラザ レピオ 小樽市富岡1丁目5番1号',
       summary:summaries[0], source:'小樽市 国際交流担当', organizer:'小樽市', url:japaneseUrl,
       price:localized(saturday ? ['無料', 'Free', '免費', '免费', '무료'] : ['受講無料。推奨テキスト2,750円（購入前に講師へ相談）', 'Tuition free; recommended textbook ¥2,750 (consult the teacher first)', '免學費；建議教材2,750日圓（購買前請洽老師）', '免学费；推荐教材2,750日元（购买前请咨询老师）', '수강 무료. 권장 교재 2,750엔(구매 전 강사 상담)']),
       audience:localized(['小樽市在住の外国人', 'Foreign residents living in Otaru', '居住於小樽市的外籍人士', '居住在小樽市的外籍人士', '오타루시에 거주하는 외국인']),
-      reservationRequired:true, reservationStatus:'required',
-      reservation:localized(['参加2日前までに市の公式ページから申込', 'Apply through the city’s official page at least two days before attending', '至少提前兩天透過市官方頁面報名', '至少提前两天通过市官方页面报名', '참가 이틀 전까지 시 공식 페이지에서 신청']),
+      reservationRequired:true, reservationStatus:registrationClosed ? 'closed' : 'required',
+      reservation:localized(registrationClosed ? ['申込期限終了（11月26日）', 'Registration closed on November 26', '報名已於11月26日截止', '报名已于11月26日截止', '11월 26일 신청 마감'] : ['参加2日前までに市の公式ページから申込', 'Apply through the city’s official page at least two days before attending', '至少提前兩天透過市官方頁面報名', '至少提前两天通过市官方页面报名', '참가 이틀 전까지 시 공식 페이지에서 신청']),
       translations:tr([`Japanese Class (${saturday ? 'Saturday' : 'Wednesday'})`, `日語教室（${saturday ? '週六' : '週三'}班）`, `日语教室（${saturday ? '周六' : '周三'}班）`, `일본어 교실(${saturday ? '토요일' : '수요일'}반)`], summaries.slice(1), plaza),
     });
   }),
@@ -52,7 +55,7 @@ export default [
   }),
   ...smartphones.map(item => event({
     id:`otaru-senior-smartphone-${item.start.replaceAll('-', '')}`, start:item.start,
-    sourceCheckedAt:'2026-11-16', updatedAt:item.start === '2026-11-25' ? '2026-11-16' : '2026-11-08',
+    sourceCheckedAt:'2026-11-28', updatedAt:item.start === '2026-12-11' ? '2026-11-28' : item.start === '2026-11-25' ? '2026-11-16' : '2026-11-08',
     title:'小樽市シニアスマホ教室・相談室',
     time:'講座10:00 / 11:00 / 13:00（各1時間）、相談室14:00から',
     timeTranslations:localized(['講座10:00 / 11:00 / 13:00（各1時間）、相談室14:00から', 'Classes at 10:00 AM, 11:00 AM and 1:00 PM (one hour each); advice desk from 2:00 PM JST', '課程10:00、11:00、13:00（各1小時）；14:00起個別諮詢（日本時間）', '课程10:00、11:00、13:00（各1小时）；14:00起个别咨询（日本时间）', '강좌 10:00·11:00·13:00(각 1시간), 개별 상담 14:00부터(일본 시간)']),

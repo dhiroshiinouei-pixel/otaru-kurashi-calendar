@@ -65,4 +65,12 @@ for(const [id,title,start,end,closed,v,url,names,summaries,summary] of [
  ['matchbox-memories','資料展示「マッチ 小さないつかの想い出」','2026-11-28','2026-12-17',['2026-11-30','2026-12-07','2026-12-14'],venue(l('市立小樽図書館 1階エントランス','Otaru City Library, 1F entrance','小樽市立圖書館1樓入口大廳','小樽市立图书馆1楼入口大厅','오타루 시립도서관 1층 입구'),library.address),`${pdf}#page=16`,['Matchboxes: Small Memories of the Past','火柴盒：往日時光的小小回憶','火柴盒：往日时光的小小回忆','성냥갑: 지나간 날의 작은 추억'],['A private collection of matchboxes from cafés and bars, alongside related books. Free; no booking. Closed Mondays.','展示私人收藏的咖啡館與酒吧火柴盒及相關書籍。免費，免預約，週一休館。','展示私人收藏的咖啡馆与酒吧火柴盒及相关书籍。免费，免预约，周一闭馆。','개인이 소장한 카페·술집 성냥갑과 관련 책을 전시합니다. 무료, 예약 불필요, 월요일 휴관.'],'個人が所蔵する喫茶店や居酒屋などのマッチと関連する本を展示します。無料、申込不要。月曜休館。']
 ]) add({id:`library-${id}-${start.replaceAll('-','')}`,title,start,end,excludedDates:closed,time:libraryHours.ja,timeTranslations:libraryHours,summary,url,source:'市立小樽図書館',organizer:'市立小樽図書館',price:free,reservation:noBooking,reservationRequired:false},v,names,summaries);
 
+// Latest individual organizer pages agree with the original published facts.
+for(const event of events.filter(e=>e.id.startsWith('otaru-sen-')||e.id==='otaru-ski-history-exhibition-20261128'||e.id.startsWith('otaru-winter-trampoline-')||e.id==='library-matchbox-memories-20261128')) {
+ event.sourceCheckedAt='2026-11-28';
+ event.updatedAt='2026-11-28';
+ if(event.id.startsWith('otaru-sen-')) event.url='https://www.city.otaru.lg.jp/docs/2026102500017/';
+ if(event.id==='library-matchbox-memories-20261128') event.url='https://www.otaru-lib.jp/news/post_97.html';
+}
+
 export default events;

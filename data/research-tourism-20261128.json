@@ -1,0 +1,196 @@
+{
+  "checkedAt": "2026-11-28",
+  "timezone": "Asia/Tokyo",
+  "dataModule": "data/events-tourism-20261128.mjs",
+  "newEventCount": 12,
+  "scope": "Upcoming tourism, cultural venues, concerts, private facilities and shopping-area events from November 28 through January. Municipal library/museums researched separately.",
+  "handling": [
+    "Official sources freshly scraped using maxAge:0. Search excerpts were used for discovery, not final verification.",
+    "Deduplicated against all data/events*.mjs and JSON records; distinct December editions of Yusen programmes are new records, not duplicate November programmes.",
+    "No invented end times, reservations, entry fees or recurring dates. Event end dates are inclusive.",
+    "Five-language titles, summaries, venues and time descriptions provided. Unknown HAPPY MARCHE entry fee remains unset.",
+    "Source images used only to verify facts; not republished. Latest school-festival PDF was downloaded and rendered as a complete page; both venue timetable columns were visually read."
+  ],
+  "sources": [
+    {
+      "url": "https://www.otarubine.chuo-bus.co.jp/event/3380/",
+      "eventIds": [
+        "otaru-bine-wine-carnival-20261203"
+      ],
+      "verified": "Official notice confirms rescheduled December3,15:00–21:00,lastorder20:30,90-minute wine/snacks,3000yen same-day/2500advance/2000early(arrive15:00–16:30); advance at main store only; no regular menu. No sold-out/cancellation notice."
+    },
+    {
+      "url": "https://wingbay-otaru.co.jp/wingbay-ishikawa-4-2/",
+      "eventIds": [
+        "otaru-wingbay-christmas-concert-20261205"
+      ],
+      "verified": "November28 official text confirms December5,13:00–14:00,Building5/1F NatureChamber,JGSDF11thBand and Hokushō University music course. Official linked JPG visibly states free admission.",
+      "image": "https://wingbay-otaru.co.jp/wp-content/uploads/2026/11/doc17439920261128110358.jpg"
+    },
+    {
+      "url": "https://otaru.gr.jp/winter",
+      "eventIds": [
+        "otaru-letsgo-art-music-20261205",
+        "otaru-happy-marche-20261212"
+      ],
+      "verified": "Official tourism-association event entries provide December5 11:00–21:00 LET’S GO music/art,free visitor admission,entry-based performance participation; December12 HAPPY MARCHE11:00–16:00,lunch12:00–15:00,UraOtaruMontparnasse Inaho4-3-9. No HAPPY MARCHE fee stated. Linked venue event calendar has JavaScript-only content and was opened but not independently extracted."
+    },
+    {
+      "url": "https://kyu-nippon-yusen-otaru.jp/archives/event/%e3%80%9012%e6%9c%8813%e6%97%a5%ef%bc%88%e6%97%a5%ef%bc%89%e9%96%8b%e5%82%ac%e3%80%91%e5%b0%8f%e6%a8%bd%e5%b8%82%e7%b7%8f%e5%90%88%e5%8d%9a%e7%89%a9%e9%a4%a8-%e5%ad%a6%e8%8a%b8%e5%93%a1%ef%bc%88",
+      "eventIds": [
+        "otaru-yusen-curator-tour-20261213"
+      ],
+      "verified": "December13,13:00–13:45,capacity20,no reservation,museum admission only; curator 岩佐香菜子. Venue is former Yusen branch, not municipal museum."
+    },
+    {
+      "url": "https://kyu-nippon-yusen-otaru.jp/archives/event/%e3%80%9012%e6%9c%8813%e6%97%a5%ef%bc%88%e6%97%a5%ef%bc%89%e9%96%8b%e5%82%ac%e3%80%91%e9%87%91%e5%94%90%e9%9d%a9%e7%b4%99%e7%ae%94%e6%8a%bc%e3%81%97%e4%bd%93%e9%a8%93%e4%bc%9a",
+      "eventIds": [
+        "otaru-yusen-foil-workshop-20261213"
+      ],
+      "verified": "December13,14:00–15:30,anyone may participate,no reservation,museum admission only."
+    },
+    {
+      "url": "https://kyu-nippon-yusen-otaru.jp/archives/event/%e3%80%9012%e6%9c%8820%e6%97%a5%ef%bc%88%e6%97%a5%ef%bc%89-%e9%96%8b%e5%82%ac%e3%80%91%e3%83%87%e3%82%a3%e3%83%b3%e3%83%97%e3%83%ab%e3%82%a2%e3%83%bc%e3%83%88-%e3%83%af%e3%83%bc%e3%82%af%e3%82%b7",
+      "eventIds": [
+        "otaru-yusen-dimple-workshop-20261220"
+      ],
+      "verified": "December20,13:00–15:00,2F diningroom,2700yen per work plus museum admission,8groups/1–2people each,reservation mandatory. Cat/long-tailed tit lantern; contact Instagram @mocomoco_key. No booking deadline or separate form invented."
+    },
+    {
+      "url": "https://www.nitorihd.co.jp/otaru-art-base/information/%e3%80%90%e9%96%8b%e5%82%ac%e5%91%8a%e7%9f%a5%e3%80%91%e4%bc%81%e7%94%bb%e5%b1%95%e3%80%8c%e4%bc%9a%e6%b4%a5%e7%a7%8b%e5%86%ac-%e2%80%95-%e6%96%8e%e8%97%a4%e6%b8%85%e3%81%ae%e3%81%be%e3%81%aa%e3%81%96/",
+      "eventIds": [
+        "otaru-art-base-aizu-20261212"
+      ],
+      "verified": "November25 notice: December12–January17,10:00–17:00,lastadmission16:30,closedDecember16/23/31 andJanuary1/6/13. Explicitly OPEN December30 despite Wednesday. General1400/university1000/highschool800/juniorhigh600/elementary400. Student-ID requirement for university/high/junior; disabilitycertificate holder and one carer free. Firstfloor permanent exhibition included."
+    },
+    {
+      "url": "https://www.otarushiminkaikan.jp/center/event/",
+      "eventIds": [
+        "otaru-justice-film-20261203",
+        "otaru-circulation-concert-20270131"
+      ],
+      "verified": "Official MarineHall schedule confirms December3 film 揺さぶられる正義18:00/free/SapporoBarAssociation/contact0134-23-4632; January31 Circulation14:00/advance2500yen/day3000/contact080-3292-9709. End times and film reservation requirements not published."
+    },
+    {
+      "url": "https://www.otarushiminkaikan.jp/shimin/event/",
+      "eventIds": [
+        "otaru-nodojiman-contest-20261212"
+      ],
+      "verified": "Official CivicHall schedule confirms December12 のど自慢大会13:00/free/OtaruNodojimanCommittee/contact090-8427-0474. No claim of open performer registration."
+    },
+    {
+      "url": "https://www.sso.or.jp/concerts/2027/01/-in-17/",
+      "eventIds": [
+        "otaru-sso-newyear-concert-20270116"
+      ],
+      "verified": "Organizer confirms January16 14:00 at OtaruCivicHall,conductor松本宗利音,Beethoven7 among programme. AdvanceS4500/A3500/B2500;day +500;U25A/B1000 born2001or later with proof;preschool not admitted. No sold-out/cancellation notice on organizer page. Venue schedule still says price undecided; organizer detailed ticket terms take precedence."
+    }
+  ],
+  "existingUpdated": [
+    {
+      "id": "otaru-school-culture-festival-20261206",
+      "file": "data/events-tourism-20261116.mjs",
+      "url": "https://wingbay-otaru.co.jp/wingbay-ishikawa-5/",
+      "document": "https://wingbay-otaru.co.jp/wp-content/uploads/2026/11/doc17440020261128110405.pdf",
+      "verified": "New November28 publication includes the actual performance timetable: NatureChamber openingceremony10:40,firstmusicalperformance10:45;Otaruza firstperformance12:00;final NatureChamber act16:50. Full PDF rendered and timetable visually inspected. Free;Building5/1F and3F. No finish time stated.",
+      "change": "Replace older conflicting 10:00 body/10:30 planned flyer with newer explicit timetable,startTime10:40,endTime absent. Five-language time/summary and source URL updated,sourceDocumentUrl retained. Old tourism article remains stale at10:00; conflict is explained by superseding timetable, not an organizer correction claim."
+    }
+  ],
+  "existingReviewedUnchanged": [
+    {
+      "url": "https://kyu-nippon-yusen-otaru.jp/archives/event/%e3%80%9011%e6%9c%8829%e6%97%a5%ef%bc%88%e6%97%a5%ef%bc%89-%e9%96%8b%e5%82%ac%e3%80%91%e9%ab%98%e6%a9%8b%e9%ba%bb%e8%a1%a3%e5%ad%90-with-%e6%8c%89%e7%94%b0%e4%bd%b3%e5%a4%ae%e7%90%86-%e3%82%b9",
+      "eventIds": [
+        "otaru-yusen-special-live-20261129"
+      ],
+      "verified": "Official individual page remains November29,14:00–14:40,1F businesshall,no reservation,museum admission only;no cancellation."
+    },
+    {
+      "url": "https://kyu-nippon-yusen-otaru.jp/archives/event/%e3%80%9012%e6%9c%8819%e6%97%a5%ef%bc%88%e5%9c%9f%ef%bc%89%e9%96%8b%e5%82%ac%e3%80%91%e3%81%97%e3%82%81%e7%b8%84%e9%a3%be%e3%82%8a%e3%83%af%e3%83%bc%e3%82%af%e3%82%b7%e3%83%a7%e3%83%83%e3%83%97",
+      "eventIds": [
+        "otaru-yusen-shimenawa-20261219"
+      ],
+      "verified": "Official individual page remains December19,14:00–15:00,4400yen plus admission,10people,bookingthroughDecember18noon;no full/cancelled notice."
+    },
+    {
+      "url": "https://kyu-nippon-yusen-otaru.jp/archives/event/%e3%80%9012%e6%9c%8820%e6%97%a5%ef%bc%88%e6%97%a5%ef%bc%89-%e9%96%8b%e5%82%ac%e3%80%91christmas-jazz-night",
+      "eventIds": [
+        "otaru-yusen-christmas-jazz-20261220"
+      ],
+      "verified": "Official archive explicitly shows accepting registrations; individual page unchanged:December20,doors18/start19,3800yen,80people,bookinguntilDecember19noon."
+    },
+    {
+      "url": "https://otaru-canal.jp/100th/candle-night/",
+      "ids": [
+        "otaru-canal-candle-night-20261218"
+      ],
+      "result": "Main dates/times unchanged:December18–27,lights16–20;market weekdays14/weekends11–20;workshops weekdays14/weekends11–18. Organizer now explicitly says severeweathercancelled,WishCandle500yen and adds CandleKids participation recruitment. ExistingNovember8data not edited under this subtask’s allowed files; parent notified."
+    },
+    {
+      "url": "https://otaru.gr.jp/winter",
+      "result": "Existing November28–29 Mannaka market and six December/January evening walkingtour dates remain listed with same date/time conditions."
+    },
+    {
+      "url": "https://otaru-aq.jp/",
+      "result": "Latest official notices through November27 inspected. Closedbetween seasonal operations;winteropensDecember12 as already recorded. New notices concern walrus health and regularseasonclosure,not new public scheduled programmes."
+    },
+    {
+      "url": "https://www.nitorihd.co.jp/otaru-art-base/informations/",
+      "result": "NewAizu exhibition found. November cancellation of Nakasendo talks remains previously recorded; no reversal found. Main Nakasendo exhibition endsDecember6 unchanged."
+    }
+  ],
+  "notAddedOrPending": [
+    {
+      "item": "OHTORI SPIRITS / OSMO COFFEE pop-up",
+      "url": "https://otaru.gr.jp/winter",
+      "reason": "Calendar header saysDecember19 but body saysFebruary19. Linked JS venue calendar yielded no facts. Withhold until date is unambiguous."
+    },
+    {
+      "item": "青舎又猫個展 December19–January31",
+      "url": "https://otaru.gr.jp/winter",
+      "reason": "Dates listed,but venue operatingdays/hours and admission not verified;do not turn into daily availability."
+    },
+    {
+      "item": "よしこと仲間たちの森の団欒カフェしよ December5",
+      "url": "https://otaru.gr.jp/winter",
+      "reason": "Cafe pop-up simultaneous with LET’S GO at same building;not separately added to avoid fragmenting the same visit;food charges not stated."
+    },
+    {
+      "item": "小樽バイン30周年特別DAY December11",
+      "url": "https://www.otarubine.chuo-bus.co.jp/event/3398/",
+      "reason": "Restaurant special-course/optional wine-table-talk promotion;no separate start/end beyond dinner and talk18:30–20. Read official notice,not added as a new scheduled public event."
+    },
+    {
+      "item": "Two named piano-school recitals December12/20",
+      "url": "https://www.otarushiminkaikan.jp/center/event/",
+      "reason": "Official table lists13:00/free,but no further programme or visitor guidance. Lower-priority named school recitals retained in research rather than added in this batch. Rehearsals,unnamedseminars and関係者 events excluded."
+    },
+    {
+      "item": "GOLDSTONE December26 佐藤竹善 concert and other live venue listings",
+      "url": "https://www.goldstone.co.jp/",
+      "reason": "Official homepage discovered in web search,but both HTTP/HTTPSfreshscrapes failed SCRAPE_DNS_RESOLUTION_ERROR. Search excerpts not treated as fresh verification;not added. No direct organizer/performance details verified."
+    },
+    {
+      "item": "Shoppingstreet Christmas/NewYear events",
+      "reason": "Searched current2026December shoppingstreet query;results mainly candle-night press coverage. No independently verified new shoppingstreet programme found;not an exhaustive site-by-site audit."
+    },
+    {
+      "item": "小樽キャンドルキッズ December19/20",
+      "url": "https://otaru-canal.jp/100th/otaru-candle-kids-2026/",
+      "reason": "New organizer recruitment linked from CandleNight,forwarded to parent for child/civic researcher."
+    },
+    {
+      "item": "2027February SnowLightPath/SNOW MIKU/Oldies",
+      "url": "https://otaru.gr.jp/winter",
+      "reason": "Outside requestedNovember–Januarywindow;notadded."
+    }
+  ],
+  "coverageLimitations": [
+    "Municipal library/artmuseum/museum programmes excluded by assignment.",
+    "Private venue social media and JavaScript calendars were not comprehensively extracted. No assertion of exhaustive citywide event coverage.",
+    "No UI,generatedHTML,integrationbuild or publication changed by this subtask."
+  ],
+  "verification": {
+    "newModuleImport": "12 records imported successfully; required four foreign-language name/summary/description/venue/time fields present",
+    "finalAssertions": "Node assertions passed:12 additions/240 translated fields,valid HTTPS/date ranges,school10:40 and no endTime,12:00 in all translated school times,six Aizu closures and December30 not closed. All existing data/events*.mjs/json source records compared for duplicate IDs and exact date/title;none found. git diff --check passed. Integration build/UI/publication left to parent."
+  }
+}

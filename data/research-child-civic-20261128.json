@@ -1,0 +1,120 @@
+{
+  "checkedAt": "2026-11-28",
+  "timezone": "Asia/Tokyo",
+  "scope": "子育て・図書館・総合博物館・美術館・文学館・生涯学習・スポーツ。469件の本番データと11/16調査記録を照合。11/28以降の参加可能な12月・1月開始企画を中心に更新。",
+  "newCount": 26,
+  "closedExistingCount": 7,
+  "method": [
+    "Firecrawl maxAge:0で公式本文を取得。図書館は接続エラーが続きWeb公式ページ取得に切替。検索結果の更新日だけで開催年を推定していない。",
+    "生涯学習12月表裏、ぴよぴよR8年度年間表、歩くスキーR8年度（R9年）予定表を画像で目視確認。博物館202612event.pdfはローカル取得・Quick Look画像で1ページ目を目視照合。",
+    "連続展示は終了日包含。公式休館日をexcludedDatesに設定。博物館本館と運河館は休館規則が異なるため分離。",
+    "参加料・申込不要など本文に明記のない条件は補わない。あそぼ・げんきクリスマス、子どもカフェ、絵本カフェ、漢字展示、パネル展に無料等を推測していない。",
+    "新規26件に日本語、英語、繁体字、簡体字、韓国語を用意。元の住所・固有名を保持。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2021081300016/",
+      "eventIds": ["otaru-asobo-christmas-20261218"],
+      "facts": "令和8年12/18 10–11、あそぼ（銭函2-23-13）。未就学児と保護者10組。12/10まで公式フォーム、超過抽選。料金明記なし。"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2021081300023/",
+      "eventIds": ["otaru-genki-christmas-20261222"],
+      "facts": "令和8年12/22 10–11、げんき（奥沢3-22-1）。工作・ゲーム・お話。未就学児と保護者10組、12/10まで公式フォーム、超過抽選。料金明記なし。"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2021081300030/",
+      "eventIds": ["otaru-parent-child-toymaking-20261223"],
+      "facts": "令和8年12/23 10–11、わくわく広場ログハウス（新光1-3-10）。親子で室内用玩具作り。未就学児と保護者7組、1組300円、12/14まで公式フォーム、超過抽選。"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2020111100145/",
+      "supplement": "https://www.city.otaru.lg.jp/docs/2020111100145/file_contents/A4.jpg",
+      "eventIds": ["otaru-piyopiyo-20270106", "otaru-piyopiyo-20270113", "otaru-piyopiyo-20270120"],
+      "facts": "R8年度年間表を目視し、1月は2027年と確認。1/6・13・20の全3回10:30–12、とみおか児童館（花園2-10-18）。生後5か月までと保護者10組。無料。12/25まで公式フォーム、超過抽選。",
+      "visualEvidence": "/private/tmp/piyopiyo-jan-20261128.jpg"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2022112900021/",
+      "supplement": ["https://www.city.otaru.lg.jp/docs/2022112900021/file_contents/12gatsu_omote.jpg", "https://www.city.otaru.lg.jp/docs/2022112900021/file_contents/12gatsu_ura.jpg"],
+      "eventIds": ["otaru-wakuwaku-shimenawa-20261205", "otaru-wakuwaku-children-cafe-20261212", "otaru-wakuwaku-picturebook-christmas-20261219"],
+      "facts": "12/5しめ縄10–12、ホール、小学生までと保護者8組先着、1,500円（単位不明）。12/12子どもカフェ10–12、第5学習室、学校への行きづらさ等がある小中高生等5人先着。12/19絵本カフェ10:30–12、ホール、どなたでも20人先着。会場レピオ富岡1-5-1、各前日締切、公式フォーム/電話24-3363/メール申込。子どもカフェと絵本カフェの料金未記載。しめ縄はゴム手袋、スカート禁止、絵本は持帰り袋・おしぼり。",
+      "visualEvidence": ["/private/tmp/wakuwaku-dec-front-20261128.jpg", "/private/tmp/wakuwaku-dec-back-20261128.jpg"]
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2020111300750/",
+      "eventIds": ["otaru-museum-pinecone-tree-20261206", "otaru-museum-pinecone-tree-20261213", "otaru-museum-pinecone-tree-20261219", "otaru-museum-pinecone-tree-20261220", "otaru-museum-pinecone-tree-20261224"],
+      "facts": "11/25更新個別本文に12/6・13・19・20・24 13:30–14:00を確認。博物館本館2階実験室、各16人先着、どなたでも（小3以下保護者同伴）、材料200円＋入館料。当日13時からショップポッポーで受付。12月PDF1ページ目も同じ日程。PDF2ページ目カレンダーでは12/5・12にも同企画の記載があるが、個別最新本文とPDF主説明に一致する5日だけ採用。"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2023031900017/otarumuseum.html",
+      "supplement": "https://www.city.otaru.lg.jp/docs/2020111300781/file_contents/202612event.pdf",
+      "eventIds": ["otaru-museum-calendar-workshop-20261225", "otaru-museum-calendar-workshop-20261226", "otaru-museum-calendar-workshop-20261227", "otaru-museum-landscape-games-20270116", "otaru-museum-northward-insects-20270123"],
+      "facts": "12/25–27各10:30–12、A1/A2カレンダー、博物館本館2階研修室、各5人先着、小学生以上（小3以下同伴）、500円＋入館料、12/2から電話33-2523受付。1/16 14–15景観写真ゲーム、1/23 10–11昆虫ラウンジ（山本亜生）、本館研修室、どなたでも、定員なし、入館料のみ、申込不要。1月は同年度冬期（2027）の予定。",
+      "visualEvidence": "/private/tmp/museum-dec-20261128.pdf.png"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2020111300781/file_contents/202612event.pdf",
+      "eventIds": ["otaru-museum-town-memories-20261212"],
+      "facts": "2026/12/12–2027/3/31、企画展『“あの頃の小樽”に逢いに行く―蘇るまちの記憶』。本館2階企画展示室、昭和中心の写真と思い出共有。無時刻は開館時間中、料金特記ないものは入館料のみ、申込未記載は直接来館というPDF注記を適用。9:30–17、本館は火曜（祝日は翌平日）・12/29–1/3休館。2/23火曜祝日は開館、2/24休館。",
+      "visualEvidence": "/private/tmp/museum-dec-20261128.pdf.png"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2026111100031/",
+      "eventIds": ["otaru-art-overseas-painters-20261205"],
+      "facts": "令和8年12/5–令和9年4/18、9:30–17（最終入館16:30）、美術館2階企画展示室。一般700円、高校生/市内70歳以上350円、中学生以下等無料。月曜（1/11・3/22除く）、12/29–1/3、1/12・13、2/12・24、3/23・24休館。長谷川昇、小寺健吉、工藤三郎、小林剛。個別最新ページで全条件確認。予約不要の明記なしのため未設定。"
+    },
+    {
+      "url": "https://www.otaru-lib.jp/news/post_96.html",
+      "eventIds": ["library-kanji-day-20261201"],
+      "facts": "令和8年12/1–12、漢字の成り立ち/語源に関する本の展示貸出、1階カウンター前。火〜金9:30–19、土日祝9:30–17、月曜12/7を除外。料金予約の明記なし。"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2020101501167/",
+      "supplement": "https://www.city.otaru.lg.jp/docs/2020101501167/file_contents/schedule.jpg",
+      "eventIds": ["otaru-cross-country-ski-course-20270110"],
+      "facts": "令和9年1/10–3/22、10–16:30、貸出10–15:30。からまつ公園運動場最上2-3-1、無料、用具数制限、現地使用届、使用者が小学生以下なら成人同伴。原則月曜・祝日翌日休みだが予定表の1/11・3/22は開放、1/12・2/12・2/24は休み。1/18・25、2/1・8・15・22、3/1・8・15を除外。積雪不足・悪天候時は開放しない場合、当日25-1701へ確認。",
+      "visualEvidence": "/private/tmp/ski-schedule-20261128.jpg"
+    },
+    {
+      "url": "https://otaru-canal.jp/100th/otaru-candle-kids-2026/",
+      "eventIds": ["otaru-candle-kids-20261219", "otaru-candle-kids-20261220"],
+      "facts": "12/19・20各15:30–17、おたるポートスクエア、集合は港町4-1観光船ターミナル。保護者同伴小学生以下、各20人先着、無料。12/15までGoogleフォーム、定員で締切。帽子ケープ貸与返却、暖かい服・滑りにくい冬靴。天候により内容時間変更。"
+    },
+    {
+      "url": "https://www.city.otaru.lg.jp/docs/2026100900024/",
+      "eventIds": ["otaru-shinkansen-panel-exhibition-20261212"],
+      "facts": "令和8年12/12 10–16、勤労女性センター（ウイングベイ1番街4階）。新幹線札幌延伸の工事や新駅を紹介、どこでもユキちゃん、クイズ参加者に数量限定グッズ。見学会と違いパネル展節に料金予約条件なしのため推測なし。"
+    }
+  ],
+  "existingUpdated": [
+    {"file": "data/events-child-civic-20261108.mjs", "ids": ["sukusuku-hiyoko-20261201", "sukusuku-hiyoko-20261208", "sukusuku-hiyoko-20261215", "sukusuku-hiyoko-20261222"], "source": "https://www.city.otaru.lg.jp/docs/2020111100053/", "change": "11/25締切経過を公式本文再確認。closedと5言語の申込終了案内。満席とは断定しない。"},
+    {"file": "data/events-child-civic-20261108.mjs", "ids": ["otaru-basic-balance-ball-20261202", "otaru-basic-balance-ball-20261209"], "source": "https://www.city.otaru.lg.jp/docs/2026040600169/", "change": "11/22締切経過を公式本文再確認。closedと5言語の申込終了案内。市内在学条件の本文内不一致は維持。"},
+    {"file": "data/events-child-civic-20261108.mjs", "ids": ["otaru-shinkansen-construction-tour-20261212"], "source": "https://www.city.otaru.lg.jp/docs/2026100900024/", "change": "11/27締切経過を公式本文再確認。closedと5言語の申込終了案内。"},
+    {"file": "data/events-child-civic-20261116.mjs", "ids": ["otaru-sen-arai-yoshinori-exhibition-20261205", "otaru-sen-concert-20261205", "otaru-sen-artist-talk-20261205", "otaru-winter-trampoline-20270104", "otaru-winter-trampoline-20270105", "otaru-ski-history-exhibition-20261128", "library-matchbox-memories-20261128"], "change": "個別公式本文で事実一致を再確認。確認日更新、SENは市公式個別ページへURL更新、マッチは図書館個別ページへURL更新。SEN関連12/5の満席告知は確認なし。冬期トランポリンは11/30受付開始前のまま。"}
+  ],
+  "duplicatesRetained": [
+    {"id": "otaru-kids-play-all-20261219", "source": "https://www.city.otaru.lg.jp/docs/2022042500025/", "reason": "11/18更新の個別本文は既存12/19 10–12・園児30名無料・12/9締切と一致。新規追加なし。旧モジュール20261013は担当編集対象外。"},
+    {"ids": ["library-tarubook-kamishibai-20261205", "library-tarubato-christmas-20261219", "library-gu-choki-pa-20261209"], "reason": "図書館11/26更新本文でも既存12月日時は一致。重複追加しない。"},
+    {"reason": "博物館11/28・29キー作り/車両シートかけ、11/29環状列石講演、文学館ラジオドラマ展/12/6・13講演は既存。文学館個別ページにも受付終了告知なし。"}
+  ],
+  "notAdded": [
+    {"url": "https://www.city.otaru.lg.jp/docs/2026111900013/", "reason": "第39回運河ロードレース開催は2027/6/20。通常申込1/12–4/16、ふるさと納税12/1–3/31だが、今回開催対象月外。"},
+    {"url": "https://www.otaru-lib.jp/news/post_98.html", "reason": "最新の雑誌リサイクルブックフェアを発見したが、Firecrawlと直接取得は接続失敗/Web cache missで本文未確認。日程を推測して追加しない。"},
+    {"url": "https://www.otaru-lib.jp/kids_news/56_2.html", "reason": "1月たるばと1/9・16 14–15が本文で確認できたが、詳細チラシの取得失敗で具体的内容/会場未確認。次回候補。"},
+    {"url": "https://www.otaru-lib.jp/kids_news/56.html", "reason": "トップは12月と1月案内に更新されているが、本文取得は11月と12月の古いキャッシュ。1月分は確認できず新規追加しない。"},
+    {"url": "https://www.otaru-lib.jp/kids_news/56_1.html", "reason": "1/13 15:30–16が本文にあるが詳細年/場所の補足が取れず、今回保留。"},
+    {"url": "https://www.city.otaru.lg.jp/docs/2026102500017/", "reason": "2027/3/5–7現代アートセミナーは公式確定だが今回12月/1月開始範囲外。"},
+    {"url": "https://www.city.otaru.lg.jp/docs/2023031100011/otarumuseum.html", "reason": "ジュニア科学講座は4月申込開始の年間連続講座で、途中参加可能性/残席未確認。既存受講者向け日程を新規募集として追加しない。"}
+  ],
+  "verification": {
+    "newModuleImports": true,
+    "newCount": 26,
+    "existingPublicRecordsCompared": 469,
+    "duplicateIdOrTitleAndDate": 0,
+    "allFourTranslations": true,
+    "invalidInclusiveRanges": 0,
+    "excludedDatesOutsideRange": 0,
+    "buildAndBrowserChecks": "親の統合チェックへ委任。子はHTML・共通build・公開を変更していない。"
+  }
+}

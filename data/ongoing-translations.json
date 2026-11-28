@@ -104,23 +104,23 @@
   "小樽ジョブナビEXPO2027 出展企業募集": {
     "en": {
       "title": "Otaru Job Navi EXPO 2027: Exhibitor Applications",
-      "label": "Apply by November 20",
-      "summary": "Employers can apply to exhibit at the January 22–23, 2027 job fair. No exhibitor fee, up to 40 businesses. Eligibility includes Otaru premises and workplaces plus vacancy requirements. Selection applies if oversubscribed."
+      "label": "Additional exhibitors: apply by November 30",
+      "summary": "Additional exhibitors sought for the January 22–23, 2027 employer fair. The first round closed November 20; additional applications close November 30, 2026. No exhibitor fee, up to 40 companies. Otaru workplace and vacancy conditions apply; selection if oversubscribed. Jobseekers need no booking."
     },
     "zh-Hant": {
       "title": "小樽Job Navi EXPO2027企業出展招募",
-      "label": "11月20日截止",
-      "summary": "招募2027年1月22、23日聯合企業說明會的出展企業，免費、最多40家。須符合小樽市內事業所與工作地點、職缺等條件；超額時進行甄選。"
+      "label": "追加徵展・11月30日截止",
+      "summary": "追加招募2027年1月22–23日聯合企業說明會參展企業。首輪已於11月20日截止，追加申請至11月30日。免出展費，最多40家；須符合小樽事業所、工作地點及職缺等條件，超額時進行遴選。求職者免預約。"
     },
     "zh-Hans": {
       "title": "小樽Job Navi EXPO2027企业参展招募",
-      "label": "11月20日截止",
-      "summary": "招募2027年1月22、23日联合企业说明会的参展企业，免费、最多40家。须符合小樽市内营业地点与工作地点、职位等条件；超额时进行筛选。"
+      "label": "追加招展・11月30日截止",
+      "summary": "追加招募2027年1月22–23日联合企业说明会参展企业。首轮已于11月20日截止，追加申请至11月30日。免参展费，最多40家；须符合小樽营业场所、工作地点及职位等条件，超额时进行遴选。求职者无需预约。"
     },
     "ko": {
       "title": "오타루 Job Navi EXPO 2027 참가 기업 모집",
-      "label": "11월 20일 마감",
-      "summary": "2027년 1월 22~23일 합동 기업 설명회 참가 기업 모집. 출전료 무료, 최대 40개사. 오타루 소재 사업장·근무지와 구인 조건 등 요건이 있으며 신청 초과 시 선정합니다."
+      "label": "기업 추가 모집 · 11월 30일 마감",
+      "summary": "2027년 1월 22~23일 합동 기업 설명회 출전 기업 추가 모집. 1차는 11월 20일 종료, 추가 신청은 11월 30일 마감. 출전 무료, 최대 40개사. 오타루 사업장·근무지·채용 조건 등이 있으며 초과 시 선정합니다. 구직자는 예약 불필요."
     }
   },
   "新事業進出・ものづくり商業サービス補助金 第2回公募": {
@@ -215,22 +215,88 @@
     "en": {
       "title": "Otaru Public Consultations: Planned Dates",
       "label": "Planned for December",
-      "summary": "None open as checked November 16. Planned: third tourism plan, December 22, 2026–January 20, 2027; revised new gymnasium concept, December 24–January 22."
+      "summary": "As of November 28, no consultation is open. Planned periods: vacant-home and seismic-retrofit plans, December 17, 2026–January 18, 2027; tourism plan, December 22–January 20. Check the official page for dates and draft documents."
     },
     "zh-Hant": {
       "title": "小樽市公開意見徵詢預告",
       "label": "預計12月開始",
-      "summary": "11月16日確認時無受理中的案件。第3次觀光基本計畫預計2026年12月22日至2027年1月20日徵詢意見；新綜合體育館基本構想修訂案為12月24日至1月22日。"
+      "summary": "11月28日確認時尚無受理中的意見徵集。空屋對策及耐震改修計畫預計2026年12月17日至2027年1月18日；觀光基本計畫為12月22日至1月20日。日期與草案請見官方頁面。"
     },
     "zh-Hans": {
       "title": "小樽市公开征求意见预告",
       "label": "预计12月开始",
-      "summary": "11月16日确认时无受理中的项目。第3次旅游基本计划预计2026年12月22日至2027年1月20日征求意见；新综合体育馆基本构想修订案为12月24日至1月22日。"
+      "summary": "11月28日确认时暂无正在受理的意见征集。空置住宅对策和抗震改造计划预计2026年12月17日至2027年1月18日；旅游基本计划为12月22日至1月20日。日期与草案请见官方页面。"
     },
     "ko": {
       "title": "오타루시 시민 의견 모집 예정",
       "label": "12월 모집 예정",
-      "summary": "11월 16일 확인 시 모집 중인 안건은 없습니다. 제3차 관광 기본계획은 2026년 12월 22일~2027년 1월 20일, 신종합체육관 기본구상 개정안은 12월 24일~1월 22일 의견 모집 예정입니다."
+      "summary": "11월 28일 확인 기준 의견 접수 중인 안건은 없습니다. 빈집 대책·내진 개수 계획은 2026년 12월 17일~2027년 1월 18일, 관광 기본계획은 12월 22일~1월 20일 접수 예정입니다. 일정·초안은 공식 페이지를 확인하세요."
+    }
+  },
+  "小樽市営住宅 12月入居者募集": {
+    "en": {
+      "title": "Otaru municipal housing: December applications",
+      "label": "Apply December 1–7",
+      "summary": "General-household applications may be submitted in person or by post (postmarked by December 7); special-purpose housing applications are in person only. Counter hours: 9:00 AM–5:20 PM. Check official household, income and property requirements."
+    },
+    "zh-Hant": {
+      "title": "小樽市營住宅：12月申請",
+      "label": "12月1日至7日申請",
+      "summary": "一般家庭可臨櫃或郵寄申請（12月7日郵戳有效）；特定用途住宅僅限臨櫃。受理時間9:00–17:20。家庭、所得資格與招租住宅請見官方公告。"
+    },
+    "zh-Hans": {
+      "title": "小樽市营住宅：12月申请",
+      "label": "12月1日至7日申请",
+      "summary": "一般家庭可到窗口或邮寄申请（12月7日邮戳有效）；特定用途住宅仅限窗口申请。受理时间9:00–17:20。家庭、收入条件和招租住宅请见官方公告。"
+    },
+    "ko": {
+      "title": "오타루 시영주택 12월 입주 모집",
+      "label": "12월 1~7일 신청",
+      "summary": "일반 가구용은 방문 또는 우편(12월 7일 소인 유효), 특정목적 주택은 방문 접수만 가능합니다. 창구 9:00~17:20. 가구·소득 자격과 모집 주택은 공식 안내를 확인하세요."
+    }
+  },
+  "冬の小樽観光・安全とマナーの案内": {
+    "en": {
+      "title": "Winter visits to Otaru: safety and etiquette",
+      "label": "Winter visitor and resident information",
+      "summary": "Multilingual safety reminders run December 1–February 23 around Funamizaka and Asari/Zenibako stations. Do not stop on railway tracks, enter private property without permission or take photos from the roadway. Explore Otaru safely."
+    },
+    "zh-Hant": {
+      "title": "冬季小樽旅遊：安全與禮儀",
+      "label": "冬季生活與旅遊資訊",
+      "summary": "12月1日至2月23日在船見坂、朝里與錢函站周邊等地提供多語安全提醒。請勿停留於鐵軌、擅闖私人土地或站在車道拍照，安全享受小樽散策。"
+    },
+    "zh-Hans": {
+      "title": "冬季小樽旅游：安全与礼仪",
+      "label": "冬季生活与旅游信息",
+      "summary": "12月1日至2月23日在船见坂、朝里与钱函站周边等地提供多语安全提醒。请勿停留在铁轨、擅入私人土地或站在车道拍照，安全享受小樽漫步。"
+    },
+    "ko": {
+      "title": "겨울 오타루 여행: 안전과 에티켓",
+      "label": "겨울 생활·관광 정보",
+      "summary": "12월 1일~2월 23일 후나미자카, 아사리·제니바코역 주변 등에서 다국어 안전 안내를 실시합니다. 철로에 멈춰 서거나 사유지에 무단출입하거나 차도에서 촬영하지 말고 안전하게 산책하세요."
+    }
+  },
+  "キャリア形成・リスキリングの無料相談": {
+    "en": {
+      "title": "Free Career Development and Reskilling Advice",
+      "label": "For individuals, businesses and schools",
+      "summary": "A Ministry of Health, Labour and Welfare commissioned service offers free Job Card-based career advice, reskilling and staff-development support. Consult a career specialist about current work concerns, career plans and skills. Check official eligibility and access guidance."
+    },
+    "zh-Hant": {
+      "title": "職涯發展與技能再學習免費諮詢",
+      "label": "個人・企業・學校適用",
+      "summary": "厚生勞動省委託事業，透過Job Card提供免費職涯諮詢、技能再學習及人才培育支援。可向專家討論工作困擾、職涯規劃及技能提升。適用資格與使用方式請見官方指引。"
+    },
+    "zh-Hans": {
+      "title": "职业发展与技能再学习免费咨询",
+      "label": "面向个人・企业・学校",
+      "summary": "厚生劳动省委托项目，通过Job Card提供免费职业咨询、技能再学习及人才培养支持。可向专家咨询工作困扰、职业规划及技能提升。资格与使用方式请见官方指引。"
+    },
+    "ko": {
+      "title": "경력 개발·리스킬링 무료 상담",
+      "label": "개인·기업·학교 대상",
+      "summary": "후생노동성 위탁 사업으로 Job Card를 활용한 무료 경력 상담·리스킬링·인재 육성을 지원합니다. 현재 일의 고민, 향후 경력 계획, 역량 향상 등을 전문가와 상담할 수 있습니다. 대상·이용 방법은 공식 안내를 확인하세요."
     }
   }
 }
