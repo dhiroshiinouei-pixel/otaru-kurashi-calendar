@@ -1,0 +1,161 @@
+/* Reading order follows the visitor's decisions: time and place, actions, practical details. */
+.detail-main {
+  padding-block: clamp(12px, 3vw, 38px) clamp(28px, 5vw, 68px);
+}
+.event-detail {
+  max-width: 960px;
+  padding: clamp(16px, 4vw, 52px);
+  border-radius: 16px;
+}
+.event-detail .breadcrumbs {
+  margin: 0 0 clamp(12px, 2vw, 24px);
+}
+.event-detail .breadcrumbs a,
+.event-detail .detail-back {
+  text-decoration: underline;
+  text-decoration-color: #91aab0;
+  text-underline-offset: .24em;
+  font-size: 13px;
+  color: #315d69;
+}
+.detail-heading {
+  max-width: 48rem;
+  margin-bottom: clamp(18px, 3vw, 32px);
+}
+.detail-heading .status-line {
+  gap: 10px;
+  margin: 0 0 12px;
+}
+.detail-category {
+  color: #294f59;
+  font-size: 13px;
+  font-weight: 700;
+}
+.detail-heading [data-status-label] {
+  color: #354e55;
+  background: #edf2ef;
+  border: 1px solid #d6e3df;
+  padding: 2px 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.event-detail[data-event-status='EventCancelled'] [data-status-label],
+.event-detail[data-event-status='EventPostponed'] [data-status-label] {
+  color: #7a4527;
+  background: #faf1e6;
+  border-color: #e8d3b9;
+}
+.detail-heading h1 {
+  font-size: clamp(1.5rem, 1.1rem + 2vw, 2.6rem);
+  letter-spacing: -.02em;
+  line-height: 1.45;
+  margin: 0;
+  text-wrap: balance;
+  line-break: strict;
+  overflow-wrap: anywhere;
+}
+.detail-heading .official-name {
+  color: #546b70;
+  margin: 8px 0 0;
+}
+.visit-facts {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: #f1f6f4;
+  border-block-start: 2px solid #356d73;
+}
+.visit-facts > div {
+  padding: clamp(14px, 2.3vw, 24px);
+}
+.visit-facts > div + div {
+  border-inline-start: 1px solid #d4e1dd;
+}
+.visit-facts dt {
+  color: #455e64;
+  font-size: 12px;
+  font-weight: 650;
+  margin: 0 0 4px;
+}
+.visit-facts dd {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 680;
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.7;
+  overflow-wrap: anywhere;
+}
+.event-detail .detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: stretch;
+  margin: 14px 0 clamp(20px, 3vw, 32px);
+}
+.detail-actions .detail-official {
+  display: flex;
+  margin: 0;
+}
+.event-detail .detail-actions .btn {
+  width: auto;
+  max-width: 100%;
+  flex: initial;
+  min-height: 46px;
+  text-align: center;
+  text-wrap: balance;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+}
+.detail-actions .detail-official a {
+  color: #fff;
+  text-decoration: none;
+}
+.event-detail .detail-summary {
+  font-size: clamp(15px, 1.5vw, 17px);
+  max-width: 70ch;
+  color: #334f59;
+  margin: 0;
+  line-height: 1.9;
+}
+.visit-logistics .fact-list {
+  border: 0;
+  border-radius: 0;
+}
+.visit-logistics .fact-list > div {
+  grid-template-columns: minmax(82px, 17%) minmax(0, 1fr);
+}
+.visit-logistics .fact-list dt,
+.visit-logistics .fact-list dd {
+  background: transparent;
+  padding: 11px 10px 11px 0;
+  overflow-wrap: anywhere;
+}
+.visit-logistics .fact-list dt {
+  color: #425f68;
+  font-weight: 650;
+  font-size: 13px;
+}
+.visit-logistics .fact-list dd {
+  font-size: 15px;
+}
+.detail-provenance .source,
+.detail-provenance .detail-disclaimer {
+  font-size: 13px;
+  color: #546970;
+}
+@media (max-width: 640px) {
+  .event-detail { padding: 16px; }
+  .visit-facts { grid-template-columns: minmax(0, 1fr); }
+  .visit-facts > div { padding: 11px 13px; }
+  .visit-facts > div + div { border-inline-start: 0; border-block-start: 1px solid #d4e1dd; }
+  .event-detail .detail-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .detail-actions .detail-official { grid-column: 1 / -1; }
+  .detail-actions .detail-official:has(+ a:not(.calendar-btn)) { grid-column: auto; }
+  .event-detail .detail-actions .btn { width: 100%; padding: 9px 8px; }
+  .visit-logistics .fact-list > div { grid-template-columns: minmax(72px, 27%) minmax(0, 1fr); }
+}
+@media print {
+  .detail-main, .event-detail { padding: 0; }
+  .visit-facts, .detail-actions { break-inside: avoid; }
+}

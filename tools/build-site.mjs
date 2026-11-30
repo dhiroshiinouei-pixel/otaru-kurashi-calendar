@@ -17,6 +17,7 @@ import refreshedChildCivic from '../data/events-child-civic-20261128.mjs';
 import refreshedTourism from '../data/events-tourism-20261128.mjs';
 import refreshedBusiness from '../data/events-business-20261128.mjs';
 import refreshedResident from '../data/events-resident-20261128.mjs';
+import { renderHomeHero } from '../data/home-refresh.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -1150,6 +1151,7 @@ ${alternateLinks(lang, kind, slug)}
 <link rel="stylesheet" href="/assets/site.css?v=${cssVersion}">
 <link rel="stylesheet" href="/assets/renewal.css?v=${cssVersion}">
 <link rel="stylesheet" href="/assets/everyday.css?v=${cssVersion}">
+${kind === 'index' ? `<link rel="stylesheet" href="/assets/home-refresh.css?v=${cssVersion}"><link rel="stylesheet" href="/assets/calendar-refinement.css?v=${cssVersion}">` : kind === 'event' ? `<link rel="stylesheet" href="/assets/detail-refresh.css?v=${cssVersion}">` : ''}
 <script src="/assets/everyday.js?v=${cssVersion}" defer></script>
 <meta property="og:type" content="${attr(type)}">
 <meta property="og:locale" content="${attr(cfg.ogLocale)}">
@@ -1549,16 +1551,7 @@ function renderIndexPage(lang) {
 </div>
 ${renderHeader(lang)}
 <main id="mainContent">
-  <section class="hero">
-    <div class="wrap hero-shell">
-      <div class="hero-card">
-        <span class="hero-kicker">${esc(t.heroKicker)}</span>
-        <h1>${lang === 'ja' ? '<span class="phrase">小樽の予定を、</span><span class="phrase">ひとつに。</span>' : esc(ui.heroTitle)}</h1>
-        <p>${esc(ui.heroText)}</p>
-      </div>
-      <div class="hero-photo"><img src="/assets/otaru-canal-photo-20260713.jpg" alt="${esc(lang === 'ja' ? '夕暮れの小樽運河' : lang === 'en' ? 'Otaru Canal at dusk' : lang === 'ko' ? '해 질 무렵의 오타루 운하' : '黃昏時的小樽運河')}" width="1672" height="941" fetchpriority="high"><span>OTARU CANAL / HOKKAIDO</span></div>
-    </div>
-  </section>
+  ${renderHomeHero(lang, esc)}
   <section class="calendar-stage section" id="calendar" tabindex="-1">
     <div class="wrap">
       <div class="calendar-wrap">
@@ -1595,12 +1588,12 @@ ${renderHeader(lang)}
         <section class="panel category-panel" id="monthlyPanel" data-category="all">
           <div class="results-heading"><h2>${esc(ui.resultsTitle)}</h2><button type="button" id="resetFilters" class="text-button js-only">${esc(ui.reset)}</button></div>
           <p id="listNote" class="note" role="status" aria-live="polite">${esc(t.count(currentMonthEvents.length))}</p>
+          <div class="event-list" id="eventList">${renderEventCards(currentDatedEvents, lang)}</div>
+          <div class="load-more js-only"><button type="button" id="showMoreEvents" class="mini-btn" hidden>${esc(ui.more)}</button></div>
           <details class="period-events" id="periodEvents"${currentPeriodEvents.length ? '' : ' hidden'}>
             <summary class="period-events-heading"><h3>${esc(t.periodTitle)}</h3><span id="periodCount">${currentPeriodEvents.length}</span></summary>
             <div class="period-event-list" id="periodEventList">${renderPeriodCards(currentPeriodEvents, lang)}</div>
           </details>
-          <div class="event-list" id="eventList">${renderEventCards(currentDatedEvents, lang)}</div>
-          <div class="load-more js-only"><button type="button" id="showMoreEvents" class="mini-btn" hidden>${esc(ui.more)}</button></div>
           <p class="source-note">${esc(ui.sourceNote)}</p>
           <details class="community-info"><summary>${esc(ui.usefulInfo)}</summary><div class="event-list ongoing-list" id="ongoingList">${renderOngoingCards(lang)}</div></details>
         </section>
@@ -1615,13 +1608,13 @@ ${renderHeader(lang)}
           <h2>${esc(t.garbageTitle)}</h2>
           <p>${esc(t.garbageText)}</p>
         </div>
-        <div class="garbage-form">
+        <form class="garbage-form" id="garbageForm">
           <label><span>${esc(t.garbageRegion)}</span><input id="garbageRegion" list="garbageRegionList" placeholder="${attr(t.garbageRegionPlaceholder)}"></label>
           <datalist id="garbageRegionList"></datalist>
           <label><span>${esc(t.garbageDate)}</span><input id="garbageDate" type="date"></label>
-          <button class="garbage-search-btn" id="garbageSearchBtn">${esc(t.garbageSearch)}</button>
-        </div>
-        <div class="garbage-result" id="garbageResult"><div class="garbage-empty">${esc(t.garbageEmpty)}</div></div>
+          <button type="submit" class="garbage-search-btn" id="garbageSearchBtn">${esc(t.garbageSearch)}</button>
+        </form>
+        <div class="garbage-result" id="garbageResult" role="status" aria-live="polite" aria-atomic="true"><div class="garbage-empty">${esc(t.garbageEmpty)}</div></div>
         <div class="garbage-note"><p>${esc(t.footerNotice)}</p><a href="https://www.city.otaru.lg.jp/docs/2025102700045/" target="_blank" rel="noopener">${esc(t.garbageOfficial)}</a></div>
       </div>
     </div>
@@ -1751,11 +1744,13 @@ function renderEventPage(event, lang) {
   const title = lang === 'ja' ? `${text.name}｜小樽暮らしカレンダー` : `${text.name} | ${cfg.siteName}`;
   const description = text.summary;
   const canonical = pageUrl(lang, 'event', event.slug);
-  const related = events.filter((item) => item.id !== event.id && item.category === event.category && item.endDate >= today)
+  const returnUrl = `${pageUrl(lang)}?month=${event.startDate.slice(0, 7)}#calendar`;
+  const relatedFrom = event.startDate > today ? event.startDate : today;
+  const related = events.filter((item) => item.id !== event.id && item.category === event.category && item.endDate >= relatedFrom && !['EventCancelled', 'EventPostponed'].includes(item.eventStatus))
     .sort((a, b) => a.startDate.localeCompare(b.startDate)).slice(0, 3);
   const actions = `<div class="modal-actions detail-actions">
-      <a class="btn" href="${attr(event.officialSourceUrl)}" target="_blank" rel="noopener">${esc(event.sourceLinkLabel?.[lang] || t.official)}</a>
-      ${event.registrationUrl ? `<a class="btn" href="${attr(event.registrationUrl)}" target="_blank" rel="noopener">${esc(t.registrationAction)}</a>` : ''}
+      <span class="source detail-official"><a class="btn" href="${attr(event.officialSourceUrl)}" target="_blank" rel="noopener">${esc(event.sourceLinkLabel?.[lang] || t.official)}</a></span>
+      ${event.registrationUrl && event.registrationUrl !== event.officialSourceUrl ? `<a class="btn" href="${attr(event.registrationUrl)}" target="_blank" rel="noopener">${esc(t.registrationAction)}</a>` : ''}
       <a class="btn calendar-btn" href="${attr(googleCalendarUrl(event, lang))}" target="_blank" rel="noopener">${esc(t.calendarAdd)}</a>
       ${event.mapQuery ? `<a class="btn map-external-btn" href="https://www.google.com/maps/search/?api=1&query=${attr(encodeURIComponent(event.mapQuery))}" target="_blank" rel="noopener">${esc(t.mapOpen)}</a>` : ''}
     </div>`;
@@ -1767,30 +1762,32 @@ function renderEventPage(event, lang) {
 ${renderHeader(lang, 'event', event.slug)}
 <main class="detail-main">
   <article class="event-detail wrap" data-event-start="${attr(event.startDate)}" data-event-end="${attr(event.endDate)}" data-event-status="${attr(event.eventStatus)}" data-ended-label="${attr(t.ended)}">
-    <nav class="breadcrumbs" aria-label="breadcrumb"><a class="back-to-results" href="${attr(pageUrl(lang))}#calendar">← ${esc(ui.backResults)}</a></nav>
-    <p class="eyebrow">${esc(t.filters[event.category])}</p>
+    <nav class="breadcrumbs" aria-label="${attr(ui.backResults)}"><a class="back-to-results" href="${attr(returnUrl)}">← ${esc(ui.backResults)}</a></nav>
+    <div class="detail-heading">
+    <div class="status-line"><span class="detail-category">${esc(t.filters[event.category])}</span><span class="tag" data-status-label>${esc(text.statusLabel)}</span></div>
     <h1>${esc(text.name)}</h1>
     ${lang !== 'ja' ? `<p class="official-name">${esc(t.officialName)}：${esc(event.name)}</p>` : ''}
+    </div>
+    <dl class="visit-facts">
+      <div><dt>${esc(t.dateTime)}</dt><dd>${esc(formatEventDateTime(event, lang))}</dd></div>
+      <div><dt>${esc(t.venue)}</dt><dd>${esc(text.venueName)}</dd></div>
+    </dl>
+    ${actions}
     <p class="detail-summary">${esc(text.summary)}</p>
-    <div class="status-line"><span class="tag" data-status-label>${esc(text.statusLabel)}</span><span class="source">${esc(t.sourceLabel)}：${esc(event.officialSourceName)}</span></div>
-    <section class="detail-section">
+    <section class="detail-section visit-logistics">
       <h2>${esc(t.eventFactsHeading)}</h2>
       <dl class="fact-list">
-        <div><dt>${esc(t.dateTime)}</dt><dd>${esc(formatEventDateTime(event, lang))}</dd></div>
-        <div><dt>${esc(t.venue)}</dt><dd>${esc(text.venueName)}</dd></div>
-        ${text.address ? `<div><dt>${esc(t.address)}</dt><dd>${esc(text.address)}</dd></div>` : ''}
-        <div><dt>${esc(t.audience)}</dt><dd>${esc(text.audience)}</dd></div>
         <div><dt>${esc(t.price)}</dt><dd>${esc(text.price)}</dd></div>
         <div><dt>${esc(t.reservation)}</dt><dd>${esc(text.reservation)}</dd></div>
+        <div><dt>${esc(t.audience)}</dt><dd>${esc(text.audience)}</dd></div>
+        ${text.address ? `<div><dt>${esc(t.address)}</dt><dd>${esc(text.address)}</dd></div>` : ''}
         <div><dt>${esc(t.organizer)}</dt><dd>${esc(event.organizerName)}</dd></div>
       </dl>
     </section>
-    ${actions}
-    <p class="source-note">${esc(ui.sourceNote)}</p>
-    <section class="detail-section">
+    <section class="detail-section detail-provenance">
       <h2>${esc(ui.infoTitle)}</h2>
       ${text.description !== text.summary ? `<p>${esc(text.description)}</p>` : ''}
-      <p class="source">${esc(t.sourceLabel)}：<a href="${attr(event.officialSourceUrl)}" target="_blank" rel="noopener">${esc(event.officialSourceName)}</a></p>
+      <p class="source">${esc(t.sourceLabel)}：${esc(event.officialSourceName)}</p>
       <p class="source">${esc(t.checkedLabel)}：${esc(event.sourceCheckedAt)} ／ ${esc(t.updatedLabel)}：${esc(event.updatedAt)}</p>
       <p class="detail-disclaimer">${esc(t.footerNotice)}</p>
     </section>
@@ -1800,7 +1797,7 @@ ${renderHeader(lang, 'event', event.slug)}
       <h2>${esc(ui.relatedTitle)}</h2>
       <div class="event-list">${renderEventCards(related, lang)}</div>
     </section>` : ''}
-    <a class="back-to-results detail-back" href="${attr(pageUrl(lang))}#calendar">← ${esc(ui.backResults)}</a>
+    <a class="back-to-results detail-back" href="${attr(returnUrl)}">← ${esc(ui.backResults)}</a>
   </article>
 </main>
 ${renderFooter(lang)}
@@ -1815,6 +1812,7 @@ function renderPrivacyPage(lang) {
   const title = lang === 'ja' ? 'プライバシーポリシー｜Spady' : `${t.privacyHeading} | Spady`;
   const description = t.privacyLead;
   const sections = privacySections(lang);
+  const contents = {ja:'このページの目次',en:'On this page','zh-Hant':'本頁目錄','zh-Hans':'本页目录',ko:'이 페이지의 목차'}[lang];
   return `${head({ lang, title, description, canonical, kind: 'privacy', jsonLd: commonJsonLd(lang, canonical, title, description, [
     { name: cfg.siteName, url: pageUrl(lang) },
     { name: t.privacyHeading, url: canonical },
@@ -1829,7 +1827,8 @@ ${renderHeader(lang, 'privacy')}
     <article class="policy">
       <h1>${esc(t.privacyHeading)}</h1>
       <p class="lead">${esc(t.privacyLead)}</p>
-      ${sections.map((section, i) => `<h2>${i + 1}. ${esc(section.title)}</h2><p>${esc(section.body)}</p>`).join('\n')}
+      <details class="policy-contents"><summary>${esc(contents)}</summary><ol>${sections.map((section, i) => `<li><a href="#policy-${i + 1}">${esc(section.title)}</a></li>`).join('')}</ol></details>
+      ${sections.map((section, i) => `<h2 id="policy-${i + 1}">${i + 1}. ${esc(section.title)}</h2><p>${esc(section.body)}</p>`).join('\n')}
       <p class="date">${esc(uxCopy[lang].policyDate)}</p>
       <div class="back"><a href="${attr(pageUrl(lang))}">${esc(t.backHome)}</a><a href="https://spady.net/" target="_blank" rel="noopener">Spady</a></div>
     </article>
@@ -1911,8 +1910,10 @@ if(location.hostname.endsWith('.otaru-kurashi-calendar.pages.dev')) {
   Object.keys(data.langUrls).forEach(k => { data.langUrls[k]=new URL(data.langUrls[k]).pathname; });
 }
 const events = data.events;
+const dayInJapan = new Intl.DateTimeFormat('sv-SE', { timeZone:'Asia/Tokyo', year:'numeric', month:'2-digit', day:'2-digit' });
+const initialDay = japanISODate();
 events.forEach(e=>{if(e.calendarParams)Object.defineProperty(e,'calendarUrl',{get(){return 'https://calendar.google.com/calendar/render?'+new URLSearchParams(e.calendarParams).toString();}});});
-const ongoing = data.ongoing.filter(item => !item.expiresAt || item.expiresAt >= japanISODate());
+const ongoing = data.ongoing.filter(item => !item.expiresAt || item.expiresAt >= initialDay);
 const garbageRegions = data.garbageRegions;
 const garbagePatterns = data.garbagePatterns;
 const categoryLabels = data.categoryLabels;
@@ -1921,10 +1922,10 @@ const T = data.text;
 const resolveEventStatus = ${statusFor.toString()};
 const statusLabels = { EventCompleted:T.ended, EventCancelled:T.cancelled, EventPostponed:T.postponed, EventRescheduled:T.rescheduled, EventMovedOnline:T.movedOnline };
 events.forEach(event => {
-  event.eventStatus = resolveEventStatus(event, japanISODate());
+  event.eventStatus = resolveEventStatus(event, initialDay);
   if(statusLabels[event.eventStatus]) event.statusLabel = statusLabels[event.eventStatus];
 });
-const [initialYear, initialMonth] = japanISODate().split('-').map(Number);
+const [initialYear, initialMonth] = initialDay.split('-').map(Number);
 let year = initialYear;
 let month = initialMonth - 1;
 let activeFilter = 'all';
@@ -1952,9 +1953,7 @@ function escHtml(value){
 function parseDate(s){ const [y,m,d]=s.split('-').map(Number); return new Date(y,m-1,d); }
 function localISODate(date){ return date.getFullYear()+'-'+String(date.getMonth()+1).padStart(2,'0')+'-'+String(date.getDate()).padStart(2,'0'); }
 function japanISODate(){
-  return new Intl.DateTimeFormat('sv-SE', {
-    timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit'
-  }).format(new Date());
+  return dayInJapan.format(new Date());
 }
 function labelDate(date){
   const y=date.getFullYear(), m=date.getMonth()+1, d=date.getDate(), w=weekdayLabels[date.getDay()];
@@ -1977,30 +1976,28 @@ function monthTitle(){
   if(data.lang==='ko') return year+'년 '+(month+1)+'월';
   return year+'年'+(month+1)+'月';
 }
-function dateInRange(date,start,end){ return date >= parseDate(start) && date <= parseDate(end); }
 function matchesSearch(e){
+  if(!searchTerm) return true;
   const words=searchTerm.normalize('NFKC').toLocaleLowerCase().trim().split(/\\s+/).filter(Boolean);
   const haystack=[e.title,e.name,e.place,e.summary,e.address].filter(Boolean).join(' ').normalize('NFKC').toLocaleLowerCase();
   return words.every(word=>haystack.includes(word));
 }
 function monthEvents(){
   const monthEnd = localISODate(new Date(year, month + 1, 0));
+  const monthStart = localISODate(new Date(year, month, 1)), today = japanISODate();
   return events.filter(e => {
-    if(monthEnd >= japanISODate() && e.end < japanISODate()) return false;
+    if(e.start > monthEnd || e.end < monthStart || (monthEnd >= today && e.end < today)) return false;
     if(activeFilter !== 'all' && e.category !== activeFilter) return false;
-    if(!matchesSearch(e)) return false;
-    const s = parseDate(e.start), en = parseDate(e.end);
-    const ms = new Date(year, month, 1), me = new Date(year, month+1, 0, 23,59,59);
-    return en >= ms && s <= me;
+    return matchesSearch(e);
   });
 }
 function eventSpanDays(e){ return Math.max(0, Math.round((parseDate(e.end)-parseDate(e.start))/86400000)); }
 function eventsForDate(date){
   const iso=localISODate(date);
   return events.filter(e => {
+    if(e.start > iso || e.end < iso || (e.excludedDates || []).includes(iso)) return false;
     if(activeFilter !== 'all' && e.category !== activeFilter) return false;
     if(!matchesSearch(e)) return false;
-    if(!dateInRange(date,e.start,e.end) || (e.excludedDates || []).includes(iso)) return false;
     if(eventSpanDays(e) >= 13) return e.start === iso;
     return true;
   });
@@ -2034,6 +2031,9 @@ function renderCalendar(){
       (evs.length ? '<div class="day-mobile-summary" aria-hidden="true"><div class="day-category-dots">'+[...new Set(evs.map(e=>e.category))].map(c=>'<i class="dot '+c+'"></i>').join('')+'</div><span>'+evs.length+' '+escHtml(T.resultsUnit)+'</span></div>' : '');
     cell.addEventListener('click', (ev) => {
       if(ev.target && ev.target.dataset && ev.target.dataset.eventId) return;
+      grid.querySelector('.day.last-opened')?.classList.remove('last-opened');
+      cell.classList.add('last-opened');
+      cell.querySelector('.day-open').focus({preventScroll:true});
       openDayModal(cellDate, evs);
     });
     cell.querySelectorAll('[data-event-id]').forEach(btn => btn.addEventListener('click', (ev) => { ev.stopPropagation(); openEventModalById(btn.dataset.eventId); }));
@@ -2055,7 +2055,10 @@ function renderList(){
   const periodList = document.getElementById('periodEventList');
   if(periodSection) periodSection.hidden = periodEvs.length === 0;
   if(periodList) periodList.innerHTML = periodEvs.map(e => '<article class="period-event-card category-'+e.category+'"><div class="meta"><span class="tag category-tag">'+escHtml(categoryLabels[e.category])+'</span></div><h3><a href="'+detailHref(e)+'">'+escHtml(e.title)+'</a></h3><p class="period-event-dates">'+escHtml(fullDate(parseDate(e.start))+' — '+fullDate(parseDate(e.end)))+'</p><p>'+escHtml(e.place)+'</p></article>').join('');
-  if(periodSection && rangeMode!=='month') periodSection.open=true;
+  if(periodSection && periodSection.dataset.autoRange !== rangeMode){
+    periodSection.open=rangeMode!=='month' && !evs.length && periodEvs.length>0;
+    periodSection.dataset.autoRange=rangeMode;
+  }
   list.innerHTML = evs.slice(0,visibleLimit).map(e => {
     const d = parseDate(e.start);
     const monthLabel=new Intl.DateTimeFormat(data.lang,{month:'short'}).format(d);
@@ -2099,11 +2102,17 @@ function renderOngoing(){
   box.innerHTML = ongoing.filter(x => (activeFilter === 'all' || x.category === activeFilter) && matchesSearch(x)).map(x => '<div class="info-card category-'+x.category+'"><div class="meta"><span class="tag">'+escHtml(categoryLabels[x.category])+'</span><span class="tag">'+escHtml(x.label)+'</span></div><h3>'+escHtml(x.title)+'</h3><p>'+escHtml(x.summary)+'</p>'+(x.url ? '<a href="'+x.url+'" target="_blank" rel="noopener">'+escHtml(T.official)+'</a>' : '')+'</div>').join('');
 }
 function openEventModalById(id){ const event = events.find(x => x.id === id); if(event) openEventModal(event); }
+function eventStatusTag(e){
+  return e.statusLabel && e.statusLabel !== T.scheduled
+    ? '<span class="tag status-tag">'+escHtml(e.statusLabel)+'</span>'
+    : '';
+}
 function openEventModal(e){
+  document.getElementById('modal').dataset.kind = 'event';
   currentEventId = e.id;
   const d = parseDate(e.start);
   document.getElementById('modalTitle').textContent = e.title;
-  document.getElementById('modalMeta').innerHTML = '<span class="tag">'+escHtml(categoryLabels[e.category])+'</span><span class="tag">'+escHtml(fullDate(d)+(e.end!==e.start ? ' — '+fullDate(parseDate(e.end)) : ''))+'</span><span class="tag">'+escHtml(timeRange(e))+'</span>';
+  document.getElementById('modalMeta').innerHTML = '<span class="tag">'+escHtml(categoryLabels[e.category])+'</span><span class="tag">'+escHtml(fullDate(d)+(e.end!==e.start ? ' — '+fullDate(parseDate(e.end)) : ''))+'</span><span class="tag">'+escHtml(timeRange(e))+'</span>'+eventStatusTag(e);
   document.getElementById('modalBody').innerHTML = '<p><strong>'+escHtml(T.place)+'：</strong>'+escHtml(e.place)+'</p><p>'+escHtml(e.summary)+'</p>';
   document.getElementById('modalSource').textContent = T.sourceLabel+'：'+e.source;
   document.getElementById('modalDetailLink').href = detailHref(e).replaceAll('&amp;','&');
@@ -2118,26 +2127,34 @@ function openEventModal(e){
   updateLanguageLinks();
 }
 function openDayModal(date, dayEvents){
+  document.getElementById('modal').dataset.kind = 'day';
   document.getElementById('modalTitle').textContent = fullDate(date);
-  document.getElementById('modalMeta').innerHTML = '<span class="tag">'+escHtml(T.dayInfo)+'</span><span class="tag">'+escHtml(fullDate(date))+'</span>';
+  const count = dayEvents.length;
+  const unit = data.lang === 'en' && count === 1 ? 'event' : T.resultsUnit;
+  document.getElementById('modalMeta').textContent = T.dayInfo + ' · ' + count + ' ' + unit;
   currentEventId = '';
-  if(!dayEvents.length){
-    document.getElementById('modalBody').innerHTML = '<p>'+escHtml(T.noEventsDay)+'</p>';
-    document.getElementById('modalSource').textContent = '';
-    document.getElementById('modalLink').style.display = 'none';
-    document.getElementById('modalDetailLink').style.display = 'none';
-    document.getElementById('modalCalendarLink').style.display = 'none';
-    document.getElementById('mapExternalLink').style.display = 'none';
-    renderMap('', '');
-  } else {
-    document.getElementById('modalDetailLink').style.display = 'none';
-    document.getElementById('modalBody').innerHTML = '<div class="day-events-list">'+dayEvents.map(e => '<div class="day-event-item"><div class="meta"><span class="tag">'+escHtml(categoryLabels[e.category])+'</span><span class="tag">'+escHtml(timeRange(e))+'</span></div><h3><a href="'+e.detailUrl+'">'+escHtml(e.title)+'</a></h3><p><strong>'+escHtml(T.place)+'：</strong>'+escHtml(e.place)+'</p><p>'+escHtml(e.summary)+'</p><p><a href="'+e.url+'" target="_blank" rel="noopener">'+escHtml(e.sourceLinkLabel || T.official)+'</a></p></div>').join('')+'</div>';
-    document.getElementById('modalSource').textContent = T.items ? T.items(dayEvents.length) : dayEvents.length;
-    document.getElementById('modalLink').style.display = 'none';
-    document.getElementById('modalCalendarLink').style.display = 'none';
-    document.getElementById('mapExternalLink').style.display = 'none';
-    renderMap('', '');
-  }
+  const orderedEvents = dayEvents.slice().sort((a,b) =>
+    (a.startTime || '24:00').localeCompare(b.startTime || '24:00')
+  );
+  const rows = orderedEvents.map(e => {
+    const official = e.sourceLinkLabel || T.official;
+    return '<article class="day-event-item category-'+escHtml(e.category)+'">'+
+      '<div class="meta"><span class="tag category-tag">'+escHtml(categoryLabels[e.category])+'</span>'+eventStatusTag(e)+'</div>'+
+      '<p class="day-event-time">'+escHtml(timeRange(e))+'</p>'+
+      '<h3><a href="'+detailHref(e)+'">'+escHtml(e.title)+'</a></h3>'+
+      '<p class="card-venue"><strong>'+escHtml(T.place)+'</strong> '+escHtml(e.place)+'</p>'+
+      '<p>'+escHtml(e.summary)+'</p>'+
+      '<a class="day-event-source" href="'+escHtml(e.url)+'" target="_blank" rel="noopener" aria-label="'+escHtml(official+' · '+e.title)+'">'+escHtml(official)+'</a></article>';
+  });
+  document.getElementById('modalBody').innerHTML = count
+    ? '<div class="day-events-list">'+rows.join('')+'</div>'
+    : '<p>'+escHtml(T.noEventsDay)+'</p>';
+  document.getElementById('modalSource').textContent = '';
+  document.getElementById('modalDetailLink').style.display = 'none';
+  document.getElementById('modalLink').style.display = 'none';
+  document.getElementById('modalCalendarLink').style.display = 'none';
+  document.getElementById('mapExternalLink').style.display = 'none';
+  renderMap('', '');
   showModal();
   updateLanguageLinks();
 }
@@ -2161,6 +2178,7 @@ function showModal(){
   document.getElementById('modal').classList.add('show');
   document.body.classList.add('modal-open');
   setBackgroundInert(true);
+  document.querySelector('#modal .modal-box').scrollTop = 0;
   document.querySelector('#modal .close').focus();
 }
 window.closeModal = function(){
@@ -2254,7 +2272,7 @@ function setupGarbageLookup(){
   const dateInput = document.getElementById('garbageDate');
   dateInput.value = japanISODate();
   try{const saved=localStorage.getItem('otaru-garbage-region');if(saved&&findGarbageRegion(saved)){document.getElementById('garbageRegion').value=saved;renderGarbageResult();}}catch(e){}
-  document.getElementById('garbageSearchBtn').addEventListener('click', renderGarbageResult);
+  document.getElementById('garbageForm').addEventListener('submit', event => {event.preventDefault();renderGarbageResult();});
   document.getElementById('garbageRegion').addEventListener('change', renderGarbageResult);
   dateInput.addEventListener('change', renderGarbageResult);
 }
@@ -2265,8 +2283,7 @@ function updateLanguageLinks(){
   document.querySelectorAll('[data-lang-link]').forEach(a => {
     const code = a.dataset.langLink;
     const base = data.langUrls[code] || a.href;
-    const p = state;
-    a.href = base + '?' + p.toString();
+    a.href = new URL(base, location.origin).pathname + '?' + state.toString() + location.hash;
   });
 }
 function setView(mode){

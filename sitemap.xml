@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://otaru.spady.net/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/"/>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://otaru.spady.net/en/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/"/>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/"/>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/"/>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://otaru.spady.net/privacy/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/privacy/"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://otaru.spady.net/en/privacy/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/privacy/"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/privacy/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/privacy/"/>
@@ -98,7 +98,7 @@
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/privacy/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/privacy/"/>
@@ -110,7 +110,7 @@
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/privacy/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://otaru.spady.net/privacy/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://otaru.spady.net/en/privacy/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://otaru.spady.net/zh-hant/privacy/"/>
@@ -11350,7 +11350,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-elementary-soccer-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-elementary-soccer-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-elementary-soccer-20261128/</loc>
@@ -11362,7 +11362,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-elementary-soccer-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-elementary-soccer-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-elementary-soccer-20261128/</loc>
@@ -11374,7 +11374,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-elementary-soccer-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-elementary-soccer-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-elementary-soccer-20261128/</loc>
@@ -11386,7 +11386,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-elementary-soccer-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-elementary-soccer-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-elementary-soccer-20261128/</loc>
@@ -11398,7 +11398,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-elementary-soccer-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-elementary-soccer-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-gender-equality-lecture-20261107/</loc>
@@ -11830,7 +11830,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-art-healing-exhibition-20261017/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-art-healing-exhibition-20261017/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-art-healing-exhibition-20261017/</loc>
@@ -11842,7 +11842,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-art-healing-exhibition-20261017/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-art-healing-exhibition-20261017/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-art-healing-exhibition-20261017/</loc>
@@ -11854,7 +11854,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-art-healing-exhibition-20261017/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-art-healing-exhibition-20261017/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-art-healing-exhibition-20261017/</loc>
@@ -11866,7 +11866,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-art-healing-exhibition-20261017/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-art-healing-exhibition-20261017/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-art-healing-exhibition-20261017/</loc>
@@ -11878,7 +11878,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-art-healing-exhibition-20261017/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-art-healing-exhibition-20261017/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-art-time-1-20261031/</loc>
@@ -13030,7 +13030,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-yusen-special-live-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-yusen-special-live-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-yusen-special-live-20261129/</loc>
@@ -13042,7 +13042,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-yusen-special-live-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-yusen-special-live-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-yusen-special-live-20261129/</loc>
@@ -13054,7 +13054,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-yusen-special-live-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-yusen-special-live-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-yusen-special-live-20261129/</loc>
@@ -13066,7 +13066,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-yusen-special-live-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-yusen-special-live-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-yusen-special-live-20261129/</loc>
@@ -13078,7 +13078,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-yusen-special-live-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-yusen-special-live-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-yusen-shimenawa-20261219/</loc>
@@ -13150,7 +13150,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-unwind-reflections-on-light-20260901/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-unwind-reflections-on-light-20260901/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-unwind-reflections-on-light-20260901/</loc>
@@ -13162,7 +13162,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-unwind-reflections-on-light-20260901/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-unwind-reflections-on-light-20260901/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-unwind-reflections-on-light-20260901/</loc>
@@ -13174,7 +13174,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-unwind-reflections-on-light-20260901/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-unwind-reflections-on-light-20260901/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-unwind-reflections-on-light-20260901/</loc>
@@ -13186,7 +13186,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-unwind-reflections-on-light-20260901/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-unwind-reflections-on-light-20260901/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-unwind-reflections-on-light-20260901/</loc>
@@ -13198,7 +13198,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-unwind-reflections-on-light-20260901/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-unwind-reflections-on-light-20260901/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-minako-kuroishi-production-20261022/</loc>
@@ -15130,7 +15130,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-museum-vehicle-covers-20261128/</loc>
@@ -15142,7 +15142,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-museum-vehicle-covers-20261128/</loc>
@@ -15154,7 +15154,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-museum-vehicle-covers-20261128/</loc>
@@ -15166,7 +15166,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261128/</loc>
@@ -15178,7 +15178,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261129/</loc>
@@ -15190,7 +15190,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-museum-vehicle-covers-20261129/</loc>
@@ -15202,7 +15202,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-museum-vehicle-covers-20261129/</loc>
@@ -15214,7 +15214,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-museum-vehicle-covers-20261129/</loc>
@@ -15226,7 +15226,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261129/</loc>
@@ -15238,7 +15238,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-vehicle-covers-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-vehicle-covers-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-historic-building-fossils-20261123/</loc>
@@ -16210,7 +16210,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-student-tanka-exhibition-20261115/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-student-tanka-exhibition-20261115/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-student-tanka-exhibition-20261115/</loc>
@@ -16222,7 +16222,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-student-tanka-exhibition-20261115/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-student-tanka-exhibition-20261115/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-student-tanka-exhibition-20261115/</loc>
@@ -16234,7 +16234,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-student-tanka-exhibition-20261115/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-student-tanka-exhibition-20261115/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-student-tanka-exhibition-20261115/</loc>
@@ -16246,7 +16246,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-student-tanka-exhibition-20261115/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-student-tanka-exhibition-20261115/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-student-tanka-exhibition-20261115/</loc>
@@ -16258,7 +16258,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-student-tanka-exhibition-20261115/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-student-tanka-exhibition-20261115/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-stone-circles-exhibition-20261112/</loc>
@@ -16330,7 +16330,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-stone-circles-lecture-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-stone-circles-lecture-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-stone-circles-lecture-20261129/</loc>
@@ -16342,7 +16342,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-stone-circles-lecture-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-stone-circles-lecture-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-stone-circles-lecture-20261129/</loc>
@@ -16354,7 +16354,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-stone-circles-lecture-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-stone-circles-lecture-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-stone-circles-lecture-20261129/</loc>
@@ -16366,7 +16366,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-stone-circles-lecture-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-stone-circles-lecture-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-stone-circles-lecture-20261129/</loc>
@@ -16378,7 +16378,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-stone-circles-lecture-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-stone-circles-lecture-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-basic-balance-ball-20261202/</loc>
@@ -17050,7 +17050,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-oasobi-project-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-oasobi-project-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-oasobi-project-20261129/</loc>
@@ -17062,7 +17062,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-oasobi-project-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-oasobi-project-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-oasobi-project-20261129/</loc>
@@ -17074,7 +17074,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-oasobi-project-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-oasobi-project-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-oasobi-project-20261129/</loc>
@@ -17086,7 +17086,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-oasobi-project-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-oasobi-project-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-oasobi-project-20261129/</loc>
@@ -17098,7 +17098,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-oasobi-project-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-oasobi-project-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-bazaar-vita-design-history-20261010/</loc>
@@ -18370,7 +18370,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-japanese-class-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-japanese-class-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-japanese-class-20261128/</loc>
@@ -18382,7 +18382,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-japanese-class-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-japanese-class-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-japanese-class-20261128/</loc>
@@ -18394,7 +18394,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-japanese-class-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-japanese-class-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-japanese-class-20261128/</loc>
@@ -18406,7 +18406,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-japanese-class-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-japanese-class-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-japanese-class-20261128/</loc>
@@ -18418,7 +18418,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-japanese-class-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-japanese-class-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-japanese-class-20261212/</loc>
@@ -18910,7 +18910,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-museum-keyring-lab-20261128/</loc>
@@ -18922,7 +18922,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-museum-keyring-lab-20261128/</loc>
@@ -18934,7 +18934,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-museum-keyring-lab-20261128/</loc>
@@ -18946,7 +18946,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261128/</loc>
@@ -18958,7 +18958,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-museum-keyring-lab-20261129/</loc>
@@ -18970,7 +18970,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-museum-keyring-lab-20261129/</loc>
@@ -18982,7 +18982,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-museum-keyring-lab-20261129/</loc>
@@ -18994,7 +18994,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-museum-keyring-lab-20261129/</loc>
@@ -19006,7 +19006,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261129/</loc>
@@ -19018,7 +19018,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-museum-keyring-lab-20261129/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-museum-keyring-lab-20261129/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-wakuwaku-mini-planetarium-20261128/</loc>
@@ -19030,7 +19030,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-wakuwaku-mini-planetarium-20261128/</loc>
@@ -19042,7 +19042,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-wakuwaku-mini-planetarium-20261128/</loc>
@@ -19054,7 +19054,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-wakuwaku-mini-planetarium-20261128/</loc>
@@ -19066,7 +19066,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-wakuwaku-mini-planetarium-20261128/</loc>
@@ -19078,7 +19078,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-wakuwaku-mini-planetarium-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-kids-cooking-preschool-20261223/</loc>
@@ -19690,7 +19690,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-lepio-festival-exhibition-20261116/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-lepio-festival-exhibition-20261116/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-lepio-festival-exhibition-20261116/</loc>
@@ -19702,7 +19702,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-lepio-festival-exhibition-20261116/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-lepio-festival-exhibition-20261116/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-lepio-festival-exhibition-20261116/</loc>
@@ -19714,7 +19714,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-lepio-festival-exhibition-20261116/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-lepio-festival-exhibition-20261116/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-lepio-festival-exhibition-20261116/</loc>
@@ -19726,7 +19726,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-lepio-festival-exhibition-20261116/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-lepio-festival-exhibition-20261116/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-lepio-festival-exhibition-20261116/</loc>
@@ -19738,7 +19738,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-lepio-festival-exhibition-20261116/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-lepio-festival-exhibition-20261116/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/library-traffic-safety-20261113/</loc>
@@ -19930,7 +19930,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-simmons-sale-20261127/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-simmons-sale-20261127/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-simmons-sale-20261127/</loc>
@@ -19942,7 +19942,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-simmons-sale-20261127/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-simmons-sale-20261127/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-simmons-sale-20261127/</loc>
@@ -19954,7 +19954,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-simmons-sale-20261127/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-simmons-sale-20261127/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-simmons-sale-20261127/</loc>
@@ -19966,7 +19966,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-simmons-sale-20261127/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-simmons-sale-20261127/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-simmons-sale-20261127/</loc>
@@ -19978,7 +19978,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-simmons-sale-20261127/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-simmons-sale-20261127/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-yusen-santa-message-20261118/</loc>
@@ -20110,7 +20110,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-mannaka-handmade-market-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-mannaka-handmade-market-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-mannaka-handmade-market-20261128/</loc>
@@ -20122,7 +20122,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-mannaka-handmade-market-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-mannaka-handmade-market-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-mannaka-handmade-market-20261128/</loc>
@@ -20134,7 +20134,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-mannaka-handmade-market-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-mannaka-handmade-market-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-mannaka-handmade-market-20261128/</loc>
@@ -20146,7 +20146,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-mannaka-handmade-market-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-mannaka-handmade-market-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-mannaka-handmade-market-20261128/</loc>
@@ -20158,7 +20158,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-mannaka-handmade-market-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-mannaka-handmade-market-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-school-culture-festival-20261206/</loc>
@@ -20410,7 +20410,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-year-thanks-concert-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-year-thanks-concert-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-year-thanks-concert-20261128/</loc>
@@ -20422,7 +20422,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-year-thanks-concert-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-year-thanks-concert-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-year-thanks-concert-20261128/</loc>
@@ -20434,7 +20434,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-year-thanks-concert-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-year-thanks-concert-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-year-thanks-concert-20261128/</loc>
@@ -20446,7 +20446,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-year-thanks-concert-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-year-thanks-concert-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-year-thanks-concert-20261128/</loc>
@@ -20458,7 +20458,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-year-thanks-concert-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-year-thanks-concert-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-ouc-plectrum-concert-20261213/</loc>
@@ -20650,7 +20650,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-rinri-morning-seminar-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-rinri-morning-seminar-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/otaru-rinri-morning-seminar-20261128/</loc>
@@ -20662,7 +20662,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-rinri-morning-seminar-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-rinri-morning-seminar-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/otaru-rinri-morning-seminar-20261128/</loc>
@@ -20674,7 +20674,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-rinri-morning-seminar-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-rinri-morning-seminar-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/otaru-rinri-morning-seminar-20261128/</loc>
@@ -20686,7 +20686,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-rinri-morning-seminar-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-rinri-morning-seminar-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/otaru-rinri-morning-seminar-20261128/</loc>
@@ -20698,7 +20698,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/otaru-rinri-morning-seminar-20261128/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/otaru-rinri-morning-seminar-20261128/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-lung-cancer-lecture-20261119/</loc>
@@ -27490,7 +27490,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/art-sho-haiku-exhibition-20260919/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/art-sho-haiku-exhibition-20260919/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/en/events/art-sho-haiku-exhibition-20260919/</loc>
@@ -27502,7 +27502,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/art-sho-haiku-exhibition-20260919/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/art-sho-haiku-exhibition-20260919/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hant/events/art-sho-haiku-exhibition-20260919/</loc>
@@ -27514,7 +27514,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/art-sho-haiku-exhibition-20260919/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/art-sho-haiku-exhibition-20260919/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/zh-hans/events/art-sho-haiku-exhibition-20260919/</loc>
@@ -27526,7 +27526,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/art-sho-haiku-exhibition-20260919/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/art-sho-haiku-exhibition-20260919/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/ko/events/art-sho-haiku-exhibition-20260919/</loc>
@@ -27538,7 +27538,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://otaru.spady.net/ko/events/art-sho-haiku-exhibition-20260919/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://otaru.spady.net/events/art-sho-haiku-exhibition-20260919/"/>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.4</priority>
   </url>
   <url>
     <loc>https://otaru.spady.net/events/otaru-citizen-university-20260924/</loc>

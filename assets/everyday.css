@@ -117,6 +117,7 @@ header{position:sticky;top:0;z-index:100;background:#fffffffa!important}
 .garbage-copy .eyebrow{font-size:9px;color:#58776c}
 .garbage-form{grid-template-columns:1.6fr 1fr auto;align-items:end;gap:14px}
 .garbage-form label>span{font-size:12px}
+html:not(.js) #garbageForm,html:not(.js) #garbageResult{display:none}
 .garbage-form input{min-height:46px;border-color:#adbbb5}
 .garbage-search-btn{min-height:46px;white-space:normal;padding:10px 18px}
 .garbage-result{margin:0}
@@ -183,6 +184,11 @@ footer{background:#eaf0ed;padding:16px 0 calc(18px + env(safe-area-inset-bottom)
 .policy p{font-size:14px;line-height:1.9;color:#536d78}
 .policy .back a{min-height:44px;display:inline-flex;align-items:center}
 .policy .back{display:flex;gap:20px;flex-wrap:wrap}
+.policy-contents{margin-block:1.25rem;padding:.25rem 1rem;border-inline-start:3px solid #488071;background:#f3f7f5;border-radius:4px}
+.policy-contents summary{padding:.75rem 0;cursor:pointer;font-weight:700}
+.policy-contents ol{padding-inline-start:1.5rem;margin:0 0 .75rem}
+.policy-contents a{display:inline-block;padding:.3rem 0;text-underline-offset:.2em}
+.policy h2[id],#monthlyPanel{scroll-margin-top:6.5rem}
 @media(max-width:900px){
  .hero-shell{grid-template-columns:1fr 220px;gap:24px}.hero-photo img{height:145px}.calendar-tools{flex-direction:column;align-items:stretch;gap:12px}.calendar-search{max-width:none}.quick-ranges{gap:6px}.quick-ranges button{flex:1}.header-nav{display:none}.akindo{grid-template-columns:1fr 1.3fr}.akindo h2{font-size:23px}
 }

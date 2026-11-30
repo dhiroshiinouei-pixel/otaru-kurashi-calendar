@@ -1,0 +1,164 @@
+/* Day selection and the event list share the calendar's existing category palette. */
+.calendar-home .day.last-opened {
+  box-shadow: inset 0 -3px 0 var(--navy);
+  background: #edf5f5;
+}
+
+.calendar-home .day.today.last-opened {
+  box-shadow: inset 0 0 0 2px var(--navy), inset 0 -4px var(--navy);
+}
+
+.calendar-home .day-open:focus-visible,
+.calendar-home .event-pill:focus-visible {
+  position: relative;
+  z-index: 1;
+  outline: 2px solid var(--navy);
+  outline-offset: -2px;
+}
+
+/* A consistent secondary action makes long lists easier to skim with a keyboard. */
+.calendar-home #eventList .event-links a {
+  font-size: .8rem;
+  line-height: 1.5;
+}
+
+.calendar-home #eventList .event-card .card-date,
+.calendar-home #eventList .event-card .card-venue {
+  font-size: .845rem;
+}
+
+.calendar-home #eventList .event-card:focus-within {
+  border-color: var(--navy);
+}
+
+.calendar-home #modal[data-kind="day"] .modal-box {
+  width: min(42rem, 100%);
+  padding: 0;
+  overflow-x: hidden;
+  scrollbar-gutter: stable;
+  scroll-padding-top: 8rem;
+}
+
+.calendar-home #modal[data-kind="day"] .modal-top {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin: 0;
+  padding: 1.15rem clamp(1rem, 4vw, 2rem);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+}
+
+.calendar-home #modal[data-kind="day"] #modalTitle {
+  font-size: clamp(1.18rem, 3.5vw, 1.6rem);
+  line-height: 1.45;
+}
+
+.calendar-home #modal[data-kind="day"] #modalMeta {
+  color: #47636c;
+  font-size: .825rem;
+  font-weight: 600;
+}
+
+.calendar-home #modal[data-kind="day"] #modalBody {
+  padding: 0 clamp(1rem, 4vw, 2rem);
+}
+
+.calendar-home #modal[data-kind="day"] #modalBody > p {
+  margin-block: 1.5rem;
+}
+
+.calendar-home #modal[data-kind="day"] .day-events-list {
+  gap: 0;
+  margin: 0;
+}
+
+.calendar-home .day-events-list .day-event-item {
+  min-width: 0;
+  margin: 0;
+  padding: 1.2rem 0 .85rem;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: var(--paper);
+}
+
+.calendar-home .day-event-item .meta {
+  margin: 0 0 .55rem;
+}
+
+.calendar-home .day-event-item .day-event-time {
+  font-size: .875rem;
+  color: var(--navy);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.5;
+  margin: .3rem 0;
+}
+
+.calendar-home .day-event-item h3 {
+  margin: 0 0 .25rem;
+  line-height: 1.55;
+}
+
+.calendar-home .day-event-item h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .18em;
+}
+
+.calendar-home .day-event-item .card-venue {
+  font-size: .85rem;
+  margin-block-end: .5rem;
+  color: #49636c;
+}
+
+.calendar-home .day-event-item .card-venue::before { content: none; }
+.calendar-home .day-event-item .card-venue strong { margin-inline-end: .3rem; }
+
+.calendar-home .day-event-item .day-event-source {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--navy);
+  font-size: .85rem;
+}
+
+.calendar-home #modal[data-kind="day"] .modal-actions,
+.calendar-home #modal[data-kind="day"] #modalSource,
+.calendar-home #modal[data-kind="day"] .map-empty > p {
+  display: none;
+}
+
+.calendar-home #modal[data-kind="day"] #mapWrap {
+  margin: 1rem clamp(1rem, 4vw, 2rem) 1.3rem;
+}
+
+.calendar-home #modal[data-kind="day"] .map-empty {
+  min-height: 0;
+  padding: .5rem;
+}
+
+@media (max-width: 640px) {
+  .calendar-home .calendar-grid { grid-auto-rows: 76px; }
+  .calendar-home .day { height: 76px; }
+  .calendar-home .day-mobile-summary { bottom: 7px; gap: 2px; }
+  .calendar-home .day-open:focus-visible { position: absolute; }
+  .calendar-home #modal[data-kind="day"] { padding: 6px; }
+  .calendar-home #modal[data-kind="day"] .modal-box {
+    max-height: calc(100dvh - 12px);
+    scrollbar-gutter: auto;
+  }
+}
+
+@media (max-height: 440px) {
+  .calendar-home #modal[data-kind="day"] .modal-top { position: static; }
+}
+
+@media (forced-colors: active) {
+  .calendar-home .day.last-opened { border-bottom: 3px solid Highlight; }
+}
